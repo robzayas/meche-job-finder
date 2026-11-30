@@ -11,6 +11,8 @@ re-pointed at my resume and interests: mechanical design, structures and testing
 automation and machinery, at aerospace, defense, robotics, machinery, motorsport and general
 engineering companies.
 
+**Portfolio:** https://robzayas.github.io (projects and resume)
+
 **Job page:** `https://<your-github-username>.github.io/<this-repo's-name>/` (the links in
 "Today's top matches" below point to the real address after the first scan)
 
