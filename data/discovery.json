@@ -507,16 +507,95 @@
   "zimmer biomet": {
    "d": "2026-11-23",
    "r": "workable:zimmer-biomet (0 openings)"
+  },
+  "amazon robotics": {
+   "d": "2026-11-30",
+   "r": "no board found on Greenhouse, Lever, Ashby, SmartRecruiters or Workable"
+  },
+  "baker hughes": {
+   "d": "2026-11-30",
+   "r": "workable:baker-hughes (0 openings)"
+  },
+  "case new holland": {
+   "d": "2026-11-30",
+   "r": "no board found on Greenhouse, Lever, Ashby, SmartRecruiters or Workable"
+  },
+  "dematic": {
+   "d": "2026-11-30",
+   "r": "workable:dematic (0 openings)"
+  },
+  "doosan": {
+   "d": "2026-11-30",
+   "r": "no board found on Greenhouse, Lever, Ashby, SmartRecruiters or Workable"
+  },
+  "fanuc": {
+   "d": "2026-11-30",
+   "r": "no board found on Greenhouse, Lever, Ashby, SmartRecruiters or Workable"
+  },
+  "festo": {
+   "d": "2026-11-30",
+   "r": "no board found on Greenhouse, Lever, Ashby, SmartRecruiters or Workable"
+  },
+  "ingersoll rand": {
+   "d": "2026-11-30",
+   "r": "workable:ingersoll-rand (0 openings)"
+  },
+  "irobot": {
+   "d": "2026-11-30",
+   "r": "workable:irobot (0 openings)"
+  },
+  "komatsu": {
+   "d": "2026-11-30",
+   "r": "workable:komatsu (0 openings)"
+  },
+  "krones": {
+   "d": "2026-11-30",
+   "r": "no board found on Greenhouse, Lever, Ashby, SmartRecruiters or Workable"
+  },
+  "kubota": {
+   "d": "2026-11-30",
+   "r": "no board found on Greenhouse, Lever, Ashby, SmartRecruiters or Workable"
   }
  },
  "report": {
   "date": "2026-11-30",
-  "added": [],
+  "added": [
+   {
+    "name": "Baker Hughes",
+    "kind": "workable",
+    "via": "name probe (robotics_companies)",
+    "openings": 0
+   },
+   {
+    "name": "Dematic",
+    "kind": "workable",
+    "via": "name probe (robotics_companies)",
+    "openings": 0
+   },
+   {
+    "name": "Ingersoll Rand",
+    "kind": "workable",
+    "via": "name probe (robotics_companies)",
+    "openings": 0
+   },
+   {
+    "name": "Irobot",
+    "kind": "workable",
+    "via": "name probe (robotics_companies)",
+    "openings": 0
+   },
+   {
+    "name": "Komatsu",
+    "kind": "workable",
+    "via": "name probe (robotics_companies)",
+    "openings": 0
+   }
+  ],
   "states": {
-   "active": 541,
-   "candidate": 8,
+   "active": 581,
+   "candidate": 25,
    "covered": 7,
-   "repair": 3,
+   "repair": 4,
    "moved": 1
   },
   "repair": [
@@ -525,7 +604,7 @@
     "kind": "greenhouse",
     "via": "list link",
     "link": "https://job-boards.greenhouse.io/dawnaerospace",
-    "fails": 11,
+    "fails": 12,
     "error": "HTTP 404",
     "next_try": "2026-12-14",
     "last_ok": "2026-11-25",
@@ -554,6 +633,18 @@
     "next_try": "2026-12-06",
     "last_ok": "2026-11-20",
     "since": "2026-11-20",
+    "moved_to": ""
+   },
+   {
+    "name": "Verne Robotics",
+    "kind": "ashby",
+    "via": "list link (2026-07-04)",
+    "link": "https://jobs.ashbyhq.com/Verne%20Robotics",
+    "fails": 1,
+    "error": "HTTP 404",
+    "next_try": "2026-11-30",
+    "last_ok": "",
+    "since": "2026-11-30",
     "moved_to": ""
    }
   ],
@@ -751,19 +842,223 @@
     "last_ok": "",
     "since": "2026-11-25",
     "moved_to": ""
+   },
+   {
+    "name": "FNBO",
+    "kind": "workday",
+    "via": "1 mechanical/aerospace internship on the lists (e.g. Banking Automation Engineer Intern)",
+    "link": "https://firstnational.wd12.myworkdayjobs.com/fnbocareers",
+    "fails": 0,
+    "error": "",
+    "next_try": "",
+    "last_ok": "",
+    "since": "",
+    "moved_to": ""
+   },
+   {
+    "name": "Cloudflare",
+    "kind": "greenhouse",
+    "via": "1 mechanical/aerospace internship on the lists (e.g. Automation Engineer Intern)",
+    "link": "https://job-boards.greenhouse.io/cloudflare",
+    "fails": 0,
+    "error": "",
+    "next_try": "",
+    "last_ok": "",
+    "since": "",
+    "moved_to": ""
+   },
+   {
+    "name": "FirstDay Foundation",
+    "kind": "workday",
+    "via": "1 mechanical/aerospace internship on the lists (e.g. AI Automation Engineer Intern)",
+    "link": "https://nphosting.wd5.myworkdayjobs.com/FDFCareers",
+    "fails": 0,
+    "error": "",
+    "next_try": "",
+    "last_ok": "",
+    "since": "",
+    "moved_to": ""
+   },
+   {
+    "name": "Workday",
+    "kind": "workday",
+    "via": "1 mechanical/aerospace internship on the lists (e.g. Automation Engineer Intern)",
+    "link": "https://workday.wd5.myworkdayjobs.com/Workday_Early_Career",
+    "fails": 0,
+    "error": "",
+    "next_try": "",
+    "last_ok": "",
+    "since": "",
+    "moved_to": ""
+   },
+   {
+    "name": "Constellation Brands",
+    "kind": "workday",
+    "via": "1 mechanical/aerospace internship on the lists (e.g. AI and Automation Engineering Intern)",
+    "link": "https://cbrands.wd5.myworkdayjobs.com/CBI_External_Careers",
+    "fails": 0,
+    "error": "",
+    "next_try": "",
+    "last_ok": "",
+    "since": "",
+    "moved_to": ""
+   },
+   {
+    "name": "LiveRamp",
+    "kind": "workday",
+    "via": "1 mechanical/aerospace internship on the lists (e.g. AI/Automation Engineer Intern)",
+    "link": "https://liveramp.wd5.myworkdayjobs.com/LiveRampCareers",
+    "fails": 0,
+    "error": "",
+    "next_try": "",
+    "last_ok": "",
+    "since": "",
+    "moved_to": ""
+   },
+   {
+    "name": "Veeam Software",
+    "kind": "greenhouse",
+    "via": "1 mechanical/aerospace internship on the lists (e.g. AI & Automation Engineering Intern - Summer 2027)",
+    "link": "https://job-boards.greenhouse.io/veeamsoftware",
+    "fails": 0,
+    "error": "",
+    "next_try": "",
+    "last_ok": "",
+    "since": "",
+    "moved_to": ""
+   },
+   {
+    "name": "Carmeuse",
+    "kind": "oracle",
+    "via": "1 mechanical/aerospace internship on the lists (e.g. Automation Engineer Intern)",
+    "link": "https://ekiz.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/requisitions?keyword=intern",
+    "fails": 0,
+    "error": "",
+    "next_try": "",
+    "last_ok": "",
+    "since": "",
+    "moved_to": ""
+   },
+   {
+    "name": "W.R. Berkley",
+    "kind": "icims",
+    "via": "1 mechanical/aerospace internship on the lists (e.g. Automation Engineering Co-Op)",
+    "link": "https://careers-berkley.icims.com/jobs/search?ss=1&searchKeyword=intern",
+    "fails": 0,
+    "error": "",
+    "next_try": "",
+    "last_ok": "",
+    "since": "",
+    "moved_to": ""
+   },
+   {
+    "name": "Sanofi",
+    "kind": "workday",
+    "via": "1 mechanical/aerospace internship on the lists (e.g. Laboratory Automation Engineer Co-op)",
+    "link": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers",
+    "fails": 0,
+    "error": "",
+    "next_try": "",
+    "last_ok": "",
+    "since": "",
+    "moved_to": ""
+   },
+   {
+    "name": "Walmart",
+    "kind": "workday",
+    "via": "1 mechanical/aerospace internship on the lists (e.g. Intern Conversion - 2026 Return Corporate Intern Manager - A)",
+    "link": "https://walmart.wd5.myworkdayjobs.com/WalmartExternal",
+    "fails": 0,
+    "error": "",
+    "next_try": "",
+    "last_ok": "",
+    "since": "",
+    "moved_to": ""
+   },
+   {
+    "name": "Reli",
+    "kind": "lever",
+    "via": "1 mechanical/aerospace internship on the lists (e.g. Data and Automation Engineer Intern)",
+    "link": "https://jobs.lever.co/shopreli",
+    "fails": 0,
+    "error": "",
+    "next_try": "",
+    "last_ok": "",
+    "since": "",
+    "moved_to": ""
+   },
+   {
+    "name": "Aprio",
+    "kind": "lever",
+    "via": "1 mechanical/aerospace internship on the lists (e.g. Intern AI & Automation Engineering)",
+    "link": "https://jobs.lever.co/Aprio",
+    "fails": 0,
+    "error": "",
+    "next_try": "",
+    "last_ok": "",
+    "since": "",
+    "moved_to": ""
+   },
+   {
+    "name": "Polar Semiconductor",
+    "kind": "workday",
+    "via": "1 mechanical/aerospace internship on the lists (e.g. OT Automation Engineer Intern)",
+    "link": "https://polarsemi.wd501.myworkdayjobs.com/Polar",
+    "fails": 0,
+    "error": "",
+    "next_try": "",
+    "last_ok": "",
+    "since": "",
+    "moved_to": ""
+   },
+   {
+    "name": "Mosaic",
+    "kind": "workday",
+    "via": "1 mechanical/aerospace internship on the lists (e.g. Operations & Automation Engineering Co-op/Intern)",
+    "link": "https://mosaic.wd5.myworkdayjobs.com/mosaic",
+    "fails": 0,
+    "error": "",
+    "next_try": "",
+    "last_ok": "",
+    "since": "",
+    "moved_to": ""
+   },
+   {
+    "name": "Pattern",
+    "kind": "lever",
+    "via": "1 mechanical/aerospace internship on the lists (e.g. AI Automation Engineer Intern)",
+    "link": "https://jobs.lever.co/pattern",
+    "fails": 0,
+    "error": "",
+    "next_try": "",
+    "last_ok": "",
+    "since": "",
+    "moved_to": ""
+   },
+   {
+    "name": "HyperLight",
+    "kind": "workable",
+    "via": "1 mechanical/aerospace internship on the lists (e.g. R&D Operations & Automation Engineer Intern)",
+    "link": "https://apply.workable.com/hyperlight",
+    "fails": 0,
+    "error": "",
+    "next_try": "",
+    "last_ok": "",
+    "since": "",
+    "moved_to": ""
    }
   ],
   "unsupported": [
    {
     "host": "go.vansh.nyc",
-    "count": 18,
+    "count": 23,
     "companies": [
      "ADT",
      "Aerospace Corporation",
      "Ambarella",
      "Anduril",
-     "Hermeus",
-     "Hewlett Packard Enterprise"
+     "Bosch",
+     "Figure AI"
     ]
    },
    {
@@ -796,6 +1091,22 @@
      "Inmarsat Plc",
      "RigNet",
      "Viasat"
+    ]
+   },
+   {
+    "host": "eaton.eightfold.ai",
+    "count": 2,
+    "companies": [
+     "Eaton",
+     "Eaton Corporation"
+    ]
+   },
+   {
+    "host": "jobs.eu.lever.co",
+    "count": 2,
+    "companies": [
+     "Cirrus Logic",
+     "Quantinuum"
     ]
    },
    {
@@ -839,14 +1150,6 @@
     ]
    },
    {
-    "host": "eaton.eightfold.ai",
-    "count": 2,
-    "companies": [
-     "Eaton",
-     "Eaton Corporation"
-    ]
-   },
-   {
     "host": "careers.jhuapl.edu",
     "count": 2,
     "companies": [
@@ -866,6 +1169,13 @@
     "count": 1,
     "companies": [
      "Jane Street"
+    ]
+   },
+   {
+    "host": "johndeere.eightfold.ai",
+    "count": 1,
+    "companies": [
+     "John Deere"
     ]
    },
    {
@@ -902,26 +1212,12 @@
     "companies": [
      "Textron"
     ]
-   },
-   {
-    "host": "stokespace.com",
-    "count": 1,
-    "companies": [
-     "Stoke Space"
-    ]
-   },
-   {
-    "host": "peakenergy.com",
-    "count": 1,
-    "companies": [
-     "Peak Energy"
-    ]
    }
   ],
   "probed": {
-   "done": 127,
-   "names": 361,
-   "found": 39
+   "done": 139,
+   "names": 431,
+   "found": 44
   }
  }
 }

@@ -119,7 +119,7 @@
   "first_seen": "2026-11-05",
   "fails": 0,
   "engineering": true,
-  "last_seen": "2026-10-12",
+  "last_seen": "2026-11-30",
   "state": "active",
   "last_ok": "2026-11-30"
  },
@@ -164,6 +164,18 @@
   "last_seen": "2026-11-20",
   "engineering": true,
   "label": "Carbon Robotics",
+  "last_ok": "2026-11-30"
+ },
+ "ashby:charge-robotics": {
+  "kind": "ashby",
+  "board": "charge-robotics",
+  "name": "Charge Robotics",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "active",
+  "via": "list link (2026-02-10)",
+  "last_seen": "2026-02-10",
+  "label": "Charge Robotics",
   "last_ok": "2026-11-30"
  },
  "ashby:constellationspace": {
@@ -255,6 +267,16 @@
   "last_seen": "2026-11-30",
   "state": "active",
   "last_ok": "2026-11-30"
+ },
+ "ashby:droyd": {
+  "kind": "ashby",
+  "board": "droyd",
+  "name": "Droyd Robotics",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "active",
+  "via": "list link (2026-11-30)",
+  "last_seen": "2026-11-30"
  },
  "ashby:eightsleep": {
   "kind": "ashby",
@@ -367,7 +389,7 @@
   "fails": 0,
   "state": "active",
   "via": "name probe (discover seeds)",
-  "last_seen": "2026-11-21",
+  "last_seen": "2026-11-30",
   "engineering": true,
   "label": "Gecko Robotics",
   "last_ok": "2026-11-30"
@@ -381,7 +403,7 @@
   "state": "active",
   "via": "2 mechanical/aerospace internships on the lists (e.g. Robotics Engineering Intern - Systems & Applications)",
   "engineering": true,
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "label": "GrayMatter Robotics",
   "tried": "2026-11-20",
   "last_ok": "2026-11-30",
@@ -396,7 +418,7 @@
   "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Robotics Perception Engineer Intern)",
   "engineering": true,
-  "last_seen": "2026-08-24",
+  "last_seen": "2026-11-30",
   "label": "Gritt",
   "tried": "2026-11-20",
   "last_ok": "2026-11-30",
@@ -484,6 +506,18 @@
   "state": "active",
   "last_ok": "2026-11-30"
  },
+ "ashby:ixianrobotics": {
+  "kind": "ashby",
+  "board": "ixianrobotics",
+  "name": "Ixian Robotics",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "active",
+  "via": "list link (2026-10-22)",
+  "last_seen": "2026-10-22",
+  "label": "Ixian Robotics",
+  "last_ok": "2026-11-30"
+ },
  "ashby:mach": {
   "kind": "ashby",
   "board": "mach",
@@ -533,7 +567,7 @@
   "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Mechanical Design Intern - Wiring Harness)",
   "engineering": true,
-  "last_seen": "2026-08-13",
+  "last_seen": "2026-11-30",
   "label": "Mind Robotics",
   "tried": "2026-11-20",
   "last_ok": "2026-11-30",
@@ -584,6 +618,16 @@
   "state": "active",
   "last_ok": "2026-11-30"
  },
+ "ashby:onerobot": {
+  "kind": "ashby",
+  "board": "onerobot",
+  "name": "One Robot",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "active",
+  "via": "list link (2026-11-30)",
+  "last_seen": "2026-11-30"
+ },
  "ashby:outpost": {
   "kind": "ashby",
   "board": "outpost",
@@ -622,6 +666,18 @@
   "last_seen": "2026-11-22",
   "engineering": true,
   "label": "Persona Ai",
+  "last_ok": "2026-11-30"
+ },
+ "ashby:persona.ai": {
+  "kind": "ashby",
+  "board": "persona.ai",
+  "name": "Persona AI",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "active",
+  "via": "list link (2026-07-30)",
+  "last_seen": "2026-11-30",
+  "label": "Persona AI (persona.ai)",
   "last_ok": "2026-11-30"
  },
  "ashby:reflect-orbital": {
@@ -668,6 +724,18 @@
   "fails": 0,
   "last_seen": "2026-11-30",
   "state": "active",
+  "last_ok": "2026-11-30"
+ },
+ "ashby:reviserobotics": {
+  "kind": "ashby",
+  "board": "reviserobotics",
+  "name": "Revise Robotics",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "active",
+  "via": "list link (2026-07-21)",
+  "last_seen": "2026-11-30",
+  "label": "Revise Robotics",
   "last_ok": "2026-11-30"
  },
  "ashby:ridealso": {
@@ -781,6 +849,18 @@
   "state": "active",
   "last_ok": "2026-11-30"
  },
+ "ashby:the-robotics-company": {
+  "kind": "ashby",
+  "board": "the-robotics-company",
+  "name": "The Robotics Company",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "active",
+  "via": "list link (2026-10-06)",
+  "last_seen": "2026-11-30",
+  "label": "The Robotics Company",
+  "last_ok": "2026-11-30"
+ },
  "ashby:trener-robotics": {
   "kind": "ashby",
   "board": "trener-robotics",
@@ -790,7 +870,7 @@
   "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Robotics Engineer / Lab Technician Intern)",
   "engineering": true,
-  "last_seen": "2026-11-20",
+  "last_seen": "2026-11-30",
   "label": "Trener Robotics",
   "tried": "2026-11-21",
   "last_ok": "2026-11-30",
@@ -821,6 +901,20 @@
   "last_ok": "2026-11-30",
   "validated": "2026-11-20"
  },
+ "ashby:verne%20robotics": {
+  "kind": "ashby",
+  "board": "Verne%20Robotics",
+  "name": "Verne Robotics",
+  "first_seen": "2026-11-30",
+  "fails": 1,
+  "state": "repair",
+  "via": "list link (2026-07-04)",
+  "last_seen": "2026-07-04",
+  "label": "Verne Robotics",
+  "error": "HTTP 404",
+  "fail_since": "2026-11-30",
+  "next_try": "2026-11-30"
+ },
  "ashby:windborne-systems": {
   "kind": "ashby",
   "board": "windborne-systems",
@@ -850,6 +944,18 @@
   "state": "active",
   "via": "list link (2026-11-20)",
   "last_seen": "2026-11-30",
+  "last_ok": "2026-11-30"
+ },
+ "bamboohr:berkshiregrey": {
+  "kind": "bamboohr",
+  "board": "berkshiregrey",
+  "name": "Berkshire Grey",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "active",
+  "via": "list link (2025-12-09)",
+  "last_seen": "2026-09-01",
+  "label": "Berkshire Grey",
   "last_ok": "2026-11-30"
  },
  "bamboohr:bluecanyontech": {
@@ -1097,6 +1203,18 @@
   "last_ok": "2026-11-30",
   "validated": "2026-11-20"
  },
+ "greenhouse:ampsortation": {
+  "kind": "greenhouse",
+  "board": "ampsortation",
+  "name": "Amp Robotics",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "active",
+  "via": "list link (2026-02-16)",
+  "last_seen": "2026-02-16",
+  "label": "Amp Robotics",
+  "last_ok": "2026-11-30"
+ },
  "greenhouse:andurilindustries": {
   "kind": "greenhouse",
   "board": "andurilindustries",
@@ -1149,7 +1267,7 @@
   "first_seen": "2026-11-05",
   "fails": 0,
   "engineering": true,
-  "last_seen": "2026-10-13",
+  "last_seen": "2026-10-22",
   "state": "active",
   "label": "Astera Labs (asteraearlycareer2027)",
   "last_ok": "2026-11-30"
@@ -1238,12 +1356,23 @@
   "last_seen": "2026-11-04",
   "state": "active"
  },
+ "greenhouse:cloudflare": {
+  "kind": "greenhouse",
+  "board": "cloudflare",
+  "name": "Cloudflare",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "candidate",
+  "via": "1 mechanical/aerospace internship on the lists (e.g. Automation Engineer Intern)",
+  "engineering": true,
+  "last_seen": "2026-04-02"
+ },
  "greenhouse:dawnaerospace": {
   "kind": "greenhouse",
   "board": "dawnaerospace",
   "name": "Dawn Aerospace",
   "first_seen": "2026-10-28",
-  "fails": 11,
+  "fails": 12,
   "last_seen": "2026-11-11",
   "state": "repair",
   "last_ok": "2026-11-25",
@@ -1348,7 +1477,7 @@
   "fails": 0,
   "state": "active",
   "via": "name probe (discover seeds)",
-  "last_seen": "2026-11-21",
+  "last_seen": "2026-11-30",
   "engineering": true,
   "label": "Formic",
   "last_ok": "2026-11-30"
@@ -1377,6 +1506,21 @@
   "last_seen": "2026-11-30",
   "state": "active",
   "last_ok": "2026-11-30"
+ },
+ "greenhouse:fspco-op012325": {
+  "kind": "greenhouse",
+  "board": "fspco-op012325",
+  "name": "Flagship Pioneering",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "active",
+  "via": "1 mechanical/aerospace internship on the lists (e.g. AI Automation Engineering Co-op)",
+  "engineering": true,
+  "last_seen": "2026-09-14",
+  "label": "Flagship Pioneering",
+  "tried": "2026-11-30",
+  "last_ok": "2026-11-30",
+  "validated": "2026-11-30"
  },
  "greenhouse:generalgalactic": {
   "kind": "greenhouse",
@@ -1573,6 +1717,18 @@
   "last_seen": "2026-10-28",
   "state": "active"
  },
+ "greenhouse:kodiak": {
+  "kind": "greenhouse",
+  "board": "kodiak",
+  "name": "Kodiak Robotics",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "active",
+  "via": "list link (2025-09-17)",
+  "last_seen": "2026-08-24",
+  "label": "Kodiak Robotics (kodiak)",
+  "last_ok": "2026-11-30"
+ },
  "greenhouse:leolabsinc": {
   "kind": "greenhouse",
   "board": "leolabsinc",
@@ -1622,6 +1778,19 @@
   "engineering": true,
   "label": "Locus Robotics",
   "last_ok": "2026-11-30"
+ },
+ "greenhouse:lucidmotors": {
+  "kind": "greenhouse",
+  "board": "lucidmotors",
+  "name": "Lucid Motors",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "active",
+  "via": "1 mechanical/aerospace internship on the lists (e.g. Intern – Controls and Automation Engineer - Summer 2026)",
+  "engineering": true,
+  "last_seen": "2025-12-23",
+  "last_ok": "2026-11-30",
+  "validated": "2026-11-30"
  },
  "greenhouse:lunarenergy": {
   "kind": "greenhouse",
@@ -1814,6 +1983,21 @@
   "label": "Nuro",
   "last_ok": "2026-11-30"
  },
+ "greenhouse:olsson": {
+  "kind": "greenhouse",
+  "board": "olsson",
+  "name": "Olsson",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "active",
+  "via": "1 mechanical/aerospace internship on the lists (e.g. Mechanical Engineering Internship - Data Center Facilities)",
+  "engineering": true,
+  "last_seen": "2026-08-31",
+  "label": "Olsson",
+  "tried": "2026-11-30",
+  "last_ok": "2026-11-30",
+  "validated": "2026-11-30"
+ },
  "greenhouse:orbitaloperations": {
   "kind": "greenhouse",
   "board": "orbitaloperations",
@@ -1858,7 +2042,7 @@
   "state": "active",
   "via": "2 mechanical/aerospace internships on the lists (e.g. Manufacturing Design Engineering Internship - Spring 2027)",
   "engineering": true,
-  "last_seen": "2026-10-23",
+  "last_seen": "2026-11-30",
   "last_ok": "2026-11-30",
   "validated": "2026-11-20"
  },
@@ -1908,7 +2092,7 @@
   "state": "active",
   "via": "2 mechanical/aerospace internships on the lists (e.g. Process & Mechanical Engineer Co-op/Intern)",
   "engineering": true,
-  "last_seen": "2026-11-02",
+  "last_seen": "2026-11-30",
   "last_ok": "2026-11-30",
   "validated": "2026-11-20"
  },
@@ -2005,7 +2189,7 @@
   "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Mechanical Engineering Intern/Co-op (Spring or Summer 2027))",
   "engineering": true,
-  "last_seen": "2026-10-08",
+  "last_seen": "2026-11-30",
   "label": "Rugged Robotics",
   "tried": "2026-11-21",
   "last_ok": "2026-11-30",
@@ -2225,6 +2409,18 @@
   "state": "active",
   "last_ok": "2026-11-30"
  },
+ "greenhouse:torcrobotics": {
+  "kind": "greenhouse",
+  "board": "torcrobotics",
+  "name": "Torc Robotics",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "active",
+  "via": "list link (2026-06-29)",
+  "last_seen": "2026-06-29",
+  "label": "Torc Robotics",
+  "last_ok": "2026-11-30"
+ },
  "greenhouse:toshibaglobalcommercesolutions": {
   "kind": "greenhouse",
   "board": "toshibaglobalcommercesolutions",
@@ -2278,6 +2474,17 @@
   "last_seen": "2026-11-30",
   "state": "active"
  },
+ "greenhouse:veeamsoftware": {
+  "kind": "greenhouse",
+  "board": "veeamsoftware",
+  "name": "Veeam Software",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "candidate",
+  "via": "1 mechanical/aerospace internship on the lists (e.g. AI & Automation Engineering Intern - Summer 2027)",
+  "engineering": true,
+  "last_seen": "2026-09-11"
+ },
  "greenhouse:verkada": {
   "kind": "greenhouse",
   "board": "verkada",
@@ -2325,6 +2532,17 @@
   "state": "active",
   "last_ok": "2026-11-30"
  },
+ "icims:careers-berkley.icims.com": {
+  "kind": "icims",
+  "host": "careers-berkley.icims.com",
+  "name": "W.R. Berkley",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "candidate",
+  "via": "1 mechanical/aerospace internship on the lists (e.g. Automation Engineering Co-Op)",
+  "engineering": true,
+  "last_seen": "2026-04-14"
+ },
  "icims:careers-cirrusaircraft.icims.com": {
   "kind": "icims",
   "host": "careers-cirrusaircraft.icims.com",
@@ -2334,6 +2552,18 @@
   "state": "active",
   "via": "list link (2026-10-19)",
   "last_seen": "2026-11-03",
+  "last_ok": "2026-11-30"
+ },
+ "icims:careers-daifuku-america.icims.com": {
+  "kind": "icims",
+  "host": "careers-daifuku-america.icims.com",
+  "name": "Daifuku",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "active",
+  "via": "list link (2026-02-23)",
+  "last_seen": "2026-02-23",
+  "label": "Daifuku",
   "last_ok": "2026-11-30"
  },
  "icims:careers-gd-ots.icims.com": {
@@ -2537,6 +2767,21 @@
   "last_ok": "2026-11-30",
   "validated": "2026-11-22"
  },
+ "icims:careers-resonetics.icims.com": {
+  "kind": "icims",
+  "host": "careers-resonetics.icims.com",
+  "name": "Resonetics",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "active",
+  "via": "1 mechanical/aerospace internship on the lists (e.g. AI Automation Engineer Intern Co-op)",
+  "engineering": true,
+  "last_seen": "2026-08-31",
+  "label": "Resonetics",
+  "tried": "2026-11-30",
+  "last_ok": "2026-11-30",
+  "validated": "2026-11-30"
+ },
  "icims:careers-sri.icims.com": {
   "kind": "icims",
   "host": "careers-sri.icims.com",
@@ -2624,7 +2869,7 @@
   "state": "active",
   "via": "4 mechanical/aerospace internships on the lists (e.g. Hardware Engineering Co-op)",
   "engineering": true,
-  "last_seen": "2026-09-17"
+  "last_seen": "2026-11-30"
  },
  "jazzhr:aerotech": {
   "kind": "jazzhr",
@@ -2909,6 +3154,18 @@
   "state": "active",
   "last_ok": "2026-11-30"
  },
+ "lever:ambirobotics": {
+  "kind": "lever",
+  "board": "ambirobotics",
+  "name": "Ambi Robotics",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "active",
+  "via": "list link (2026-08-21)",
+  "last_seen": "2026-08-21",
+  "label": "Ambi Robotics",
+  "last_ok": "2026-11-30"
+ },
  "lever:anysignal": {
   "kind": "lever",
   "board": "anysignal",
@@ -2924,6 +3181,17 @@
   "error": "HTTP 404",
   "fail_since": "2026-11-22",
   "next_try": "2026-12-04"
+ },
+ "lever:aprio": {
+  "kind": "lever",
+  "board": "Aprio",
+  "name": "Aprio",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "candidate",
+  "via": "1 mechanical/aerospace internship on the lists (e.g. Intern AI & Automation Engineering)",
+  "engineering": true,
+  "last_seen": "2026-04-09"
  },
  "lever:arraylabs.io": {
   "kind": "lever",
@@ -2944,7 +3212,7 @@
   "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Mechatronics Engineering Intern)",
   "engineering": true,
-  "last_seen": "2026-03-26",
+  "last_seen": "2026-04-22",
   "label": "Bright Machines",
   "tried": "2026-11-22",
   "last_ok": "2026-11-30",
@@ -2993,7 +3261,7 @@
   "first_seen": "2026-11-05",
   "fails": 0,
   "engineering": true,
-  "last_seen": "2026-10-29",
+  "last_seen": "2026-11-30",
   "state": "active",
   "label": "Diversified Automation",
   "last_ok": "2026-11-30"
@@ -3068,6 +3336,18 @@
   "fails": 0,
   "last_seen": "2026-11-30",
   "state": "active",
+  "last_ok": "2026-11-30"
+ },
+ "lever:humble-robotics": {
+  "kind": "lever",
+  "board": "humble-robotics",
+  "name": "Humble Robotics",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "active",
+  "via": "list link (2026-10-21)",
+  "last_seen": "2026-10-21",
+  "label": "Humble Robotics",
   "last_ok": "2026-11-30"
  },
  "lever:ispace-inc": {
@@ -3152,6 +3432,17 @@
   "last_ok": "2026-11-30",
   "validated": "2026-11-22"
  },
+ "lever:pattern": {
+  "kind": "lever",
+  "board": "pattern",
+  "name": "Pattern",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "candidate",
+  "via": "1 mechanical/aerospace internship on the lists (e.g. AI Automation Engineer Intern)",
+  "engineering": true,
+  "last_seen": "2026-10-22"
+ },
  "lever:pivotal": {
   "kind": "lever",
   "board": "pivotal",
@@ -3226,6 +3517,17 @@
   "state": "active",
   "last_ok": "2026-11-30"
  },
+ "lever:shopreli": {
+  "kind": "lever",
+  "board": "shopreli",
+  "name": "Reli",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "candidate",
+  "via": "1 mechanical/aerospace internship on the lists (e.g. Data and Automation Engineer Intern)",
+  "engineering": true,
+  "last_seen": "2025-12-26"
+ },
  "lever:simberobotics": {
   "kind": "lever",
   "board": "SimbeRobotics",
@@ -3235,7 +3537,7 @@
   "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Hardware / Mechanical Engineering Intern — Spring & Summer 2)",
   "engineering": true,
-  "last_seen": "2026-10-24",
+  "last_seen": "2026-11-30",
   "label": "Simbe Robotics",
   "tried": "2026-11-22",
   "last_ok": "2026-11-30",
@@ -3499,6 +3801,18 @@
   "last_ok": "2026-11-30",
   "validated": "2026-11-23"
  },
+ "oracle:ekiz.fa.em2.oraclecloud.com/cx": {
+  "kind": "oracle",
+  "host": "ekiz.fa.em2.oraclecloud.com",
+  "site": "CX",
+  "name": "Carmeuse",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "candidate",
+  "via": "1 mechanical/aerospace internship on the lists (e.g. Automation Engineer Intern)",
+  "engineering": true,
+  "last_seen": "2026-09-08"
+ },
  "oracle:emit.fa.ca3.oraclecloud.com/cx_2001": {
   "kind": "oracle",
   "host": "emit.fa.ca3.oraclecloud.com",
@@ -3565,7 +3879,7 @@
   "first_seen": "2026-11-19",
   "fails": 0,
   "engineering": true,
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-11-30",
   "state": "active",
   "last_ok": "2026-11-30"
  },
@@ -3632,7 +3946,7 @@
   "state": "active",
   "via": "2 mechanical/aerospace internships on the lists (e.g. Intern Thermal Testing Engineer)",
   "engineering": true,
-  "last_seen": "2026-03-19",
+  "last_seen": "2026-05-28",
   "label": "Coherent",
   "tried": "2026-11-23",
   "last_ok": "2026-11-30",
@@ -3675,7 +3989,7 @@
   "first_seen": "2026-11-05",
   "fails": 0,
   "engineering": true,
-  "last_seen": "2026-11-02",
+  "last_seen": "2026-11-30",
   "state": "active"
  },
  "oracle:iadugs.fa.ocs.oraclecloud.com/cx_1001": {
@@ -3803,6 +4117,18 @@
   "last_seen": "2026-11-30",
   "last_ok": "2026-11-30"
  },
+ "rippling:mytra": {
+  "kind": "rippling",
+  "board": "mytra",
+  "name": "Mytra",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "active",
+  "via": "list link (2026-09-18)",
+  "last_seen": "2026-11-30",
+  "label": "Mytra",
+  "last_ok": "2026-11-30"
+ },
  "rippling:overland-ai": {
   "kind": "rippling",
   "board": "overland-ai",
@@ -3813,6 +4139,33 @@
   "via": "list link (2026-11-20)",
   "last_seen": "2026-11-30",
   "last_ok": "2026-11-30"
+ },
+ "rippling:rev-robotics": {
+  "kind": "rippling",
+  "board": "rev-robotics",
+  "name": "REV Robotics",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "active",
+  "via": "list link (2026-09-17)",
+  "last_seen": "2026-09-17",
+  "label": "REV Robotics",
+  "last_ok": "2026-11-30"
+ },
+ "rippling:theguarantors-open-positions": {
+  "kind": "rippling",
+  "board": "theguarantors-open-positions",
+  "name": "TheGuarantors",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "active",
+  "via": "1 mechanical/aerospace internship on the lists (e.g. AI Automation Engineer Intern)",
+  "engineering": true,
+  "last_seen": "2026-05-21",
+  "label": "TheGuarantors",
+  "tried": "2026-11-30",
+  "last_ok": "2026-11-30",
+  "validated": "2026-11-30"
  },
  "rippling:torus": {
   "kind": "rippling",
@@ -3894,7 +4247,7 @@
   "state": "active",
   "via": "13 mechanical/aerospace internships on the lists (e.g. Vehicle Test Engineering Intern)",
   "engineering": true,
-  "last_seen": "2026-11-04"
+  "last_seen": "2026-11-30"
  },
  "smartrecruiters:continental": {
   "kind": "smartrecruiters",
@@ -3944,7 +4297,7 @@
   "state": "active",
   "via": "4 mechanical/aerospace internships on the lists (e.g. Robotics Engineer Intern)",
   "engineering": true,
-  "last_seen": "2026-11-16",
+  "last_seen": "2026-11-30",
   "label": "Intuitive Surgical",
   "last_ok": "2026-11-30"
  },
@@ -4087,6 +4440,18 @@
   "tried": "2026-11-23",
   "last_ok": "2026-11-30",
   "validated": "2026-11-23"
+ },
+ "successfactors:careers.agcocorp.com": {
+  "kind": "successfactors",
+  "host": "careers.agcocorp.com",
+  "name": "AGCO",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "active",
+  "via": "list link (2025-11-15)",
+  "last_seen": "2026-11-30",
+  "label": "AGCO",
+  "last_ok": "2026-11-30"
  },
  "successfactors:careers.gulfstream.com": {
   "kind": "successfactors",
@@ -4294,6 +4659,19 @@
   "label": "Atomos Space",
   "last_ok": "2026-11-30"
  },
+ "workable:baker-hughes": {
+  "kind": "workable",
+  "board": "baker-hughes",
+  "name": "Baker Hughes",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "active",
+  "via": "name probe (robotics_companies)",
+  "last_seen": "2026-11-30",
+  "engineering": true,
+  "label": "Baker Hughes",
+  "last_ok": "2026-11-30"
+ },
  "workable:barnes-aerospace": {
   "kind": "workable",
   "board": "barnes-aerospace",
@@ -4396,6 +4774,19 @@
   "last_ok": "2026-11-30",
   "validated": "2026-11-23"
  },
+ "workable:dematic": {
+  "kind": "workable",
+  "board": "dematic",
+  "name": "Dematic",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "active",
+  "via": "name probe (robotics_companies)",
+  "last_seen": "2026-11-30",
+  "engineering": true,
+  "label": "Dematic",
+  "last_ok": "2026-11-30"
+ },
  "workable:dyson": {
   "kind": "workable",
   "board": "dyson",
@@ -4432,6 +4823,18 @@
   "last_seen": "2026-11-21",
   "engineering": true,
   "label": "Exponent",
+  "last_ok": "2026-11-30"
+ },
+ "workable:flexion-robotics": {
+  "kind": "workable",
+  "board": "flexion-robotics",
+  "name": "Flexion Robotics",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "active",
+  "via": "list link (2026-08-08)",
+  "last_seen": "2026-08-08",
+  "label": "Flexion Robotics",
   "last_ok": "2026-11-30"
  },
  "workable:frontier": {
@@ -4483,6 +4886,43 @@
   "label": "Hedron Space",
   "last_ok": "2026-11-30"
  },
+ "workable:hyperlight": {
+  "kind": "workable",
+  "board": "hyperlight",
+  "name": "HyperLight",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "candidate",
+  "via": "1 mechanical/aerospace internship on the lists (e.g. R&D Operations & Automation Engineer Intern)",
+  "engineering": true,
+  "last_seen": "2026-09-29"
+ },
+ "workable:ingersoll-rand": {
+  "kind": "workable",
+  "board": "ingersoll-rand",
+  "name": "Ingersoll Rand",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "active",
+  "via": "name probe (robotics_companies)",
+  "last_seen": "2026-11-30",
+  "engineering": true,
+  "label": "Ingersoll Rand",
+  "last_ok": "2026-11-30"
+ },
+ "workable:irobot": {
+  "kind": "workable",
+  "board": "irobot",
+  "name": "Irobot",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "active",
+  "via": "name probe (robotics_companies)",
+  "last_seen": "2026-11-30",
+  "engineering": true,
+  "label": "Irobot",
+  "last_ok": "2026-11-30"
+ },
  "workable:kodiak-robotics": {
   "kind": "workable",
   "board": "kodiak-robotics",
@@ -4494,6 +4934,19 @@
   "last_seen": "2026-11-22",
   "engineering": true,
   "label": "Kodiak Robotics",
+  "last_ok": "2026-11-30"
+ },
+ "workable:komatsu": {
+  "kind": "workable",
+  "board": "komatsu",
+  "name": "Komatsu",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "active",
+  "via": "name probe (robotics_companies)",
+  "last_seen": "2026-11-30",
+  "engineering": true,
+  "label": "Komatsu",
   "last_ok": "2026-11-30"
  },
  "workable:kratos": {
@@ -4578,7 +5031,7 @@
   "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Mechatronics Engineer Intern)",
   "engineering": true,
-  "last_seen": "2026-08-11",
+  "last_seen": "2026-11-30",
   "label": "Red Rabbit Robotics",
   "tried": "2026-11-23",
   "last_ok": "2026-11-30",
@@ -4593,7 +5046,7 @@
   "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Mechanical & Test Engineering Intern (Spring 2027))",
   "engineering": true,
-  "last_seen": "2026-11-03",
+  "last_seen": "2026-11-30",
   "label": "Rise Robotics",
   "tried": "2026-11-23",
   "last_ok": "2026-11-30",
@@ -4608,7 +5061,7 @@
   "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Robotics Engineer Co-op Intern)",
   "engineering": true,
-  "last_seen": "2026-08-08",
+  "last_seen": "2026-11-30",
   "label": "Sorting Robotics",
   "tried": "2026-11-23",
   "last_ok": "2026-11-30",
@@ -4700,7 +5153,7 @@
   "first_seen": "2026-11-05",
   "fails": 0,
   "engineering": true,
-  "last_seen": "2026-11-09",
+  "last_seen": "2026-11-30",
   "state": "active",
   "last_ok": "2026-11-30"
  },
@@ -4936,6 +5389,17 @@
   "state": "active",
   "last_ok": "2026-11-30"
  },
+ "workday:bakerhughes.wd5.myworkdayjobs.com/bakerhughes": {
+  "kind": "workday",
+  "host": "bakerhughes.wd5.myworkdayjobs.com",
+  "site": "BakerHughes",
+  "name": "Baker Hughes",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "active",
+  "via": "list link (2026-11-30)",
+  "last_seen": "2026-11-30"
+ },
  "workday:barr.wd1.myworkdayjobs.com/barrcareers": {
   "kind": "workday",
   "host": "barr.wd1.myworkdayjobs.com",
@@ -4978,7 +5442,7 @@
   "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Test Engineering Intern)",
   "engineering": true,
-  "last_seen": "2025-11-25",
+  "last_seen": "2026-11-24",
   "label": "Bloom Energy",
   "tried": "2026-11-24",
   "last_ok": "2026-11-30",
@@ -5047,7 +5511,7 @@
   "first_seen": "2026-11-05",
   "fails": 0,
   "engineering": true,
-  "last_seen": "2026-11-24",
+  "last_seen": "2026-11-30",
   "state": "active",
   "last_ok": "2026-11-30"
  },
@@ -5059,7 +5523,7 @@
   "first_seen": "2026-11-05",
   "fails": 0,
   "engineering": true,
-  "last_seen": "2026-09-03",
+  "last_seen": "2026-11-30",
   "state": "active",
   "last_ok": "2026-11-30"
  },
@@ -5157,7 +5621,7 @@
   "first_seen": "2026-11-05",
   "fails": 0,
   "engineering": true,
-  "last_seen": "2026-11-02",
+  "last_seen": "2026-11-30",
   "state": "active"
  },
  "workday:cartech.wd5.myworkdayjobs.com/ctcexternal": {
@@ -5184,7 +5648,7 @@
   "state": "candidate",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Engineering Intern - Product Development Track)",
   "engineering": true,
-  "last_seen": "2026-07-02"
+  "last_seen": "2026-11-30"
  },
  "workday:cat.wd5.myworkdayjobs.com/solarturbines": {
   "kind": "workday",
@@ -5197,6 +5661,18 @@
   "last_seen": "2026-11-24",
   "state": "active",
   "last_ok": "2026-11-30"
+ },
+ "workday:cbrands.wd5.myworkdayjobs.com/cbi_external_careers": {
+  "kind": "workday",
+  "host": "cbrands.wd5.myworkdayjobs.com",
+  "site": "CBI_External_Careers",
+  "name": "Constellation Brands",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "candidate",
+  "via": "1 mechanical/aerospace internship on the lists (e.g. AI and Automation Engineering Intern)",
+  "engineering": true,
+  "last_seen": "2026-11-04"
  },
  "workday:chartermfg.wd5.myworkdayjobs.com/charter_careers": {
   "kind": "workday",
@@ -5251,6 +5727,22 @@
   "state": "active",
   "last_ok": "2026-11-30"
  },
+ "workday:cox.wd1.myworkdayjobs.com/cox_external_career_site_1": {
+  "kind": "workday",
+  "host": "cox.wd1.myworkdayjobs.com",
+  "site": "Cox_External_Career_Site_1",
+  "name": "Cox",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "active",
+  "via": "1 mechanical/aerospace internship on the lists (e.g. Intelligent Automation Engineering Intern)",
+  "engineering": true,
+  "last_seen": "2025-09-13",
+  "label": "Cox",
+  "tried": "2026-11-30",
+  "last_ok": "2026-11-30",
+  "validated": "2026-11-30"
+ },
  "workday:cranecompany.wd5.myworkdayjobs.com/careers": {
   "kind": "workday",
   "host": "cranecompany.wd5.myworkdayjobs.com",
@@ -5258,7 +5750,7 @@
   "name": "Crane",
   "first_seen": "2026-11-05",
   "fails": 0,
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "state": "active",
   "last_ok": "2026-11-30"
  },
@@ -5326,6 +5818,22 @@
   "error": "Workday shows its maintenance page for this site: an outage, or the company moved to another hiring system",
   "fail_since": "2026-11-20",
   "next_try": "2026-12-06"
+ },
+ "workday:digikey.wd5.myworkdayjobs.com/digi-key": {
+  "kind": "workday",
+  "host": "digikey.wd5.myworkdayjobs.com",
+  "site": "digi-key",
+  "name": "DigiKey",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "active",
+  "via": "1 mechanical/aerospace internship on the lists (e.g. Application Engineering – Intern Industrial Automation)",
+  "engineering": true,
+  "last_seen": "2025-11-30",
+  "label": "DigiKey",
+  "tried": "2026-11-30",
+  "last_ok": "2026-11-30",
+  "validated": "2026-11-30"
  },
  "workday:disney.wd5.myworkdayjobs.com/disneycareerdc": {
   "kind": "workday",
@@ -5460,6 +5968,18 @@
   "last_seen": "2026-11-30",
   "state": "active",
   "last_ok": "2026-11-30"
+ },
+ "workday:firstnational.wd12.myworkdayjobs.com/fnbocareers": {
+  "kind": "workday",
+  "host": "firstnational.wd12.myworkdayjobs.com",
+  "site": "fnbocareers",
+  "name": "FNBO",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "candidate",
+  "via": "1 mechanical/aerospace internship on the lists (e.g. Banking Automation Engineer Intern)",
+  "engineering": true,
+  "last_seen": "2026-10-09"
  },
  "workday:flextronics.wd1.myworkdayjobs.com/careers": {
   "kind": "workday",
@@ -5610,7 +6130,7 @@
   "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Hardware Automation and Test Engineering Intern - Spring/Sum)",
   "engineering": true,
-  "last_seen": "2026-09-09",
+  "last_seen": "2026-11-30",
   "label": "GE Vernova (only_confidential_executive_recruiting)",
   "tried": "2026-11-24",
   "last_ok": "2026-11-30",
@@ -5626,7 +6146,7 @@
   "state": "active",
   "via": "2 mechanical/aerospace internships on the lists (e.g. Hardware Automation and Test Engineering Intern - Spring/Sum)",
   "engineering": true,
-  "last_seen": "2026-10-20",
+  "last_seen": "2026-11-30",
   "last_ok": "2026-11-30",
   "validated": "2026-11-20"
  },
@@ -5651,7 +6171,7 @@
   "first_seen": "2026-11-05",
   "fails": 0,
   "engineering": true,
-  "last_seen": "2026-11-02",
+  "last_seen": "2026-11-16",
   "state": "active",
   "label": "GlobalFoundries",
   "last_ok": "2026-11-30"
@@ -5674,9 +6194,22 @@
   "first_seen": "2026-11-06",
   "fails": 0,
   "engineering": true,
-  "last_seen": "2026-11-02",
+  "last_seen": "2026-11-30",
   "state": "active",
   "label": "Gorbel",
+  "last_ok": "2026-11-30"
+ },
+ "workday:graco.wd501.myworkdayjobs.com/graco_careers": {
+  "kind": "workday",
+  "host": "graco.wd501.myworkdayjobs.com",
+  "site": "Graco_Careers",
+  "name": "Graco",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "active",
+  "via": "list link (2026-03-12)",
+  "last_seen": "2026-11-30",
+  "label": "Graco",
   "last_ok": "2026-11-30"
  },
  "workday:granite.wd1.myworkdayjobs.com/careers": {
@@ -5990,7 +6523,7 @@
   "state": "active",
   "via": "2 mechanical/aerospace internships on the lists (e.g. RSD Intern - Test Engineering)",
   "engineering": true,
-  "last_seen": "2026-11-09",
+  "last_seen": "2026-11-30",
   "label": "KION Group",
   "tried": "2026-11-25",
   "last_ok": "2026-11-30",
@@ -6096,6 +6629,18 @@
   "last_ok": "2026-11-30",
   "validated": "2026-11-25"
  },
+ "workday:liveramp.wd5.myworkdayjobs.com/liverampcareers": {
+  "kind": "workday",
+  "host": "liveramp.wd5.myworkdayjobs.com",
+  "site": "LiveRampCareers",
+  "name": "LiveRamp",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "candidate",
+  "via": "1 mechanical/aerospace internship on the lists (e.g. AI/Automation Engineer Intern)",
+  "engineering": true,
+  "last_seen": "2026-06-01"
+ },
  "workday:lumentum.wd5.myworkdayjobs.com/lite": {
   "kind": "workday",
   "host": "lumentum.wd5.myworkdayjobs.com",
@@ -6197,6 +6742,31 @@
   "last_seen": "2026-11-04",
   "state": "active"
  },
+ "workday:medtronic.wd1.myworkdayjobs.com/medtroniccareers": {
+  "kind": "workday",
+  "host": "medtronic.wd1.myworkdayjobs.com",
+  "site": "MedtronicCareers",
+  "name": "Medtronic",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "active",
+  "via": "list link (2025-09-09)",
+  "last_seen": "2026-11-19",
+  "last_ok": "2026-11-30"
+ },
+ "workday:medtronic.wd1.myworkdayjobs.com/redeploymentmedtroniccareers": {
+  "kind": "workday",
+  "host": "medtronic.wd1.myworkdayjobs.com",
+  "site": "redeploymentmedtroniccareers",
+  "name": "Medtronic",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "active",
+  "via": "list link (2026-01-05)",
+  "last_seen": "2026-08-27",
+  "label": "Medtronic (redeploymentmedtroniccareers)",
+  "last_ok": "2026-11-30"
+ },
  "workday:menasha.wd12.myworkdayjobs.com/menashacorp": {
   "kind": "workday",
   "host": "menasha.wd12.myworkdayjobs.com",
@@ -6238,7 +6808,7 @@
   "first_seen": "2026-11-06",
   "fails": 0,
   "engineering": true,
-  "last_seen": "2026-04-22",
+  "last_seen": "2026-07-13",
   "state": "active",
   "label": "Microchip Technology",
   "last_ok": "2026-11-30"
@@ -6329,6 +6899,18 @@
   "state": "active",
   "last_ok": "2026-11-30"
  },
+ "workday:mosaic.wd5.myworkdayjobs.com/mosaic": {
+  "kind": "workday",
+  "host": "mosaic.wd5.myworkdayjobs.com",
+  "site": "mosaic",
+  "name": "Mosaic",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "candidate",
+  "via": "1 mechanical/aerospace internship on the lists (e.g. Operations & Automation Engineering Co-op/Intern)",
+  "engineering": true,
+  "last_seen": "2026-07-22"
+ },
  "workday:motorolasolutions.wd5.myworkdayjobs.com/careers": {
   "kind": "workday",
   "host": "motorolasolutions.wd5.myworkdayjobs.com",
@@ -6376,6 +6958,47 @@
   "state": "active",
   "last_ok": "2026-11-30"
  },
+ "workday:nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers": {
+  "kind": "workday",
+  "host": "nordsonhcm.wd501.myworkdayjobs.com",
+  "site": "nordsoncareers",
+  "name": "Nordson",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "active",
+  "via": "list link (2026-10-07)",
+  "last_seen": "2026-11-30",
+  "label": "Nordson",
+  "last_ok": "2026-11-30"
+ },
+ "workday:novanta.wd5.myworkdayjobs.com/novanta-careers": {
+  "kind": "workday",
+  "host": "novanta.wd5.myworkdayjobs.com",
+  "site": "Novanta-Careers",
+  "name": "Novanta",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "active",
+  "via": "1 mechanical/aerospace internship on the lists (e.g. Engineering Intern - ATI Industrial Automation)",
+  "engineering": true,
+  "last_seen": "2025-09-26",
+  "label": "Novanta",
+  "tried": "2026-11-30",
+  "last_ok": "2026-11-30",
+  "validated": "2026-11-30"
+ },
+ "workday:nphosting.wd5.myworkdayjobs.com/fdfcareers": {
+  "kind": "workday",
+  "host": "nphosting.wd5.myworkdayjobs.com",
+  "site": "FDFCareers",
+  "name": "FirstDay Foundation",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "candidate",
+  "via": "1 mechanical/aerospace internship on the lists (e.g. AI Automation Engineer Intern)",
+  "engineering": true,
+  "last_seen": "2026-04-23"
+ },
  "workday:nvent.wd5.myworkdayjobs.com/nvent": {
   "kind": "workday",
   "host": "nvent.wd5.myworkdayjobs.com",
@@ -6421,7 +7044,7 @@
   "first_seen": "2026-11-18",
   "fails": 8,
   "engineering": true,
-  "last_seen": "2026-09-22",
+  "last_seen": "2026-10-06",
   "state": "repair",
   "label": "NXP Semiconductors",
   "error": "Workday shows its maintenance page for this site: an outage, or the company moved to another hiring system",
@@ -6453,7 +7076,7 @@
   "first_seen": "2026-11-05",
   "fails": 0,
   "engineering": true,
-  "last_seen": "2026-10-20",
+  "last_seen": "2026-11-30",
   "state": "active",
   "last_ok": "2026-11-30"
  },
@@ -6524,6 +7147,30 @@
   "last_ok": "2026-11-30",
   "validated": "2026-11-25"
  },
+ "workday:polaris.wd5.myworkdayjobs.com/polarisjobs": {
+  "kind": "workday",
+  "host": "polaris.wd5.myworkdayjobs.com",
+  "site": "PolarisJobs",
+  "name": "Polaris",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "active",
+  "via": "list link (2026-11-05)",
+  "last_seen": "2026-11-05",
+  "last_ok": "2026-11-30"
+ },
+ "workday:polarsemi.wd501.myworkdayjobs.com/polar": {
+  "kind": "workday",
+  "host": "polarsemi.wd501.myworkdayjobs.com",
+  "site": "Polar",
+  "name": "Polar Semiconductor",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "candidate",
+  "via": "1 mechanical/aerospace internship on the lists (e.g. OT Automation Engineer Intern)",
+  "engineering": true,
+  "last_seen": "2026-09-10"
+ },
  "workday:radiancetech.wd12.myworkdayjobs.com/radiance_external": {
   "kind": "workday",
   "host": "radiancetech.wd12.myworkdayjobs.com",
@@ -6561,7 +7208,7 @@
   "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Engineering Co-op - Mechanical)",
   "engineering": true,
-  "last_seen": "2026-05-23",
+  "last_seen": "2026-11-30",
   "label": "Regal Rexnord",
   "tried": "2026-11-25",
   "last_ok": "2026-11-30",
@@ -6593,7 +7240,7 @@
   "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Test Engineering Intern)",
   "engineering": true,
-  "last_seen": "2026-10-14",
+  "last_seen": "2026-11-30",
   "last_ok": "2026-11-30",
   "validated": "2026-11-20",
   "label": "Rockwell Automation (External-Rockwell-Automation-Early-Careers)"
@@ -6606,7 +7253,7 @@
   "first_seen": "2026-11-05",
   "fails": 0,
   "engineering": true,
-  "last_seen": "2026-11-17",
+  "last_seen": "2026-11-30",
   "state": "active",
   "last_ok": "2026-11-30"
  },
@@ -6620,6 +7267,18 @@
   "last_seen": "2026-11-30",
   "state": "active",
   "last_ok": "2026-11-30"
+ },
+ "workday:sanofi.wd3.myworkdayjobs.com/sanoficareers": {
+  "kind": "workday",
+  "host": "sanofi.wd3.myworkdayjobs.com",
+  "site": "SanofiCareers",
+  "name": "Sanofi",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "candidate",
+  "via": "1 mechanical/aerospace internship on the lists (e.g. Laboratory Automation Engineer Co-op)",
+  "engineering": true,
+  "last_seen": "2026-10-22"
  },
  "workday:saputo.wd5.myworkdayjobs.com/saputo_external_careers": {
   "kind": "workday",
@@ -6773,6 +7432,22 @@
   "state": "active",
   "last_ok": "2026-11-30"
  },
+ "workday:sonos.wd1.myworkdayjobs.com/sonos": {
+  "kind": "workday",
+  "host": "sonos.wd1.myworkdayjobs.com",
+  "site": "Sonos",
+  "name": "Sonos",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "active",
+  "via": "1 mechanical/aerospace internship on the lists (e.g. IT Automation Engineering Intern)",
+  "engineering": true,
+  "last_seen": "2026-02-18",
+  "label": "Sonos",
+  "tried": "2026-11-30",
+  "last_ok": "2026-11-30",
+  "validated": "2026-11-30"
+ },
  "workday:starfish.wd501.myworkdayjobs.com/careers": {
   "kind": "workday",
   "host": "starfish.wd501.myworkdayjobs.com",
@@ -6792,7 +7467,7 @@
   "first_seen": "2026-11-05",
   "fails": 0,
   "engineering": true,
-  "last_seen": "2026-11-25",
+  "last_seen": "2026-11-30",
   "state": "active",
   "last_ok": "2026-11-30"
  },
@@ -6806,7 +7481,7 @@
   "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Mechanical Engineering Intern - Summer 2027)",
   "engineering": true,
-  "last_seen": "2026-10-23",
+  "last_seen": "2026-11-20",
   "label": "STV",
   "tried": "2026-11-26",
   "last_ok": "2026-11-30",
@@ -6820,7 +7495,7 @@
   "first_seen": "2026-11-19",
   "fails": 4,
   "engineering": true,
-  "last_seen": "2025-09-15",
+  "last_seen": "2026-02-26",
   "state": "covered",
   "label": "Symbotic (Symbotic)",
   "error": "Workday shows its maintenance page for this site: an outage, or the company moved to another hiring system",
@@ -6837,7 +7512,7 @@
   "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Hardware Engineer Intern - Hardware Engineering)",
   "engineering": true,
-  "last_seen": "2026-09-21",
+  "last_seen": "2026-11-30",
   "last_ok": "2026-11-30",
   "validated": "2026-11-20",
   "label": "Symbotic (Symbotic)"
@@ -6857,6 +7532,35 @@
   "tried": "2026-11-26",
   "last_ok": "2026-11-30",
   "validated": "2026-11-26"
+ },
+ "workday:tel.wd3.myworkdayjobs.com/tel-careers": {
+  "kind": "workday",
+  "host": "tel.wd3.myworkdayjobs.com",
+  "site": "tel-careers",
+  "name": "Tokyo Electron",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "active",
+  "via": "2 mechanical/aerospace internships on the lists (e.g. Automation Engineer Intern)",
+  "engineering": true,
+  "last_seen": "2026-09-16",
+  "label": "Tokyo Electron",
+  "tried": "2026-11-30",
+  "last_ok": "2026-11-30",
+  "validated": "2026-11-30"
+ },
+ "workday:terex.wd1.myworkdayjobs.com/terexcareers": {
+  "kind": "workday",
+  "host": "terex.wd1.myworkdayjobs.com",
+  "site": "terexcareers",
+  "name": "Terex",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "active",
+  "via": "list link (2025-11-01)",
+  "last_seen": "2025-11-01",
+  "label": "Terex",
+  "last_ok": "2026-11-30"
  },
  "workday:thales.wd3.myworkdayjobs.com/careers": {
   "kind": "workday",
@@ -6957,7 +7661,7 @@
   "first_seen": "2026-11-05",
   "fails": 0,
   "engineering": true,
-  "last_seen": "2026-11-12",
+  "last_seen": "2026-11-30",
   "state": "active",
   "last_ok": "2026-11-30"
  },
@@ -7032,7 +7736,7 @@
   "state": "active",
   "via": "2 mechanical/aerospace internships on the lists (e.g. Test Engineer Intern)",
   "engineering": true,
-  "last_seen": "2026-08-31",
+  "last_seen": "2026-11-30",
   "label": "Vermeer",
   "tried": "2026-11-26",
   "last_ok": "2026-11-30",
@@ -7050,6 +7754,18 @@
   "state": "active",
   "label": "Viavi Solutions",
   "last_ok": "2026-11-30"
+ },
+ "workday:walmart.wd5.myworkdayjobs.com/walmartexternal": {
+  "kind": "workday",
+  "host": "walmart.wd5.myworkdayjobs.com",
+  "site": "WalmartExternal",
+  "name": "Walmart",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "candidate",
+  "via": "1 mechanical/aerospace internship on the lists (e.g. Intern Conversion - 2026 Return Corporate Intern Manager - A)",
+  "engineering": true,
+  "last_seen": "2025-10-01"
  },
  "workday:wonder.wd1.myworkdayjobs.com/wg": {
   "kind": "workday",
@@ -7076,6 +7792,18 @@
   "fails": 0,
   "last_seen": "2026-11-24",
   "state": "active"
+ },
+ "workday:workday.wd5.myworkdayjobs.com/workday_early_career": {
+  "kind": "workday",
+  "host": "workday.wd5.myworkdayjobs.com",
+  "site": "Workday_Early_Career",
+  "name": "Workday",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "candidate",
+  "via": "1 mechanical/aerospace internship on the lists (e.g. Automation Engineer Intern)",
+  "engineering": true,
+  "last_seen": "2025-10-09"
  },
  "workday:xcelenergy.wd1.myworkdayjobs.com/external": {
   "kind": "workday",

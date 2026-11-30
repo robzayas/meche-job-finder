@@ -1,16 +1,25 @@
-# 7 new internships, 2 deadlines soon, 10 sources failing (Nov 30)
+# 116 new internships, 2 deadlines soon, 5 sources failing (Nov 30)
 
 ## New since the last digest (best fits first)
 
+- **81** AGCO: [Design Engineering Intern - Summer 2027](https://careers.agcocorp.com/job/Beloit-Design-Engineering-Intern-Summer-2027-KS/1446447000/) · Beloit, KS, US · posted 2026-11-28 · All engineering
 - **78** Mind Robotics: [Supply Chain Intern, Mechanical & Actuators](https://jobs.ashbyhq.com/mindrobotics/e2278425-01cf-41fb-a96e-d7a72371acf6) · Palo Alto · posted 2026-11-24 · All engineering
+- **73** AGCO: [Engineering Internship Program - Summer 2027](https://careers.agcocorp.com/job/Jackson-Engineering-Internship-Program-Summer-2027-MN/1425058000/) · Jackson, MN, US · posted 2026-11-26 · Robotics & machinery
+- **73** AGCO: [Engineering Internship Program - Summer 2027](https://careers.agcocorp.com/job/Hesston-Engineering-Internship-Program-Summer-2027-KS-67062/1425054400/) · Hesston, KS, US · posted 2026-11-26 · Robotics & machinery
 - **71** Parsons: [Co-op Trainee (Mechanical Engineering) (Saudi National)](https://parsons.wd5.myworkdayjobs.com/Search/job/SA---Riyadh/Co-op-Trainee--Mechanical-Engineering---Saudi-National-_R189120) · SA - Riyadh · posted 2026-11-29 · Summer 2027
+- **68** Graco: [Manufacturing Engineering Intern](https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/North-Canton-Ohio-USA/Manufacturing-Engineering-Intern_R0023570-1) · North Canton, Ohio, USA · posted 2026-11-16 · Robotics & machinery
+- **64** Krones: [Industrial/Manufacturing Engineer Intern](https://www.google.com/search?q=Krones+%22Industrial%2FManufacturing+Engineer+Intern%22) · Franklin, WI, United States · listed 2026-11-15 on intern-list.com · Robotics & machinery
+- **62** Graco: [Quality Engineering Co-op](https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Rogers-Minnesota-USA-David-Koch-Center/Quality-Engineering-Co-op--January---August-2027-_R0023573) · Rogers, Minnesota, USA (David Koch Center) · posted 2026-11-16 · Robotics & machinery
+- **58** Parsons: [Co-op Trainee (Agriculture Engineering) (Saudi National)](https://parsons.wd5.myworkdayjobs.com/Search/job/SA---Riyadh/Co-op-Trainee--Agriculture-Engineering---Saudi-National-_R189126) · SA - Riyadh · posted 2026-11-30 · Summer 2027
+- **56** AGCO: [Environmental, Health & Safety Intern](https://careers.agcocorp.com/job/Beloit-Environmental%2C-Health-&-Safety-Intern-KS/1421759300/) · Beloit, KS, US · posted 2026-11-15 · Robotics & machinery
+- **56** Bobcat Company: [Test Engineer Student Experience - Spring 2027](https://www.google.com/search?q=Bobcat+Company+%22Test+Engineer+Student+Experience+-+Spring+2027%22) · Bismarck, ND, United States · listed 2026-11-29 on intern-list.com · Robotics & machinery
+- **56** Bobcat Company: [Design Engineer Student Experience - Spring 2027](https://www.google.com/search?q=Bobcat+Company+%22Design+Engineer+Student+Experience+-+Spring+2027%22) · Bismarck, ND, United States · listed 2026-11-28 on intern-list.com · Robotics & machinery
+- **56** Bobcat Company: [Test Engineer Student Experience - Summer 2027](https://www.google.com/search?q=Bobcat+Company+%22Test+Engineer+Student+Experience+-+Summer+2027%22) · Bismarck, ND, United States · listed 2026-11-26 on intern-list.com · Robotics & machinery
 - **55** Crane: [Quality Intern](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/West-Caldwell-New-Jersey/Quality-Intern_JR102967) · West Caldwell, New Jersey · posted 2026-11-30 · All engineering
-- **52** Relativity Space: [Mechanical Engineer Intern (CAD Administrator)](https://www.google.com/search?q=Relativity+Space+%22Mechanical+Engineer+Intern+%28CAD+Administrator%29%22) · Long Beach, CA, United States · listed 2026-11-18 on intern-list.com · Summer 2027
-- **46** Rockwell Automation: [Intern, Mechanical Design Engineer](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/East-Setauket-New-York-United-States/Summer-Intern--Mechanical-Engineer_R26-8671-1) · East Setauket, New York, United States · posted 2026-11-30 · All engineering
-- **46** Rockwell Automation (External-Rockwell-Automation-Early-Careers): [Intern, Mechanical Design Engineer](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/East-Setauket-New-York-United-States/Summer-Intern--Mechanical-Engineer_R26-8671) · East Setauket, New York, United States · posted 2026-11-30 · All engineering
-- **36** Huntington Ingalls Industries: [INDUSTRIAL HYGIENIST SKILLBRIDGE INTERN](https://careers.huntingtoningalls.com/job/Newport-News-INDUSTRIAL-HYGIENIST-SKILLBRIDGE-INTERN-Virg/1350394300/) · Newport News, Virginia, United States · posted 2026-11-30 · All engineering
+- **55** Matic Robots: [Manufacturing Design Engineer Intern](https://www.google.com/search?q=Matic+Robots+%22Manufacturing+Design+Engineer+Intern%22) · Menlo Park, CA, United States · listed 2026-11-20 on intern-list.com · Robotics & machinery
+- ...and 101 more
 
-All 10 newly found (3 only in All opportunities): https://robzayas.github.io/meche-job-finder/#unread
+All 125 newly found (9 only in All opportunities): https://robzayas.github.io/meche-job-finder/#unread
 
 ## Program deadlines in the next 3 weeks (verified on the official pages)
 
@@ -19,14 +28,9 @@ All 10 newly found (3 only in All opportunities): https://robzayas.github.io/mec
 
 ## Collection problems
 
-- Hitachi: stale — Workday shows its maintenance page for this site: an outage, or the company moved to another hiring system (never worked) — check by hand: https://gtsgbu.wd3.myworkdayjobs.com/Careers
-- Mii: stale — Workday shows its maintenance page for this site: an outage, or the company moved to another hiring system (never worked) — check by hand: https://mii.wd5.myworkdayjobs.com/universityrecruiting
-- Plexus: stale — Workday shows its maintenance page for this site: an outage, or the company moved to another hiring system (never worked) — check by hand: https://plexus.wd5.myworkdayjobs.com/Plexus_Careers
 - Trane Technologies: stale — no search results in page (last worked 2026-11-27) — check by hand: https://careers.tranetechnologies.com/global/en/search-results?keywords=intern
 - Dawn Aerospace: stale — HTTP 404 (last worked 2026-11-25) — check by hand: https://job-boards.greenhouse.io/dawnaerospace
-- 10x Genomics: stale — HTTP 404 (never worked) — check by hand: https://job-boards.greenhouse.io/10xgenomics
-- AnySignal: stale — HTTP 404 (never worked) — check by hand: https://jobs.lever.co/anysignal
-- Atomic Semi: stale — HTTP 404 (never worked) — check by hand: https://jobs.ashbyhq.com/atomicsemi
+- Verne Robotics: failed — HTTP 404 (never worked) — check by hand: https://jobs.ashbyhq.com/Verne%20Robotics
 - Dell Technologies (External): stale — skipped: retry scheduled for 2026-12-06 after 6 failed runs (Workday shows its maintenance page for this site: an outage, or the company moved to another hiring system) (never worked) — check by hand: https://dell.wd1.myworkdayjobs.com/External
 - NXP Semiconductors: stale — skipped: retry scheduled for 2026-12-04 after 8 failed runs (Workday shows its maintenance page for this site: an outage, or the company moved to another hiring system) (never worked) — check by hand: https://nxp.wd3.myworkdayjobs.com/careers
 - 2 sources read only partly this run (postings they didn't return are kept, not treated as closed)
