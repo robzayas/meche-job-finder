@@ -555,45 +555,65 @@
   "kubota": {
    "d": "2026-11-30",
    "r": "no board found on Greenhouse, Lever, Ashby, SmartRecruiters or Workable"
+  },
+  "kuka": {
+   "d": "2026-11-30",
+   "r": "workable:kuka (0 openings)"
+  },
+  "manitowoc": {
+   "d": "2026-11-30",
+   "r": "no board found on Greenhouse, Lever, Ashby, SmartRecruiters or Workable"
+  },
+  "mercury marine": {
+   "d": "2026-11-30",
+   "r": "no board found on Greenhouse, Lever, Ashby, SmartRecruiters or Workable"
+  },
+  "mitsubishi heavy": {
+   "d": "2026-11-30",
+   "r": "no board found on Greenhouse, Lever, Ashby, SmartRecruiters or Workable"
+  },
+  "sarcos": {
+   "d": "2026-11-30",
+   "r": "no board found on Greenhouse, Lever, Ashby, SmartRecruiters or Workable"
+  },
+  "teradyne": {
+   "d": "2026-11-30",
+   "r": "no board found on Greenhouse, Lever, Ashby, SmartRecruiters or Workable"
+  },
+  "timken": {
+   "d": "2026-11-30",
+   "r": "no board found on Greenhouse, Lever, Ashby, SmartRecruiters or Workable"
+  },
+  "universal robots": {
+   "d": "2026-11-30",
+   "r": "no board found on Greenhouse, Lever, Ashby, SmartRecruiters or Workable"
+  },
+  "vecna": {
+   "d": "2026-11-30",
+   "r": "no board found on Greenhouse, Lever, Ashby, SmartRecruiters or Workable"
+  },
+  "volvo construction": {
+   "d": "2026-11-30",
+   "r": "no board found on Greenhouse, Lever, Ashby, SmartRecruiters or Workable"
+  },
+  "yaskawa": {
+   "d": "2026-11-30",
+   "r": "no board found on Greenhouse, Lever, Ashby, SmartRecruiters or Workable"
   }
  },
  "report": {
   "date": "2026-11-30",
   "added": [
    {
-    "name": "Baker Hughes",
-    "kind": "workable",
-    "via": "name probe (robotics_companies)",
-    "openings": 0
-   },
-   {
-    "name": "Dematic",
-    "kind": "workable",
-    "via": "name probe (robotics_companies)",
-    "openings": 0
-   },
-   {
-    "name": "Ingersoll Rand",
-    "kind": "workable",
-    "via": "name probe (robotics_companies)",
-    "openings": 0
-   },
-   {
-    "name": "Irobot",
-    "kind": "workable",
-    "via": "name probe (robotics_companies)",
-    "openings": 0
-   },
-   {
-    "name": "Komatsu",
+    "name": "Kuka",
     "kind": "workable",
     "via": "name probe (robotics_companies)",
     "openings": 0
    }
   ],
   "states": {
-   "active": 581,
-   "candidate": 25,
+   "active": 593,
+   "candidate": 15,
    "covered": 7,
    "repair": 4,
    "moved": 1
@@ -604,7 +624,7 @@
     "kind": "greenhouse",
     "via": "list link",
     "link": "https://job-boards.greenhouse.io/dawnaerospace",
-    "fails": 12,
+    "fails": 13,
     "error": "HTTP 404",
     "next_try": "2026-12-14",
     "last_ok": "2026-11-25",
@@ -640,7 +660,7 @@
     "kind": "ashby",
     "via": "list link (2026-07-04)",
     "link": "https://jobs.ashbyhq.com/Verne%20Robotics",
-    "fails": 1,
+    "fails": 2,
     "error": "HTTP 404",
     "next_try": "2026-11-30",
     "last_ok": "",
@@ -820,6 +840,18 @@
     "moved_to": ""
    },
    {
+    "name": "LiveRamp",
+    "kind": "workday",
+    "via": "1 mechanical/aerospace internship on the lists (e.g. AI/Automation Engineer Intern)",
+    "link": "https://liveramp.wd5.myworkdayjobs.com/LiveRampCareers",
+    "fails": 0,
+    "error": "",
+    "next_try": "",
+    "last_ok": "",
+    "since": "",
+    "moved_to": ""
+   },
+   {
     "name": "Mii",
     "kind": "workday",
     "via": "1 mechanical/aerospace internship on the lists (e.g. Design Engineer Intern (Wood Truss))",
@@ -832,34 +864,10 @@
     "moved_to": ""
    },
    {
-    "name": "Plexus",
+    "name": "Mosaic",
     "kind": "workday",
-    "via": "2 mechanical/aerospace internships on the lists (e.g. Intern Hardware Engineer)",
-    "link": "https://plexus.wd5.myworkdayjobs.com/Plexus_Careers",
-    "fails": 5,
-    "error": "Workday shows its maintenance page for this site: an outage, or the company moved to another hiring system",
-    "next_try": "2026-12-04",
-    "last_ok": "",
-    "since": "2026-11-25",
-    "moved_to": ""
-   },
-   {
-    "name": "FNBO",
-    "kind": "workday",
-    "via": "1 mechanical/aerospace internship on the lists (e.g. Banking Automation Engineer Intern)",
-    "link": "https://firstnational.wd12.myworkdayjobs.com/fnbocareers",
-    "fails": 0,
-    "error": "",
-    "next_try": "",
-    "last_ok": "",
-    "since": "",
-    "moved_to": ""
-   },
-   {
-    "name": "Cloudflare",
-    "kind": "greenhouse",
-    "via": "1 mechanical/aerospace internship on the lists (e.g. Automation Engineer Intern)",
-    "link": "https://job-boards.greenhouse.io/cloudflare",
+    "via": "1 mechanical/aerospace internship on the lists (e.g. Operations & Automation Engineering Co-op/Intern)",
+    "link": "https://mosaic.wd5.myworkdayjobs.com/mosaic",
     "fails": 0,
     "error": "",
     "next_try": "",
@@ -880,70 +888,22 @@
     "moved_to": ""
    },
    {
-    "name": "Workday",
+    "name": "Plexus",
     "kind": "workday",
-    "via": "1 mechanical/aerospace internship on the lists (e.g. Automation Engineer Intern)",
-    "link": "https://workday.wd5.myworkdayjobs.com/Workday_Early_Career",
-    "fails": 0,
-    "error": "",
-    "next_try": "",
+    "via": "2 mechanical/aerospace internships on the lists (e.g. Intern Hardware Engineer)",
+    "link": "https://plexus.wd5.myworkdayjobs.com/Plexus_Careers",
+    "fails": 5,
+    "error": "Workday shows its maintenance page for this site: an outage, or the company moved to another hiring system",
+    "next_try": "2026-12-04",
     "last_ok": "",
-    "since": "",
+    "since": "2026-11-25",
     "moved_to": ""
    },
    {
-    "name": "Constellation Brands",
+    "name": "Polar Semiconductor",
     "kind": "workday",
-    "via": "1 mechanical/aerospace internship on the lists (e.g. AI and Automation Engineering Intern)",
-    "link": "https://cbrands.wd5.myworkdayjobs.com/CBI_External_Careers",
-    "fails": 0,
-    "error": "",
-    "next_try": "",
-    "last_ok": "",
-    "since": "",
-    "moved_to": ""
-   },
-   {
-    "name": "LiveRamp",
-    "kind": "workday",
-    "via": "1 mechanical/aerospace internship on the lists (e.g. AI/Automation Engineer Intern)",
-    "link": "https://liveramp.wd5.myworkdayjobs.com/LiveRampCareers",
-    "fails": 0,
-    "error": "",
-    "next_try": "",
-    "last_ok": "",
-    "since": "",
-    "moved_to": ""
-   },
-   {
-    "name": "Veeam Software",
-    "kind": "greenhouse",
-    "via": "1 mechanical/aerospace internship on the lists (e.g. AI & Automation Engineering Intern - Summer 2027)",
-    "link": "https://job-boards.greenhouse.io/veeamsoftware",
-    "fails": 0,
-    "error": "",
-    "next_try": "",
-    "last_ok": "",
-    "since": "",
-    "moved_to": ""
-   },
-   {
-    "name": "Carmeuse",
-    "kind": "oracle",
-    "via": "1 mechanical/aerospace internship on the lists (e.g. Automation Engineer Intern)",
-    "link": "https://ekiz.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/requisitions?keyword=intern",
-    "fails": 0,
-    "error": "",
-    "next_try": "",
-    "last_ok": "",
-    "since": "",
-    "moved_to": ""
-   },
-   {
-    "name": "W.R. Berkley",
-    "kind": "icims",
-    "via": "1 mechanical/aerospace internship on the lists (e.g. Automation Engineering Co-Op)",
-    "link": "https://careers-berkley.icims.com/jobs/search?ss=1&searchKeyword=intern",
+    "via": "1 mechanical/aerospace internship on the lists (e.g. OT Automation Engineer Intern)",
+    "link": "https://polarsemi.wd501.myworkdayjobs.com/Polar",
     "fails": 0,
     "error": "",
     "next_try": "",
@@ -976,70 +936,10 @@
     "moved_to": ""
    },
    {
-    "name": "Reli",
-    "kind": "lever",
-    "via": "1 mechanical/aerospace internship on the lists (e.g. Data and Automation Engineer Intern)",
-    "link": "https://jobs.lever.co/shopreli",
-    "fails": 0,
-    "error": "",
-    "next_try": "",
-    "last_ok": "",
-    "since": "",
-    "moved_to": ""
-   },
-   {
-    "name": "Aprio",
-    "kind": "lever",
-    "via": "1 mechanical/aerospace internship on the lists (e.g. Intern AI & Automation Engineering)",
-    "link": "https://jobs.lever.co/Aprio",
-    "fails": 0,
-    "error": "",
-    "next_try": "",
-    "last_ok": "",
-    "since": "",
-    "moved_to": ""
-   },
-   {
-    "name": "Polar Semiconductor",
+    "name": "Workday",
     "kind": "workday",
-    "via": "1 mechanical/aerospace internship on the lists (e.g. OT Automation Engineer Intern)",
-    "link": "https://polarsemi.wd501.myworkdayjobs.com/Polar",
-    "fails": 0,
-    "error": "",
-    "next_try": "",
-    "last_ok": "",
-    "since": "",
-    "moved_to": ""
-   },
-   {
-    "name": "Mosaic",
-    "kind": "workday",
-    "via": "1 mechanical/aerospace internship on the lists (e.g. Operations & Automation Engineering Co-op/Intern)",
-    "link": "https://mosaic.wd5.myworkdayjobs.com/mosaic",
-    "fails": 0,
-    "error": "",
-    "next_try": "",
-    "last_ok": "",
-    "since": "",
-    "moved_to": ""
-   },
-   {
-    "name": "Pattern",
-    "kind": "lever",
-    "via": "1 mechanical/aerospace internship on the lists (e.g. AI Automation Engineer Intern)",
-    "link": "https://jobs.lever.co/pattern",
-    "fails": 0,
-    "error": "",
-    "next_try": "",
-    "last_ok": "",
-    "since": "",
-    "moved_to": ""
-   },
-   {
-    "name": "HyperLight",
-    "kind": "workable",
-    "via": "1 mechanical/aerospace internship on the lists (e.g. R&D Operations & Automation Engineer Intern)",
-    "link": "https://apply.workable.com/hyperlight",
+    "via": "1 mechanical/aerospace internship on the lists (e.g. Automation Engineer Intern)",
+    "link": "https://workday.wd5.myworkdayjobs.com/Workday_Early_Career",
     "fails": 0,
     "error": "",
     "next_try": "",
@@ -1215,9 +1115,9 @@
    }
   ],
   "probed": {
-   "done": 139,
+   "done": 150,
    "names": 431,
-   "found": 44
+   "found": 45
   }
  }
 }

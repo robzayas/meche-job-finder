@@ -276,7 +276,9 @@
   "fails": 0,
   "state": "active",
   "via": "list link (2026-11-30)",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-11-30",
+  "label": "Droyd Robotics",
+  "last_ok": "2026-11-30"
  },
  "ashby:eightsleep": {
   "kind": "ashby",
@@ -626,7 +628,9 @@
   "fails": 0,
   "state": "active",
   "via": "list link (2026-11-30)",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-11-30",
+  "label": "One Robot",
+  "last_ok": "2026-11-30"
  },
  "ashby:outpost": {
   "kind": "ashby",
@@ -678,6 +682,18 @@
   "via": "list link (2026-07-30)",
   "last_seen": "2026-11-30",
   "label": "Persona AI (persona.ai)",
+  "last_ok": "2026-11-30"
+ },
+ "ashby:pivotrobotics": {
+  "kind": "ashby",
+  "board": "pivotrobotics",
+  "name": "Pivot Robotics",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "active",
+  "via": "list link (2026-08-20)",
+  "last_seen": "2026-08-20",
+  "label": "Pivot Robotics",
   "last_ok": "2026-11-30"
  },
  "ashby:reflect-orbital": {
@@ -906,7 +922,7 @@
   "board": "Verne%20Robotics",
   "name": "Verne Robotics",
   "first_seen": "2026-11-30",
-  "fails": 1,
+  "fails": 2,
   "state": "repair",
   "via": "list link (2026-07-04)",
   "last_seen": "2026-07-04",
@@ -1362,17 +1378,21 @@
   "name": "Cloudflare",
   "first_seen": "2026-11-30",
   "fails": 0,
-  "state": "candidate",
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Automation Engineer Intern)",
   "engineering": true,
-  "last_seen": "2026-04-02"
+  "last_seen": "2026-04-02",
+  "label": "Cloudflare",
+  "tried": "2026-11-30",
+  "last_ok": "2026-11-30",
+  "validated": "2026-11-30"
  },
  "greenhouse:dawnaerospace": {
   "kind": "greenhouse",
   "board": "dawnaerospace",
   "name": "Dawn Aerospace",
   "first_seen": "2026-10-28",
-  "fails": 12,
+  "fails": 13,
   "last_seen": "2026-11-11",
   "state": "repair",
   "last_ok": "2026-11-25",
@@ -1726,7 +1746,7 @@
   "state": "active",
   "via": "list link (2025-09-17)",
   "last_seen": "2026-08-24",
-  "label": "Kodiak Robotics (kodiak)",
+  "label": "Kodiak Robotics",
   "last_ok": "2026-11-30"
  },
  "greenhouse:leolabsinc": {
@@ -2480,10 +2500,14 @@
   "name": "Veeam Software",
   "first_seen": "2026-11-30",
   "fails": 0,
-  "state": "candidate",
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. AI & Automation Engineering Intern - Summer 2027)",
   "engineering": true,
-  "last_seen": "2026-09-11"
+  "last_seen": "2026-09-11",
+  "label": "Veeam Software",
+  "tried": "2026-11-30",
+  "last_ok": "2026-11-30",
+  "validated": "2026-11-30"
  },
  "greenhouse:verkada": {
   "kind": "greenhouse",
@@ -2538,10 +2562,14 @@
   "name": "W.R. Berkley",
   "first_seen": "2026-11-30",
   "fails": 0,
-  "state": "candidate",
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Automation Engineering Co-Op)",
   "engineering": true,
-  "last_seen": "2026-04-14"
+  "last_seen": "2026-04-14",
+  "label": "W.R. Berkley",
+  "tried": "2026-11-30",
+  "last_ok": "2026-11-30",
+  "validated": "2026-11-30"
  },
  "icims:careers-cirrusaircraft.icims.com": {
   "kind": "icims",
@@ -3188,10 +3216,14 @@
   "name": "Aprio",
   "first_seen": "2026-11-30",
   "fails": 0,
-  "state": "candidate",
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Intern AI & Automation Engineering)",
   "engineering": true,
-  "last_seen": "2026-04-09"
+  "last_seen": "2026-04-09",
+  "label": "Aprio",
+  "tried": "2026-11-30",
+  "last_ok": "2026-11-30",
+  "validated": "2026-11-30"
  },
  "lever:arraylabs.io": {
   "kind": "lever",
@@ -3438,10 +3470,14 @@
   "name": "Pattern",
   "first_seen": "2026-11-30",
   "fails": 0,
-  "state": "candidate",
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. AI Automation Engineer Intern)",
   "engineering": true,
-  "last_seen": "2026-10-22"
+  "last_seen": "2026-10-22",
+  "label": "Pattern",
+  "tried": "2026-11-30",
+  "last_ok": "2026-11-30",
+  "validated": "2026-11-30"
  },
  "lever:pivotal": {
   "kind": "lever",
@@ -3523,10 +3559,14 @@
   "name": "Reli",
   "first_seen": "2026-11-30",
   "fails": 0,
-  "state": "candidate",
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Data and Automation Engineer Intern)",
   "engineering": true,
-  "last_seen": "2025-12-26"
+  "last_seen": "2025-12-26",
+  "label": "Reli",
+  "tried": "2026-11-30",
+  "last_ok": "2026-11-30",
+  "validated": "2026-11-30"
  },
  "lever:simberobotics": {
   "kind": "lever",
@@ -3808,10 +3848,14 @@
   "name": "Carmeuse",
   "first_seen": "2026-11-30",
   "fails": 0,
-  "state": "candidate",
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Automation Engineer Intern)",
   "engineering": true,
-  "last_seen": "2026-09-08"
+  "last_seen": "2026-09-08",
+  "label": "Carmeuse",
+  "tried": "2026-11-30",
+  "last_ok": "2026-11-30",
+  "validated": "2026-11-30"
  },
  "oracle:emit.fa.ca3.oraclecloud.com/cx_2001": {
   "kind": "oracle",
@@ -4892,10 +4936,14 @@
   "name": "HyperLight",
   "first_seen": "2026-11-30",
   "fails": 0,
-  "state": "candidate",
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. R&D Operations & Automation Engineer Intern)",
   "engineering": true,
-  "last_seen": "2026-09-29"
+  "last_seen": "2026-09-29",
+  "label": "HyperLight",
+  "tried": "2026-11-30",
+  "last_ok": "2026-11-30",
+  "validated": "2026-11-30"
  },
  "workable:ingersoll-rand": {
   "kind": "workable",
@@ -4933,7 +4981,7 @@
   "via": "name probe (discover seeds)",
   "last_seen": "2026-11-22",
   "engineering": true,
-  "label": "Kodiak Robotics",
+  "label": "Kodiak Robotics (kodiak-robotics)",
   "last_ok": "2026-11-30"
  },
  "workable:komatsu": {
@@ -4959,6 +5007,19 @@
   "via": "name probe (aerospace_companies)",
   "last_seen": "2026-11-22",
   "label": "Kratos",
+  "last_ok": "2026-11-30"
+ },
+ "workable:kuka": {
+  "kind": "workable",
+  "board": "kuka",
+  "name": "Kuka",
+  "first_seen": "2026-11-30",
+  "fails": 0,
+  "state": "active",
+  "via": "name probe (robotics_companies)",
+  "last_seen": "2026-11-30",
+  "engineering": true,
+  "label": "Kuka",
   "last_ok": "2026-11-30"
  },
  "workable:mercury-systems": {
@@ -5398,7 +5459,9 @@
   "fails": 0,
   "state": "active",
   "via": "list link (2026-11-30)",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-11-30",
+  "label": "Baker Hughes (BakerHughes)",
+  "last_ok": "2026-11-30"
  },
  "workday:barr.wd1.myworkdayjobs.com/barrcareers": {
   "kind": "workday",
@@ -5669,10 +5732,14 @@
   "name": "Constellation Brands",
   "first_seen": "2026-11-30",
   "fails": 0,
-  "state": "candidate",
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. AI and Automation Engineering Intern)",
   "engineering": true,
-  "last_seen": "2026-11-04"
+  "last_seen": "2026-11-04",
+  "label": "Constellation Brands",
+  "tried": "2026-11-30",
+  "last_ok": "2026-11-30",
+  "validated": "2026-11-30"
  },
  "workday:chartermfg.wd5.myworkdayjobs.com/charter_careers": {
   "kind": "workday",
@@ -5976,10 +6043,14 @@
   "name": "FNBO",
   "first_seen": "2026-11-30",
   "fails": 0,
-  "state": "candidate",
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Banking Automation Engineer Intern)",
   "engineering": true,
-  "last_seen": "2026-10-09"
+  "last_seen": "2026-10-09",
+  "label": "FNBO",
+  "tried": "2026-11-30",
+  "last_ok": "2026-11-30",
+  "validated": "2026-11-30"
  },
  "workday:flextronics.wd1.myworkdayjobs.com/careers": {
   "kind": "workday",

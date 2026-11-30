@@ -1,4 +1,4 @@
-# 116 new internships, 2 deadlines soon, 5 sources failing (Nov 30)
+# 122 new internships, 2 deadlines soon, 5 sources failing (Nov 30)
 
 ## New since the last digest (best fits first)
 
@@ -6,6 +6,7 @@
 - **78** Mind Robotics: [Supply Chain Intern, Mechanical & Actuators](https://jobs.ashbyhq.com/mindrobotics/e2278425-01cf-41fb-a96e-d7a72371acf6) · Palo Alto · posted 2026-11-24 · All engineering
 - **73** AGCO: [Engineering Internship Program - Summer 2027](https://careers.agcocorp.com/job/Jackson-Engineering-Internship-Program-Summer-2027-MN/1425058000/) · Jackson, MN, US · posted 2026-11-26 · Robotics & machinery
 - **73** AGCO: [Engineering Internship Program - Summer 2027](https://careers.agcocorp.com/job/Hesston-Engineering-Internship-Program-Summer-2027-KS-67062/1425054400/) · Hesston, KS, US · posted 2026-11-26 · Robotics & machinery
+- **71** Airbus: [#Discover I 2027-2028 Systems Installation Intern](https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe-Area/XMLNAME--Discover-I-2027-2028-Systems-Installation-Intern_JR10454799) · Getafe Area · posted 2026-11-30 · All engineering
 - **71** Parsons: [Co-op Trainee (Mechanical Engineering) (Saudi National)](https://parsons.wd5.myworkdayjobs.com/Search/job/SA---Riyadh/Co-op-Trainee--Mechanical-Engineering---Saudi-National-_R189120) · SA - Riyadh · posted 2026-11-29 · Summer 2027
 - **68** Graco: [Manufacturing Engineering Intern](https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/North-Canton-Ohio-USA/Manufacturing-Engineering-Intern_R0023570-1) · North Canton, Ohio, USA · posted 2026-11-16 · Robotics & machinery
 - **64** Krones: [Industrial/Manufacturing Engineer Intern](https://www.google.com/search?q=Krones+%22Industrial%2FManufacturing+Engineer+Intern%22) · Franklin, WI, United States · listed 2026-11-15 on intern-list.com · Robotics & machinery
@@ -16,10 +17,9 @@
 - **56** Bobcat Company: [Design Engineer Student Experience - Spring 2027](https://www.google.com/search?q=Bobcat+Company+%22Design+Engineer+Student+Experience+-+Spring+2027%22) · Bismarck, ND, United States · listed 2026-11-28 on intern-list.com · Robotics & machinery
 - **56** Bobcat Company: [Test Engineer Student Experience - Summer 2027](https://www.google.com/search?q=Bobcat+Company+%22Test+Engineer+Student+Experience+-+Summer+2027%22) · Bismarck, ND, United States · listed 2026-11-26 on intern-list.com · Robotics & machinery
 - **55** Crane: [Quality Intern](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/West-Caldwell-New-Jersey/Quality-Intern_JR102967) · West Caldwell, New Jersey · posted 2026-11-30 · All engineering
-- **55** Matic Robots: [Manufacturing Design Engineer Intern](https://www.google.com/search?q=Matic+Robots+%22Manufacturing+Design+Engineer+Intern%22) · Menlo Park, CA, United States · listed 2026-11-20 on intern-list.com · Robotics & machinery
-- ...and 101 more
+- ...and 107 more
 
-All 125 newly found (9 only in All opportunities): https://robzayas.github.io/meche-job-finder/#unread
+All 131 newly found (9 only in All opportunities): https://robzayas.github.io/meche-job-finder/#unread
 
 ## Program deadlines in the next 3 weeks (verified on the official pages)
 

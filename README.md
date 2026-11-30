@@ -98,7 +98,7 @@ history fills more of that in.
 ## Today's top matches
 
 <!-- JOBS:START -->
-**262 Summer 2027 aerospace matches** (98 in Robotics & machinery, 2 in Motorsports, 10 Fall 2027 near home, 960 in All engineering, 249 leads without a direct link) as of Nov 30, 2026. Full list with filters: **[open the job page](https://robzayas.github.io/meche-job-finder/)**
+**269 Summer 2027 aerospace matches** (103 in Robotics & machinery, 2 in Motorsports, 10 Fall 2027 near home, 971 in All engineering, 243 leads without a direct link) as of Nov 30, 2026. Full list with filters: **[open the job page](https://robzayas.github.io/meche-job-finder/)**
 
 | Fit | Company | Role | Preferred quals | Required quals | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|

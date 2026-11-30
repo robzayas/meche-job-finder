@@ -71,7 +71,10 @@
   "Astroforge": "2026-11-30",
   "AGCO": "2026-11-30",
   "Ambi Robotics": "2026-11-30",
-  "FNBO": "2026-11-30"
+  "FNBO": "2026-11-30",
+  "Amp Robotics": "2026-11-30",
+  "Aprio": "2026-11-30",
+  "LiveRamp": "2026-11-30"
  },
  "runs": [
   {
@@ -1013,6 +1016,37 @@
      "misses": [],
      "read": "full list of every opening",
      "openings": 80
+    }
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "boards": [
+    {
+     "source": "Amp Robotics",
+     "kind": "greenhouse",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "read": "full list, no title filter",
+     "openings": 6
+    },
+    {
+     "source": "Aprio",
+     "kind": "lever",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "read": "full list, no title filter",
+     "openings": 182
+    },
+    {
+     "source": "LiveRamp",
+     "kind": "workday",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "HTTP 403"
     }
    ]
   }
