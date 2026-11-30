@@ -10,19 +10,21 @@ import json
 import os
 import re
 
-from .util import FetchError, post_json
+from .util import FetchError, post_json, standing
 
 
 def profile_summary(profile: dict) -> str:
-    st = profile["student"]
+    st, se = profile["student"], profile.get("search", {})
+    year = int(se.get("year", 2027))
+    season = str(se.get("season", "summer")).title()
+    when = standing(max(0, 4 - (int(st["graduation_year"]) - year)))
     skills = "; ".join(f"{s['name']} (strength {s.get('weight', 1)}/3)" for s in profile.get("skill", []))
+    background = " ".join(str(st.get("summary") or "").split())
     return (
-        f"{st['major']} student at {st.get('school', 'a university')}, graduating May {st['graduation_year']} "
-        f"(a rising junior during Summer 2027). Experience: Formula SAE aerodynamics team "
-        f"(2D CFD parametric studies of a multi-element rear wing in STAR-CCM+, carbon-fiber wing "
-        f"fabrication with hand layup and vacuum bagging); designed, built, and flew a high-power rocket "
-        f"for NAR Level 1 with OpenRocket, SolidWorks, and a RocketPy flight simulation; submersible rover "
-        f"(top 5% of 481 teams); Arduino/C++ autonomous robot. Skills: {skills}."
+        f"{st['major']} student at {st.get('school', 'a university')}, graduating "
+        f"{st.get('graduation_month', 'May')} {st['graduation_year']} ({when} during {season} {year}). "
+        + (f"{background} " if background else "")
+        + f"Skills: {skills}."
     )
 
 
@@ -43,8 +45,8 @@ Description:
 {description}
 
 Judge how well this student fits the posting's actual requirements. Be honest and specific;
-a sophomore with project experience is competitive for many internships but not ones that
-need senior standing or graduate study. Respond with ONLY a JSON object, no other text:
+class projects and work experience make a student competitive for many internships, but not ones
+that need graduate study, a different major, or tools the student hasn't used. Respond with ONLY a JSON object, no other text:
 {{"fit": "strong" | "good" | "stretch" | "poor",
   "summary": "one sentence on why, naming the specific requirement or experience that decides it",
   "talking_point": "one resume item the student should lead with in this application"}}"""

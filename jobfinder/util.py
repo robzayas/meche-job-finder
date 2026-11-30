@@ -7,6 +7,7 @@ from __future__ import annotations
 import gzip
 import html
 import json
+import os
 import random
 import re
 import threading
@@ -15,7 +16,34 @@ import urllib.error
 import urllib.request
 from urllib.parse import urlparse
 
-USER_AGENT = "aero-job-finder/1.0 (personal internship search; github.com/jonasagront/aero-job-finder)"
+# GitHub Actions sets GITHUB_REPOSITORY ("owner/name"), so sites can see whose scan this is
+_REPO = os.environ.get("GITHUB_REPOSITORY", "")
+USER_AGENT = "job-finder/1.0 (personal internship search" + (f"; github.com/{_REPO}" if _REPO else "") + ")"
+CLASS_WORDS = ["freshman", "sophomore", "junior", "senior"]
+
+
+def page_url(profile: dict | None = None) -> str:
+    """The job page's address: [page] url in profile.toml if set, else the GitHub Pages address
+    of the repo this runs in (GitHub Actions sets GITHUB_REPOSITORY to "owner/name")."""
+    url = str(((profile or {}).get("page") or {}).get("url") or "").strip()
+    if url:
+        return url.rstrip("/") + "/"
+    repo = os.environ.get("GITHUB_REPOSITORY", "")
+    if "/" in repo:
+        owner, name = repo.split("/", 1)
+        if name.lower() == f"{owner.lower()}.github.io":
+            return f"https://{owner.lower()}.github.io/"
+        return f"https://{owner.lower()}.github.io/{name}/"
+    return "docs/index.html"
+
+
+def standing(completed_years: int) -> str:
+    """'a rising junior' for 2 years of school finished by the internship term."""
+    if completed_years <= 0:
+        return "an incoming freshman"
+    return "a rising " + CLASS_WORDS[min(3, completed_years)]
+
+
 PER_HOST = 6  # requests to one host at a time, so one site never gets the whole scan at once
 
 

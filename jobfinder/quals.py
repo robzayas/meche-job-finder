@@ -13,7 +13,7 @@ from __future__ import annotations
 import re
 
 from .match import CITIZEN_RX, CLEARANCE_RX, GPA_RX, GRAD_DEGREE_ONLY_RX
-from .util import compile_terms, hits
+from .util import CLASS_WORDS, compile_terms, hits
 
 REQ_HEAD = re.compile(
     r"(?i)qualifications|requirements|^(basic|minimum|required|must[- ]have|essential|skills)|"
@@ -32,14 +32,16 @@ COURSE_ONLY_RX = re.compile(r"(?i)course\s*work|\bcourses\b|\bclasses\b")
 BULLET = re.compile(r"^\s*(?:[-•*▪●◦]|\d+[.)])\s*")
 PLUS_RX = re.compile(r"(?i)\b(is a plus|a plus|nice to have|preferred|desired|bonus)\b")
 
-AERO_MAJOR_RX = re.compile(r"(?i)aerospace|aeronautic|astronautic|mechanical|\bstem\b|engineering discipline|"
-                           r"any engineering|engineering degree|engineering (major|program|field)")
+# Aerospace and mechanical majors are close cousins: a posting that lists only the other one is a partial match
+NEAR_MAJOR_RX = re.compile(r"(?i)aerospace|aeronautic|astronautic|mechanical")
+GENERIC_MAJOR_RX = re.compile(r"(?i)\bstem\b|engineering discipline|any engineering|engineering degree|"
+                              r"engineering (major|program|field)")
 # A field word right before "engineering" means a specific discipline, not engineering in general
-DISCIPLINE_RX = re.compile(r"(?i)(electrical|computer|software|systems|chemical|civil|industrial|marine|ocean|"
+DISCIPLINE_RX = re.compile(r"(?i)(electrical|electronics|computer|software|systems|chemical|civil|industrial|marine|ocean|"
                            r"manufacturing|materials|biomedical|nuclear|environmental|petroleum|optical|network|"
                            r"security|robotics|mechatronics)\W*(and\W+\w+\W+)?$")
 RELATED_FIELD_RX = re.compile(r"(?i)related (technical |engineering |stem |science )?(field|discipline|degree|major)|equivalent")
-OTHER_FIELD_RX = re.compile(r"(?i)electrical|computer (science|engineering)|software|information|chemical|civil|"
+OTHER_FIELD_RX = re.compile(r"(?i)electrical|electronics|computer (science|engineering)|software|information|chemical|civil|"
                             r"industrial|systems engineering|physics|mathematics|business|finance|data science|cyber|"
                             r"naval|marine|ocean|supply chain|logistics|health|safety|accounting")
 GRAD_LEVEL_RX = re.compile(r"(?i)(?<!under)graduate (school|study|studies|coursework|level|research)|master['’]?s|ph\.?d|doctoral")
@@ -134,6 +136,10 @@ class QualChecker:
         self.m = matcher
         st = profile["student"]
         self.major = st.get("major", "")
+        # "Mechanical Engineering" -> mechanical: a bullet naming it is your major
+        field = re.sub(r"(?i)\s*engineering\b.*", "", self.major).strip()
+        self.my_major_rx = re.compile(rf"(?i)\b{re.escape(field)}") if field else None
+        self.projects = st.get("projects") or "Your project experience"
         self.gpa = float(st.get("gpa") or 0)
         self.citizen = st.get("us_citizen")  # True / False / missing = unknown
         self.gaps = [(g["name"], g["aliases"]) for g in matcher.gaps]
@@ -176,9 +182,13 @@ class QualChecker:
         sm = STANDING_RX.search(b)
         if sm:
             words = sm.group(0).lower()
-            if "senior" in words:
-                return "missing", "Wants senior standing (you'll be a rising junior)"
-            return "met", "You'll be a rising junior"
+            # Years finished that the class word means: junior standing = 2, completed junior year = 3
+            need = next(i for i, w in enumerate(CLASS_WORDS) if w in words)
+            if re.search(r"completed|finished", words):
+                need += 1
+            if self.m.completed_years >= need:
+                return "met", f"You'll be {self.m.standing}"
+            return "missing", f"Wants {CLASS_WORDS[min(3, need)]} standing (you'll be {self.m.standing})"
         cm = CREDITS_RX.search(b)
         if cm:
             have = 30 * self.m.completed_years
@@ -193,8 +203,13 @@ class QualChecker:
         if DEGREE_RX.search(b) and not COURSE_ONLY_RX.search(b) and not CERT_RX.search(b):
             if GRAD_DEGREE_ONLY_RX.search(b) or (GRAD_LEVEL_RX.search(b) and not UNDERGRAD_RX.search(b)):
                 return "missing", "Asks for a graduate degree"
-            if AERO_MAJOR_RX.search(b):
+            if self.my_major_rx and self.my_major_rx.search(b):
                 return "met", f"You're {self.major}"
+            if NEAR_MAJOR_RX.search(b):
+                near = NEAR_MAJOR_RX.search(b).group(0).title()
+                return "partial", f"Lists {near} majors; {self.major} often counts as related"
+            if GENERIC_MAJOR_RX.search(b):
+                return "met", f"Engineering degree: {self.major} counts"
             # "a degree in Engineering" (any discipline) vs "Electrical Engineering"
             if any(not DISCIPLINE_RX.search(b[:m.start()]) for m in re.finditer(r"(?i)engineering", b)):
                 return "met", f"Engineering degree: {self.major} counts"
@@ -224,7 +239,7 @@ class QualChecker:
             tool, base = close[0]
             return "partial", f"Close: {tool.upper() if len(tool) <= 5 else tool.title()} ≈ {base}"
         if PROJECT_RX.search(b):
-            return "met", "Your Formula SAE, rocketry, and rover projects"
+            return "met", self.projects
         if INTEREST_RX.search(b):
             return "soft", ""
         took = [c for c, rx in self.courses if hits(rx, t)]

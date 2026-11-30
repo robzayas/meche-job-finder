@@ -7,6 +7,7 @@ GitHub Actions runs this every 5 hours and publishes docs/index.html.
 from __future__ import annotations
 
 import datetime as dt
+import hashlib
 import json
 import os
 import re
@@ -20,14 +21,14 @@ from urllib.parse import urlparse
 
 from jobfinder import audit, digest, discover, health, history, pipeline, popular, predict, programs
 from jobfinder import sources as sources_mod
-from jobfinder.ai import review_jobs
+from jobfinder.ai import profile_hash, review_jobs
 from jobfinder.geo import place_info
 from jobfinder.match import Matcher
 from jobfinder.quals import QualChecker
 from jobfinder.render import build_page, track_info, update_readme
 from jobfinder.sources import (LIST_ITEMS, fetch_all, fetch_description, fetch_posted_date, posting_closed,
                                source_tasks)
-from jobfinder.util import FetchError, job_key
+from jobfinder.util import FetchError, job_key, page_url
 
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data"
@@ -48,7 +49,6 @@ PROGRAMS_STATE = DATA / "programs.json"
 AUDIT_FILE = DATA / "coverage_audit.json"
 NOTIFY_LOG = DATA / "notify_log.json"
 DIGEST_FILE = DATA / "digest_preview.md"
-PAGE_URL = "https://jonasagront.github.io/aero-job-finder/"
 
 MAX_NEW_LOOKUPS = 500   # full-description lookups per run for list-only postings
 MAX_DATE_LOOKUPS = 300  # posting pages opened per run to find a missing posted date
@@ -92,12 +92,16 @@ def main() -> int:
     now = dt.datetime.now(dt.timezone.utc)
     today = now.date().isoformat()
     stamp = now.isoformat(timespec="seconds")
-    profile = tomllib.loads((ROOT / "profile.toml").read_text(encoding="utf-8"))
+    profile_text = (ROOT / "profile.toml").read_text(encoding="utf-8")
+    profile = tomllib.loads(profile_text)
+    # Saved with the postings, so a changed profile re-scores postings kept from the last run
+    profile_sig = hashlib.sha1(profile_text.encode("utf-8")).hexdigest()[:12]
     sources_cfg = tomllib.loads((ROOT / "sources.toml").read_text(encoding="utf-8"))
     try:
         program_cfg = tomllib.loads((ROOT / "programs.toml").read_text(encoding="utf-8")).get("program", [])
     except FileNotFoundError:
         program_cfg = []
+    PAGE_URL = page_url(profile)  # noqa: N806 - [page] url, or this repo's GitHub Pages address
     matcher = Matcher(profile, sources_cfg)
     matcher.qc = QualChecker(matcher, profile)
     pipeline.set_employers(sources_cfg)
@@ -316,7 +320,8 @@ def main() -> int:
     # Posted dates for postings whose source gave none: the date its own page gave
     # on an earlier run, then its page now, then a list with the same company + title.
     # Anything still undated shows as "Posting date unknown" with the day it was found.
-    old = {j["key"]: j for j in load_json(JOBS_FILE, {}).get("jobs", [])}
+    prev_doc = load_json(JOBS_FILE, {})
+    old = {j["key"]: j for j in prev_doc.get("jobs", [])}
     date_misses: dict = load_json(DATE_MISS_FILE, {})  # key -> date a page last showed no date
     undated = [j for j in candidates.values() if not j.get("posted")]
     for j in undated:
@@ -386,6 +391,23 @@ def main() -> int:
     scored = [j for j in scored if j["key"] not in closed]
     print(f"   {len(closed)} of {len(from_lists)} postings from lists dropped: closed on the company's own site")
 
+    # Postings kept from the last run (their source failed or was cut short this time) keep that
+    # run's scoring, unless profile.toml has changed since: then they're scored again against the
+    # current profile, from their saved description when there is one
+    if prev_doc.get("profile") != profile_sig:
+        live = {j["key"] for j in scored}
+        n_redo = 0
+        for k, j in list(old.items()):
+            if k in live:
+                continue
+            analysis, _ = matcher.analyze(dict(j, description=desc_cache.get(k, "")))
+            if analysis is None:
+                del old[k]
+            else:
+                old[k] = {f: v for f, v in j.items() if f not in analysis and f != "ai"} | analysis
+                n_redo += 1
+        print(f"   profile.toml changed since the last run: {n_redo} postings kept from it were re-scored")
+
     # 5) Merge with the last run: first-seen dates survive, and postings from sources that
     # failed or were cut short stay (marked stale) until they pass the age limit
     seen = pipeline.load_seen(SEEN_FILE)
@@ -400,8 +422,10 @@ def main() -> int:
     n = review_jobs(final, descriptions, profile, ai_cache)
     if n:
         print(f"6) Claude reviewed {n} postings")
+    ph = profile_hash(profile)
     for j in final:
-        if j["key"] in ai_cache:
+        j.pop("ai", None)
+        if ai_cache.get(j["key"], {}).get("profile") == ph:  # reviews written for an older profile aren't shown
             j["ai"] = ai_cache[j["key"]]
         j["geo"] = place_info(j.get("location", ""), home)
 
@@ -409,7 +433,7 @@ def main() -> int:
 
     # 7) Save
     keep_keys = {j["key"] for j in final}
-    save_json(JOBS_FILE, {"updated": stamp, "jobs": final})
+    save_json(JOBS_FILE, {"updated": stamp, "profile": profile_sig, "jobs": final})
     save_json(DESC_FILE, {k: v for k, v in desc_cache.items() if k in keep_keys or k in candidates})
     save_json(AI_FILE, {k: v for k, v in ai_cache.items() if k in keep_keys})
     save_json(MISS_FILE, {k: v for k, v in misses.items() if k in candidates})

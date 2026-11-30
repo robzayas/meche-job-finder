@@ -55,10 +55,11 @@ class PageBuild(unittest.TestCase):
         page = render.build_page([job(), job(key="le:2", title="Structures Intern")], [], PROFILE, NOW)
         with tempfile.TemporaryDirectory() as d:
             src, dst = Path(d) / "in.html", Path(d) / "out" / "index.html"
-            src.write_text(page.replace("<title>Aero Job Finder</title>", "<title>old</title>"), encoding="utf-8")
+            title = f"<title>{render.page_title(PROFILE)}</title>"
+            src.write_text(page.replace(title, "<title>old</title>"), encoding="utf-8")
             render.rebuild(src, dst, PROFILE)
             out = dst.read_text(encoding="utf-8")
-        self.assertIn("<title>Aero Job Finder</title>", out)
+        self.assertIn(title, out)
         self.assertEqual(embedded(out)["jobs"], embedded(page)["jobs"])
 
     def test_old_links_still_have_somewhere_to_land(self):

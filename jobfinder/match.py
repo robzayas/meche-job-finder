@@ -32,7 +32,7 @@ import re
 
 from .geo import is_remote, nearest
 from .sources import BOARD_KINDS
-from .util import compile_terms, hits
+from .util import compile_terms, hits, standing
 
 PREF_MAX, REQ_MAX, FIT_MAX, ELIG_MAX = 40, 25, 20, 15
 STRONG, GOOD = 72, 56  # tier cut-offs
@@ -99,6 +99,11 @@ MONTH_START_RX = re.compile(r"(?i)(may|june|september)\s+(?:\d{1,2},?\s+)?(20\d\
 MONTH_SEASON = {"may": "summer", "june": "summer", "september": "fall"}
 GRAD_RX = re.compile(r"(?i)graduat\w*")
 YEAR_RX = re.compile(r"(?<![0-9])(20[2-3]\d)(?![0-9])")
+# A year with the month or term before it ("December 2026", "Spring 2027"), for graduation windows
+GRAD_DATE_RX = re.compile(r"(?i)(?:\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?|\b(spring|summer|fall|autumn|winter))?,?\s*(?<![0-9])(20[2-3]\d)(?![0-9])")
+MONTH_NUM = {m: i for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct",
+                                          "nov", "dec"], 1)} | {"spring": 5, "summer": 8, "fall": 12,
+                                                                "autumn": 12, "winter": 12}
 GPA_RX = re.compile(
     r"(?i)(?:gpa|grade point average)[^.\n]{0,40}?([2-4]\.\d{1,2})"
     r"|([2-4]\.\d{1,2})\s*(?:/\s*4\.0\s*)?(?:cumulative\s*|overall\s*|minimum\s*)?(?:gpa|grade point)")
@@ -168,6 +173,10 @@ class Matcher:
         st = profile["student"]
         se = profile["search"]
         self.grad_year = int(st["graduation_year"])
+        # Optional graduation month ("December" or "Fall"), so a December 2027 graduate doesn't
+        # pass a "graduating by May 2027" window
+        self.grad_month = MONTH_NUM.get(str(st.get("graduation_month") or "").strip().lower()[:3]) or \
+            MONTH_NUM.get(str(st.get("graduation_month") or "").strip().lower())
         self.gpa = float(st.get("gpa") or 0)
         self.season = se.get("season", "summer").lower()
         self.year = int(se.get("year", 2027))
@@ -176,8 +185,10 @@ class Matcher:
         self.max_age = int(se.get("max_age_days", 150))
         self.us_only = bool(se.get("us_only", False))
         self.aero_only = bool(se.get("aerospace_companies_only", False))
-        # Years of school finished by the internship summer (2029 grad -> 2 -> rising junior)
+        # Years of school finished by the internship summer (2029 grad -> 2 -> rising junior,
+        # 2027 grad -> 4 -> rising senior)
         self.completed_years = max(0, 4 - (self.grad_year - self.year))
+        self.standing = standing(self.completed_years)
 
         rel = profile["relevance"]
         self.t_strong = compile_terms(rel["title_strong"])
@@ -403,14 +414,22 @@ class Matcher:
                 continue
             w = window.lower()
             lo, hi = min(years), max(years)
+            # (year, month) bounds when the window names months and the profile has a graduation month;
+            # an unnamed month stretches the window (January for a start, December for an end)
+            dates = [(int(y), MONTH_NUM.get((mo or term or "").lower()[:3]) or MONTH_NUM.get((term or "").lower()))
+                     for mo, term, y in GRAD_DATE_RX.findall(window) if 2025 <= int(y) <= 2032]
+            me = (self.grad_year, self.grad_month) if self.grad_month else None
+            first = min((y, mo or 1) for y, mo in dates) if dates else (lo, 1)
+            last = max((y, mo or 12) for y, mo in dates) if dates else (hi, 12)
             if re.search(r"or later|or after|and later|and beyond|after", w) and len(years) == 1:
-                ok = self.grad_year >= lo
+                ok = self.grad_year >= lo if not me else me >= first
             elif re.search(r"or (before|earlier|sooner)|no later than|prior to|by ", w) and len(years) == 1:
-                ok = self.grad_year <= hi
+                ok = self.grad_year <= hi if not me else me <= last
             elif len(years) >= 2:
-                ok = lo <= self.grad_year <= hi
+                ok = lo <= self.grad_year <= hi if not me else first <= me <= last
             else:
-                ok = self.grad_year == lo
+                named = [mo for y, mo in dates if y == lo and mo]
+                ok = self.grad_year == lo and (not me or not named or self.grad_month in named)
             label = f"{lo}" if lo == hi else f"{lo}\u2013{hi}"
             (oks if ok else problems).append(label)
         if problems:
@@ -426,7 +445,7 @@ class Matcher:
         m = COMPLETED_YEARS_RX.search(text)
         if m and WORDNUM[m.group(1).lower()] > self.completed_years:
             return "warn", f"Wants {WORDNUM[m.group(1).lower()]}+ years completed"
-        if SENIOR_ONLY_RX.search(text) and not JUNIOR_RX.search(text):
+        if SENIOR_ONLY_RX.search(text) and not JUNIOR_RX.search(text) and self.completed_years < 3:
             return "warn", "Seniors only?"
         return None
 

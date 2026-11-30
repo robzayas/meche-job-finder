@@ -1,10 +1,17 @@
-# Aero Job Finder
+# Roberto's Job Finder
 
 Every 5 hours this repo scans company career sites and internship lists for
-engineering internships, scores each one against my resume, and publishes the
-results to a page I can open on my phone.
+engineering internships, scores each one against my resume (B.S. Mechanical Engineering,
+UCF, graduating December 2027), and publishes the results to a page I can open on my phone.
+What it knows about me (skills, projects, coursework, what I still need to learn) lives in
+`profile.toml`.
 
-**Job page:** https://jonasagront.github.io/aero-job-finder/
+Forked from [jonasagront/aero-job-finder](https://github.com/jonasagront/aero-job-finder) and
+re-pointed at my resume and interests: mechanical design, structures and testing, at aerospace,
+defense, motorsport and general engineering companies.
+
+**Job page:** `https://<your-github-username>.github.io/<this-repo's-name>/` (the links in
+"Today's top matches" below point to the real address after the first scan)
 
 **New internships** and **Unread** sit in the top bar next to the update time; the rest are in the row of tabs:
 
@@ -89,77 +96,27 @@ history fills more of that in.
 ## Today's top matches
 
 <!-- JOBS:START -->
-**291 Summer 2027 aerospace matches** (2 in Motorsports, 14 Fall 2027 near home, 1001 in All engineering, 140 leads without a direct link) as of Nov 29, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/aero-job-finder/)**
-
-| Fit | Company | Role | Preferred quals | Required quals | Location | Posted | Apply |
-|---|---|---|---|---|---|---|---|
-| 88 | MIT Lincoln Laboratory | Summer Research Program Intern 2027, Mechanical Engineering (Group 07-71) | – | – | Lexington, MA, US | 2026-11-25 | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Mechanical-Engineering-%28Group-07-71%29-MA-02420/1434255400/) |
-| 85 | MIT Lincoln Laboratory | Summer Research Program Intern 2027, Advanced Sensor Systems and Test Beds (Group 03-33) | 1 of 1 | 4 of 4 | Lexington, MA, US | 2026-11-17 | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Advanced-Sensor-Systems-and-Test-Beds-%28Group-03-33%29-MA-02420/1441287700/) |
-| 85 | Lockheed Martin | Aeronautical Engineering Intern | 3 of 4 | 3 of 3 | King of Prussia, PA | 2026-11-23 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478125490) |
-| 85 | Sandia National Laboratories | Intern, R&D Graduate Year Round - Concentrating Solar Thermal Technologies, Onsite | – | 2 of 2 | Albuquerque, NM, USA | 2026-11-19 | [Apply](https://sandia.jobs/535112F90DDF471BB17D1255B71A36D925) |
-| 85 | Lockheed Martin | Satellite Operations Intern | 3.5 of 5 | 3 of 3 | Sunnyvale, CA | 2026-11-24 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477890213) |
-| 84 | Howmet Aerospace | Process Engineer Co-Op | 2 of 2 | 2 of 2 | LaPorte, IN, United States | 2026-11-20 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120667) |
-| 84 | Intuitive Machines | Structures and Design Intern | 3 of 5 | 3 of 3 | Houston, TX; Houston, TX | 2026-11-17 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&lang=en_US&locale=en_US&ccId=19000101_000001&jobId=9207523114195_165) |
-| 83 | Johns Hopkins Applied Physics Laboratory | 2027 Internship - Vehicle Design and Technologies Intern | – | – | Laurel, Maryland | 2026-11-18 | [Apply](https://careers.jhuapl.edu/jobs/60909) |
-| 82 | Safran Defense & Space | Mechanical Engineering Internship | – | 4 of 4 | Bedford, NH, US, 03110 | 2026-11-14 | [Apply](https://careers.safran-dsi.com/job/Bedford-Mechanical-Engineering-Internship-NH-03110/1431029700/) |
-| 82 | Scout Space | Mechanical Engineering Intern (Summer 2027) | 1 of 1 | 3 of 3 | Reston, VA | 2026-11-19 | [Apply](https://job-boards.greenhouse.io/scoutspace/jobs/5489237008) |
-| 82 | The Aerospace Corporation | 2027 Communication Architectures Modeling and Analysis Engineering Grad Intern | – | 5 of 5 | El Segundo, CA | 2026-11-16 | [Apply](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Communication-Architectures-Modeling-and-Analysis-Engineering-Grad-Intern_R017010) |
-| 82 | The Aerospace Corporation | 2027 Communication Architectures Modeling and Analysis Engineering Undergraduate Intern | – | 5 of 5 | El Segundo, CA | 2026-11-16 | [Apply](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Communication-Architectures-Modeling-and-Analysis-Engineering-Undergraduate-Intern_R017009) |
-| 81 | MIT Lincoln Laboratory | Summer Research Program Intern 2027, Space Systems Analysis and Test (Group 09-95) | 3 of 3 | – | Lexington, MA, US | 2026-11-17 | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Space-Systems-Analysis-and-Test-%28Group-09-95%29-MA-02420/1441316600/) |
-| 81 | Airbus | #Discover I 2027-2028 Aerodynamics Intern | – | 4 of 4 | Getafe | 2026-11-17 | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe/XMLNAME--Discover-I-2027-2028-Aerodynamics-Intern_JR10458142) |
-| 80 | Apex Space | Mechanical Ground Systems Engineering Internship (Summer 2027) | 3.5 of 7 | 6 of 6 | Los Angeles | 2026-11-24 | [Apply](https://jobs.ashbyhq.com/apex-technology-inc/e34724bd-0db2-4433-9352-7ad49d37e627) |
-| 80 | MIT Lincoln Laboratory | Summer Research Program Intern 2027, Structural & Thermal-Fluids Engineering (Group Group 07-74) | – | 0.5 of 1 | Lexington, MA, US | 2026-11-19 | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Structural-&-Thermal-Fluids-Engineering-%28Group-Group-07-74%29-MA-02420/1442417400/) |
-| 80 | MIT Lincoln Laboratory | Rapid Prototyping Aero/Mech Co-Op - Group 77 | – | 2 of 2 | Lexington, MA, US | 2026-11-20 | [Apply](https://careers.ll.mit.edu/job/Lexington-Rapid-Prototyping-AeroMech-Co-Op-Group-77-MA-02420/1423005300/) |
-| 80 | MIT Lincoln Laboratory | Structural & Thermal-Fluids Engineering Co-Op (Spring/Summer 2027) - Group 07-74 | – | 0.5 of 1 | Lexington, MA, US | 2026-11-18 | [Apply](https://careers.ll.mit.edu/job/Lexington-Structural-&-Thermal-Fluids-Engineering-Co-Op-%28SpringSummer-2027%29-Group-07-74-MA-02420/1451968600/) |
-| 79 | Astrolab | Production Engineering Intern | – | 4 of 4 | Hawthorne, California | 2026-11-24 | [Apply](https://astrolab.pinpointhq.com/en/postings/83e7e8c4-dddf-4884-8b8e-39b03587f5de) |
-| 79 | GE Aerospace | GE Aerospace Research - Composites Internship, 2027 | 6 of 7 | 1 of 2 | Niskayuna | 2026-11-17 | [Apply](https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Niskayuna/GE-Aerospace-Research---Composites-Internship--2027_R5043408) |
-| 79 | Lockheed Martin | Materials & Processes (M&P) Engineer - Intern | 2.5 of 3 | 1 of 1 | Marietta, GA | 2026-11-16 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477177954) |
-| 79 | Lockheed Martin | Manufacturing Engineering Intern | 1 of 1 | 2 of 2 | Courtland, AL | 2026-11-16 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477909840) |
-| 79 | Lockheed Martin | Service Life Analysis Engineer Intern | 4 of 5 | 1 of 1 | Marietta, GA | 2026-11-17 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477989018) |
-| 76 | MIT Lincoln Laboratory | Summer Research Program Intern 2027, Interceptor and Sensor Technology (Group 03-38) | – | – | Lexington, MA, US | 2026-11-21 | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Interceptor-and-Sensor-Technology-%28Group-03-38%29-MA-02420/1433606100/) |
-| 76 | Lockheed Martin | Test Engineer Intern | 2 of 3 | 3 of 3 | Littleton, CO | 2026-11-19 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478038620) |
+The first scan with this profile hasn't run yet. Run **Actions → Daily job scan → Run workflow** and this table fills in with the best matches for my resume.
 <!-- JOBS:END -->
 
 ## Expected soon
 
 <!-- PREDICTED:START -->
-**21 aerospace internships expected in the next 60 days**, from past cycles' posting dates. All of them, with filters: **[Predicted tab](https://jonasagront.github.io/aero-job-finder/#predicted)**
-
-| Expected | Company | Role | For | Last cycle's posting date | Career site |
-|---|---|---|---|---|---|
-| ~2026-11-08 (due now) | Leidos | AI Explainability Engineer Intern | Summer 2027 | 2024-11-08 | [Open](https://leidos.wd5.myworkdayjobs.com/External) |
-| ~2026-11-13 (due now) | Northrop Grumman | Engineering Intern - Radford VA | Summer 2027 | 2025-11-13 | [Open](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site) |
-| ~2026-11-21 (due now) | Leidos | Aerospace AI/ML Intern | Summer 2027 | 2025-11-11 | [Open](https://leidos.wd5.myworkdayjobs.com/External) |
-| ~2026-11-21 (due now) | Northrop Grumman | Engineering Intern | Summer 2027 | 2025-11-21 | [Open](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site) |
-| ~2026-11-25 (due now) | LeoLabs | Hardware Engineering Intern | Summer 2027 | 2025-11-25 | [Open](https://job-boards.greenhouse.io/leolabsinc) |
-| ~2026-11-25 (due now) | LeoLabs | Hardware Engineering Intern | Fall 2027 | 2025-11-25 | [Open](https://job-boards.greenhouse.io/leolabsinc) |
-| ~2026-11-27 (due now) | Shield AI | Intern - Radio Frequency Engineering | Summer 2027 | 2025-11-27 | [Open](https://jobs.lever.co/shieldai) |
-| ~2026-12-01 (due now) | Shield AI | Flight Test Engineering Intern | Summer 2027 | 2025-12-01 | [Open](https://jobs.lever.co/shieldai) |
-| ~2026-12-06 (due now) | Parsons | Space Systems Engineer Intern | Summer 2027 | 2024-12-06 | [Open](https://parsons.wd5.myworkdayjobs.com/search) |
-| ~2026-12-10 | General Dynamics Mission Systems | Intern Engineer Co-op - Start | Summer 2027 | 2025-12-10 | [Open](https://careers-gdeb.icims.com/jobs/search?ss=1&searchKeyword=intern) |
-| ~2026-12-12 | Nightwing | RF Engineering Intern | Summer 2027 | 2025-12-12 | [Open](https://nwis.wd12.myworkdayjobs.com/NW) |
-| ~2026-12-13 | Zipline | Embedded Engineering Intern | Summer 2027 | 2025-12-13 | [Open](https://job-boards.greenhouse.io/flyzipline) |
-| ~2026-12-16 | Draper | Electronics Integration & Test Intern | Summer 2027 | 2025-12-16 | [Open](https://draper.wd5.myworkdayjobs.com/Draper_Careers) |
-| ~2026-12-17 | Parsons | Exploitation – And Analysis Engineer Intern - Test | Summer 2027 | 2024-12-17 | [Open](https://parsons.wd5.myworkdayjobs.com/search) |
-| ~2027-01-01 | Parsons | Computer Engineer Intern | Summer 2027 | 2025-11-25 | [Open](https://parsons.wd5.myworkdayjobs.com/search) |
+Filled in by the first scan.
 <!-- PREDICTED:END -->
 
 ---
 
 ## One-time setup (about 10 minutes)
 
-### 1. Upload the files
-1. Unzip `aero-job-finder.zip` on your computer.
-2. Open https://github.com/jonasagront/aero-job-finder and click **uploading an existing file**
-   (or **Add file → Upload files**).
-3. Open the unzipped folder, select **everything inside it**, and drag it onto the page.
-   - **On a Mac:** the `.github` folder is hidden. In Finder press **Cmd + Shift + .**
-     (period) to show it, then select everything.
+### 1. Make your copy and upload your profile
+1. Sign in to GitHub, open https://github.com/jonasagront/aero-job-finder and click **Fork**.
+   Give it any name you like (for example `job-finder`) and click **Create fork**.
+2. In your fork, click **Add file → Upload files**.
+3. Unzip the update zip on your computer, open the unzipped folder, select **everything inside it**
+   (`profile.toml`, `README.md`, `CLAUDE.md`, `run.py`, and the `jobfinder` and `tests` folders)
+   and drag it onto the page. Files with the same name are replaced.
 4. Click **Commit changes**.
-5. Check that the repo now shows a `.github` folder. If it doesn't, click
-   **Add file → Create new file**, type `.github/workflows/daily.yml` as the name
-   (the slashes create the folders), paste in the contents of that file from the zip,
-   and click **Commit changes**.
 
 ### 2. Turn on the job page
 1. In the repo, go to **Settings → Pages**.
@@ -167,7 +124,8 @@ history fills more of that in.
 3. Set the branch to **main** and the folder to **/docs**, then click **Save**.
 
 ### 3. Run the first scan
-1. Go to the **Actions** tab. If GitHub asks, click **I understand my workflows, go ahead and enable them**.
+1. Go to the **Actions** tab. A fork starts with its workflows turned off: click
+   **I understand my workflows, go ahead and enable them**.
 2. Click **Daily job scan** on the left, then **Run workflow → Run workflow**.
 3. Wait about 5 minutes for a green check mark. Your page updates a minute or two after that.
 
@@ -216,7 +174,7 @@ holds them.
 ## How the score works (out of 100)
 
 Most of the score comes from the posting's own qualification lists, checked bullet by bullet
-against my resume and portfolio (`[[skill]]` and `[[evidence]]` in `profile.toml`). A bullet
+against my resume (`[[skill]]` and `[[evidence]]` in `profile.toml`). A bullet
 my resume backs up counts in full, light exposure counts half.
 
 - **Preferred qualifications, up to 40.** The share of the posting's preferred list my
@@ -226,15 +184,15 @@ my resume backs up counts in full, light exposure counts half.
   could be checked (GPA without a GPA set, for example, can't be). Each required bullet I
   clearly miss also takes 5 off the total (up to 15).
 - **Aerospace, up to 20** (Summer 2027 tab). Words in the title and description (propulsion,
-  structures, CFD, composites, flight test...), majors listed (Aerospace Engineering earns the
-  most), and whether the company is an aerospace company.
+  structures, mechanical, CFD, composites, flight test...), majors listed (Mechanical Engineering
+  earns the most), and whether the company is an aerospace company.
 - **Engineering fit, up to 20** (Motorsports, Fall and All engineering tabs, in place of
   Aerospace). The title's discipline (aerospace and mechanical first), hands-on mechanical words
   in the description (SolidWorks, GD&T, FEA, prototyping...), and whether Mechanical or
   Aerospace Engineering is a listed major.
 - **Eligibility, up to 15.** Points come off for graduation windows that don't include
-  2029, senior-only or grad-student-only roles, a GPA minimum (if a GPA is set), or a
-  posting that never says what season it's for.
+  December 2027 (months count: "graduating by May 2027" doesn't), grad-student-only roles,
+  a GPA minimum (if a GPA is set), or a posting that never says what season it's for.
 
 A posting with no preferred list (or too short a one to judge) uses how many of my resume
 skills it asks for instead, at 75% weight, so it can't outrank one whose preferred list I
@@ -250,7 +208,11 @@ they don't change the score.
 ## Tuning it
 
 - **`profile.toml`**: my skills, the aerospace keywords, titles to skip, the minimum score.
-  Add a skill when I learn one (MATLAB next!) and future scores pick it up.
+  Add a skill when I learn one (SolidWorks and MATLAB next: they're the gaps that come up most)
+  and future scores pick it up. `[student] coursework` takes classes as I finish them (Statics,
+  Dynamics, Heat Transfer...), and `gpa` / `us_citizen` turn on those checks (the repo is public,
+  so anything there is visible). `[page] title` names the page. When `profile.toml` changes,
+  the next scan re-scores everything, including postings kept from a source that failed.
   `aerospace_companies_only = true` hides postings from companies that aren't on the
   aerospace list from the Summer 2027 tab (the big lists otherwise pull in chip makers,
   carmakers, and so on); All engineering and Fall take any company.
@@ -323,7 +285,7 @@ they don't change the score.
 | `jobfinder/` | Fetching, scoring, and page-building code |
 | `programs.toml` | The Programs tab's verified program details |
 | `tests/` | Checks for the 15-day limit, pagination, partial sources, low-score retention, undated postings, first-seen dates and duplicates (`python -m unittest discover tests`; the workflow runs them before each scan) |
-| `docs/index.html` | The job page (rebuilt every run) |
+| `docs/index.html` | The job page (rebuilt every run; its title comes from `[page] title` in `profile.toml`) |
 | `data/` | Saved results: `jobs.json` (the page's postings), `seen.json` (when each posting was first found), `history.json` (every posting seen, for the Predicted tab), `source_health.json` and `last_status.json` (how each source did), `discovered_boards.json` and `discovery.json` (found boards, repair queue, name lookups), `coverage_audit.json`, `rejections.json`, `programs.json` (page checks), `digest_preview.md` and `notify_log.json` |
 | `.github/workflows/daily.yml` | The schedule (every 5 hours) |
 

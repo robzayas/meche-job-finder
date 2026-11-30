@@ -97,6 +97,30 @@ class LowScoreRetention(unittest.TestCase):
         self.assertTrue(any(f["kind"] == "warn" for f in a["flags"]))
 
 
+class GraduationMonth(unittest.TestCase):
+    def test_month_counts_for_a_december_graduate(self):
+        m = matcher()
+        m.grad_year, m.grad_month = 2027, 12
+        self.assertEqual(m.grad_check("Graduating between December 2026 and May 2027")[0], False)
+        self.assertEqual(m.grad_check("Graduating between December 2027 and May 2028")[0], True)
+        self.assertEqual(m.grad_check("Must be graduating no later than June 2027")[0], False)
+        self.assertEqual(m.grad_check("Expected graduation of Fall 2027 or later")[0], True)
+        self.assertEqual(m.grad_check("Graduating in 2027")[0], True)
+        m.grad_month = None  # no month in the profile: years only, as before
+        self.assertEqual(m.grad_check("Graduating between December 2026 and May 2027")[0], True)
+
+
+class MajorMatching(unittest.TestCase):
+    def test_your_major_counts_in_full_and_its_cousin_in_part(self):
+        m = matcher()
+        qc = m.qc if getattr(m, "qc", None) else QualChecker(m, PROFILE)
+        major = PROFILE["student"]["major"]
+        self.assertEqual(qc._one(f"Pursuing a bachelor's degree in {major}", False)[0], "met")
+        other = "Aerospace Engineering" if "mechanical" in major.lower() else "Mechanical Engineering"
+        self.assertEqual(qc._one(f"Pursuing a bachelor's degree in {other}", False)[0], "partial")
+        self.assertEqual(qc._one("Pursuing a degree in Electronics Engineering Technology", False)[0], "missing")
+
+
 class Matching(unittest.TestCase):
     def test_student_program_titles(self):
         m = matcher()

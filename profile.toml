@@ -1,27 +1,43 @@
 # =====================================================================
 #  Your matching profile
-#  Built from your resume. There is NO contact info in here on purpose,
-#  because this repo is public. Edit freely: the next run uses it.
+#  Built from Roberto Zayas's resume (Mechanical Engineering, UCF, Dec 2027).
+#  There is NO contact info in here on purpose, because this repo is
+#  public. Edit freely: the next run uses it.
 # =====================================================================
 
 [student]
-name = "Jonas"
-major = "Aerospace Engineering"
+name = "Roberto"
+major = "Mechanical Engineering"
 school = "University of Central Florida"
-graduation_year = 2029
-# Optional. Leave at 0.0 to skip GPA checks (the repo is public).
+graduation_year = 2027
+graduation_month = "December"
+# Optional. Leave at 0.0 to skip GPA checks (the repo is public, so anything here is visible).
+# Set it to your GPA to have postings with a higher minimum flagged.
 gpa = 0.0
 # Most aerospace/defense internships require U.S. citizenship (ITAR) or a
 # clearance. Set this to true or false so those requirements get checked;
 # leave it commented out and they show as "confirm".
-us_citizen = true
-# Classes you've taken that aren't on your resume. A posting topic that matches one
-# counts as partial ("Coursework only"), e.g. ["Statics", "Thermodynamics", "Dynamics"]
-coursework = []
+# us_citizen = true
+# Classes you've taken. A posting topic that matches one counts as partial
+# ("Coursework only"). Add Statics, Dynamics, Heat Transfer... as you take them.
+coursework = ["Thermodynamics", "Fluid Mechanics", "Fluid Dynamics", "Mechanics of Materials",
+              "Strength of Materials", "Solid Mechanics"]
+# What the "project / club / competition" line of a posting gets matched to
+projects = "Your truss, crane, boat and scrap-metal vehicle projects"
+# A short background for the optional Claude fit reviews ([ai] below). No contact info.
+summary = """A.A. from Valencia College (2024). \
+Projects: planar truss analysis and load testing (member tension/compression, test failure compared \
+with theory); crane design with static-moment stability analysis and tipping-load tests; \
+buoyancy-driven boat built under material constraints and tested in competition; scrap-metal vehicle \
+design competition (fabrication and assembly with CNC-machined scrap, team troubleshooting). \
+Work: Publix grocery replenishment specialist since July 2023 (Oasis and SI inventory systems, RF \
+scanners, corrected 200+ historical inventory counts, new backroom staging cut truck-to-shelf time \
+by 20 minutes per pallet). Coursework: Thermodynamics, Fluid Mechanics, Mechanics of Materials. \
+Languages: Java, C++, C. Certifications: AutoCAD, Excel, Word, PowerPoint."""
 
 # The job page's main tabs:
 #   New this week    everything below that was posted in the last 7 days
-#   Summer 2027      aerospace (and mechanical) internships      -> [search]
+#   Summer 2027      aerospace and mechanical internships at aerospace companies -> [search]
 #   Motorsports      racing teams and motorsport companies      -> [motorsport]
 #   Fall 2027        any engineering, near home                  -> [fall]
 #   All engineering  any engineering major, mechanical first     -> [broad]
@@ -29,7 +45,7 @@ coursework = []
 #                    term or U.S. place, with its own filters (min_score doesn't apply)
 
 [search]
-# The Summer 2027 aerospace section. Postings that clearly name a different
+# The Summer 2027 section. Postings that clearly name a different
 # season (Fall 2026, Spring 2027, Summer 2026...) are dropped.
 season = "summer"
 year = 2027
@@ -47,11 +63,12 @@ us_only = true
 # (plus every company whose career board is scanned, and federal jobs).
 # Keeps the big internship lists from adding chip makers, carmakers, etc.
 # Summer section only: the All engineering and Fall sections take any company.
+# Set to false to let mechanical internships from any company into the Summer tab.
 aerospace_companies_only = true
 
 [fall]
 # Fall 2027 internships and co-ops within a radius of home, any engineering
-# discipline (mechanical and aerospace score highest). Fall co-ops are mostly
+# discipline (mechanical scores highest). Fall co-ops are mostly
 # posted January to April, so expect this tab to be short until then.
 enabled = true
 season = "fall"
@@ -88,6 +105,8 @@ min_score = 30
 title_words = ["motorsport*", "racing", "race", "nascar", "indycar", "formula 1", "formula one", "imsa", "trackside"]
 
 [page]
+# The name at the top of the job page and in the browser tab
+title = "Roberto's Job Finder"
 # Postings older than this get an "Older than N days" tag (and can be hidden).
 # Only shows up when max_age_days above is larger than this.
 old_after_days = 15
@@ -115,8 +134,8 @@ max_reviews_per_run = 20
 min_score_to_review = 55
 
 # ---------------------------------------------------------------------
-#  What makes a posting "aerospace engineering"
-#  A trailing * means "starts with" (rocket* matches rockets, rocketry).
+#  What makes a posting "aerospace or mechanical engineering" for the
+#  Summer tab. A trailing * means "starts with" (rocket* matches rockets).
 # ---------------------------------------------------------------------
 [relevance]
 title_strong = [
@@ -125,32 +144,35 @@ title_strong = [
   "rocket*", "spacecraft", "launch", "airframe", "gnc", "guidance",
   "satellite*", "space vehicle*", "engine", "engines", "turbine*", "thermal",
   "fluids", "fluid", "cfd", "wind tunnel", "aircraft", "rotorcraft", "uas",
-  "missile*", "hypersonic*", "combustion", "orbital",
+  "missile*", "hypersonic*", "combustion", "orbital", "mechanical",
 ]
 title_medium = [
-  "mechanical", "materials", "material", "composite*", "manufacturing",
+  "materials", "material", "composite*", "manufacturing",
   "test", "testing", "integration", "payload*", "vehicle*", "hardware",
   "design", "propellant*", "avionics", "mechanism*", "dynamics", "controls",
-  "additive", "metallurg*", "fabrication",
+  "additive", "metallurg*", "fabrication", "ground support", "ground systems",
+  "tooling", "production", "assembly",
 ]
 title_weak = [
   "engineer", "engineering", "systems", "quality", "reliability",
-  "production", "r&d", "research",
+  "r&d", "research",
 ]
-# Words in the job description that signal aerospace work.
+# Words in the job description that signal aerospace or mechanical work.
 text_keywords = [
   "aerospace", "aerodynamic*", "propulsion", "spacecraft", "launch vehicle*",
   "rocket*", "aircraft", "airframe", "flight test*", "wind tunnel", "cfd",
   "computational fluid", "composite*", "structural analysis", "stress analysis",
   "thermal analysis", "turbine*", "satellite*", "orbit*", "avionics", "gnc",
   "hypersonic*", "combustion", "materials", "fea", "finite element",
+  "mechanical design", "load test*", "statics", "mechanical engineering",
 ]
-# Bonus points when the posting lists these majors.
+# Bonus points when the posting lists these majors. Your major counts most.
 [relevance.majors]
-"aerospace engineering" = 10
-"aeronautical engineering" = 10
-"astronautical engineering" = 10
-"mechanical engineering" = 6
+"mechanical engineering" = 10
+"aerospace engineering" = 8
+"aeronautical engineering" = 8
+"astronautical engineering" = 6
+"engineering mechanics" = 6
 "materials science" = 4
 "materials engineering" = 4
 
@@ -178,32 +200,34 @@ title_always = ["phd", "ph.d", "master's", "masters", "mba", "graduate intern", 
 # ---------------------------------------------------------------------
 #  The All engineering and Fall sections: any engineering discipline.
 #  Each title gets the first discipline below that matches, and its points
-#  (out of 40, plus description keywords and majors) put mechanical and
-#  aerospace work first. The All engineering tab can filter by discipline.
+#  (out of 40, plus description keywords and majors) put mechanical work
+#  first, then aerospace and manufacturing. The All engineering tab can
+#  filter by discipline.
 # ---------------------------------------------------------------------
 [engineering]
 # A title with only these words counts as "General engineering" (8 points)
 title_generic = ["engineer*", "engineering", "technical intern", "r&d"]
 # Description words that mean hands-on mechanical work (2 points each, up to 10)
 text_keywords = [
-  "solidworks", "cad", "gd&t", "fea", "finite element", "thermodynamic*", "heat transfer",
+  "solidworks", "cad", "autocad", "gd&t", "fea", "finite element", "thermodynamic*", "heat transfer",
   "fluid mechanics", "fluid dynamics", "mechanical design", "prototyp*", "machining", "cnc",
   "3d print*", "additive manufacturing", "tolerance*", "dfm", "design for manufactur*",
   "creo", "catia", "ansys", "composite*", "test stand*", "fixture*", "mechanism*",
+  "statics", "load test*", "structural analysis", "fabricat*", "mechanical assembly",
 ]
 
 [engineering.majors]
 "mechanical engineering" = 10
-"aerospace engineering" = 10
-"aeronautical engineering" = 10
+"aerospace engineering" = 8
+"aeronautical engineering" = 8
+"engineering mechanics" = 8
 "manufacturing engineering" = 6
 "industrial engineering" = 4
 "materials science" = 4
-"engineering mechanics" = 6
 
 [[engineering.discipline]]
 name = "Aerospace"
-points = 24
+points = 22
 title = [
   "aerospace", "aeronautic*", "astronautic*", "propulsion", "aerodynamic*", "aero", "aerostructure*",
   "flight", "rocket*", "spacecraft", "launch", "airframe", "gnc", "satellite*", "space vehicle*",
@@ -225,7 +249,7 @@ title = [
 
 [[engineering.discipline]]
 name = "Manufacturing & industrial"
-points = 18
+points = 20
 title = [
   "manufacturing", "industrial", "process engineer*", "process engineering", "production",
   "quality", "reliability", "operations engineer*", "continuous improvement", "lean", "automation",
@@ -248,7 +272,7 @@ title = [
 
 [[engineering.discipline]]
 name = "Civil & construction"
-points = 8
+points = 10
 title = [
   "civil", "structural", "construction", "geotechnical", "transportation", "water", "wastewater",
   "environmental", "surveying", "traffic", "estimating", "project engineer*",
@@ -272,83 +296,95 @@ title = ["systems", "integration", "verification", "validation", "v&v", "test"]
 # ---------------------------------------------------------------------
 #  Your skills (from your resume)
 #  weight: 3 = core strength, 2 = solid, 1 = some exposure
-#  related: tools close enough that you could ramp up fast
+#  related: tools close enough that you could ramp up fast (counts as partial)
 # ---------------------------------------------------------------------
 [[skill]]
-name = "CFD (STAR-CCM+)"
+name = "Statics & structural analysis"
 weight = 3
-aliases = ["cfd", "computational fluid dynamics", "star-ccm+", "star ccm+", "starccm+", "star-ccm"]
-related = ["fluent", "ansys fluent", "openfoam", "cfx", "converge"]
+aliases = ["statics", "static analysis", "static load*", "truss*", "free body diagram*", "free-body diagram*",
+           "force analysis", "load analysis", "loads analysis", "hand calc*", "hand calculation*",
+           "tension and compression", "moment analysis", "engineering mechanics"]
+related = ["structural analysis", "structural mechanics"]
 
 [[skill]]
-name = "Aerodynamics"
+name = "Load testing & validation"
 weight = 3
-aliases = ["aerodynamic*", "downforce", "airfoil*", "lift and drag", "drag", "wing design", "fluid mechanics", "fluid dynamics"]
+aliases = ["load test*", "load-test*", "test to failure", "failure test*", "destructive test*",
+           "physical test*", "experimental validation", "experimental data", "test data",
+           "validate design*", "design validation", "compare test results", "correlate test*"]
 
 [[skill]]
-name = "SolidWorks / CAD"
-weight = 3
-aliases = ["solidworks", "solid works", "cad", "3d modeling", "3d model*", "computer-aided design"]
-related = ["nx", "siemens nx", "catia", "creo", "fusion 360", "inventor", "onshape", "pro/e"]
-
-[[skill]]
-name = "Composites (carbon fiber)"
-weight = 3
-aliases = ["composite*", "carbon fiber", "carbon-fiber", "layup", "lay-up", "vacuum bag*", "prepreg", "fiberglass"]
-related = ["autoclave", "rtm", "filament winding"]
-
-[[skill]]
-name = "Rocketry & flight simulation"
-weight = 3
-aliases = ["rocketry", "high-power rocket*", "openrocket", "rocketpy", "trajectory", "flight simulation", "apogee", "recovery system*", "parachute*", "stability margin"]
-
-[[skill]]
-name = "Python"
+name = "Design-build competitions"
 weight = 2
-aliases = ["python"]
+aliases = ["design competition*", "competition team*", "student design team*", "student team*",
+           "project team*", "engineering project team*", "student project team*", "design-build",
+           "design build", "student design project*"]
+related = ["formula sae", "fsae", "baja sae", "design-build-fly", "design build fly", "solar boat",
+           "concrete canoe", "human powered vehicle", "steel bridge"]
 
 [[skill]]
-name = "C++"
+name = "Fabrication & mechanical assembly"
 weight = 2
-aliases = ["c++", "cpp"]
-related = ["c", "embedded c"]
+aliases = ["fabricat*", "mechanical assembly", "hands-on mechanical", "hands-on hardware", "hands-on fabrication",
+           "hands-on assembly", "hands-on build*", "hand tools", "power tools", "build and test",
+           "built and tested", "hardware build*", "metal fabrication", "metalwork*", "scrap metal"]
 
 [[skill]]
-name = "Prototyping & fabrication"
+name = "AutoCAD / CAD (certified)"
 weight = 2
-aliases = ["prototyp*", "fabricat*", "hands-on", "laser cut*", "build and test", "hardware build*"]
+aliases = ["autocad", "auto cad", "cad", "computer-aided design", "computer aided design",
+           "2d drafting", "drafting", "technical drawing*", "engineering drawing*", "2d drawing*"]
+# 3D CAD tools (SolidWorks, NX, CATIA, Creo) are left as gaps below, so the page counts how often they come up
 
 [[skill]]
-name = "Parametric / trade studies"
+name = "C / C++"
 weight = 2
-aliases = ["parametric", "trade stud*", "design of experiments", "design trade*", "sensitivity stud*"]
+aliases = ["c++", "cpp", "c/c++", "c programming", "programming in c", "ansi c"]
+related = ["embedded c"]
 
 [[skill]]
-name = "Student engineering team"
+name = "Java"
 weight = 2
-aliases = ["formula sae", "fsae", "baja sae", "design-build-fly", "design build fly", "student project team*", "student design team*", "engineering project team*", "student team*", "project team*", "rocketry club", "competition team*"]
+aliases = ["java"]
 
 [[skill]]
-name = "Arduino / microcontrollers"
+name = "Microsoft Office (Excel, Word, PowerPoint certified)"
+weight = 2
+aliases = ["excel", "microsoft excel", "ms excel", "microsoft office", "ms office", "office suite",
+           "microsoft 365", "powerpoint", "microsoft word", "ms word", "spreadsheet*"]
+related = ["google sheets", "smartsheet", "power bi"]
+
+[[skill]]
+name = "Inventory & supply-chain data"
+weight = 2
+aliases = ["inventory", "inventory control", "inventory management", "stock level*", "material flow",
+           "material handling", "logistics", "replenishment", "demand forecast*", "demand planning",
+           "rf scanner*", "barcode*", "cycle count*"]
+related = ["erp", "sap", "mrp"]
+
+[[skill]]
+name = "Process improvement"
+weight = 2
+aliases = ["process improvement*", "continuous improvement", "efficiency improvement*", "improve efficiency",
+           "throughput", "cycle time", "lean", "5s", "visual management", "streamlin*"]
+related = ["six sigma", "kaizen", "value stream"]
+
+[[skill]]
+name = "Stability & buoyancy"
 weight = 1
-aliases = ["arduino", "microcontroller*"]
-related = ["raspberry pi", "embedded"]
+aliases = ["buoyancy", "ballast", "hydrostatic*", "center of gravity", "tip-over", "tipover",
+           "stability analysis", "static stability"]
 
 [[skill]]
-name = "Excel / data analysis"
+name = "Safety factors in design"
 weight = 1
-aliases = ["excel", "microsoft office", "data analysis", "spreadsheet*"]
-
-[[skill]]
-name = "Buoyancy & ballast"
-weight = 1
-aliases = ["buoyancy", "ballast"]
+aliases = ["factor of safety", "safety factor*", "safety margin*", "margin of safety", "design safety"]
 
 # ---------------------------------------------------------------------
-#  Evidence: topics postings list as qualifications ("Propulsion or
-#  Combustion", "Design-build-test projects") and what on your resume or
-#  portfolio (jonasagront.github.io) backs each one up. Checked before the
-#  skills above, so a qualification shows the proof you'd point a recruiter to.
+#  Evidence: topics postings list as qualifications ("Design-build-test
+#  projects", "Inventory management") and what on your resume backs each
+#  one up. Checked before the skills above, so a qualification shows the
+#  proof you'd point a recruiter to.
 #  level: "met" = you can claim it; "partial" = real but light exposure
 #  (counts half). Keep this honest: it's what the score is built on.
 # ---------------------------------------------------------------------
@@ -357,15 +393,44 @@ name = "Design-build-test"
 level = "met"
 aliases = ["design-build-test", "design build test", "design/build/test", "design, build, and test",
            "design, build and test", "design-build", "design and build", "build and test", "built and tested",
-           "hands-on project*", "end-to-end hardware", "design projects", "engineering projects"]
-proof = "Designed, built and flew an L1 rocket; built the Orange Race rover and an autonomous launcher robot"
+           "hands-on project*", "design projects", "engineering projects", "design and test"]
+proof = "Designed, built and load-tested a truss and a crane; built a competition boat and a scrap-metal vehicle"
 
 [[evidence]]
-name = "Mechanical design & manufacturing"
+name = "Mechanical design"
 level = "met"
-aliases = ["mechanical design", "manufacturing process*", "manufacturing method*", "manufacturing technique*",
-           "design for manufactur*", "machine design"]
-proof = "SolidWorks parts and DXF cut files for laser-cut fins and centering rings; carbon-fiber wing fabrication"
+aliases = ["mechanical design", "machine design", "mechanical system* design", "design mechanical",
+           "design constraint*", "design requirement*"]
+proof = "Engineered a crane and a buoyant boat to meet load, stability and material constraints"
+
+[[evidence]]
+name = "Statics & load analysis"
+level = "met"
+aliases = ["statics", "static analysis", "load analysis", "loads analysis", "force analysis",
+           "free body diagram*", "free-body diagram*", "hand calc*", "hand calculation*"]
+proof = "Solved planar truss member forces and crane tipping moments, then confirmed them in load tests"
+
+[[evidence]]
+name = "Structural analysis"
+level = "partial"
+aliases = ["structural analysis", "structural mechanics", "structural design", "structural engineering"]
+proof = "truss and crane structures analyzed by hand calculations and load testing (no FEA yet)"
+
+[[evidence]]
+name = "Testing & validation"
+level = "met"
+aliases = ["experimental testing", "physical testing", "hardware testing", "test and evaluation",
+           "testing and validation", "test and validation", "validation testing", "lab testing",
+           "conduct tests", "conduct testing", "perform tests", "perform testing", "run tests",
+           "test results", "test data", "experimental work", "experimental data", "experiments"]
+proof = "Load-tested a truss to failure and a crane to its tipping point, comparing both with theory"
+
+[[evidence]]
+name = "Manufacturing & fabrication"
+level = "partial"
+aliases = ["manufacturing process*", "manufacturing method*", "manufacturing technique*",
+           "design for manufactur*", "fabrication", "hands-on fabrication", "assembly process*"]
+proof = "fabricated and assembled a competition vehicle from CNC-machined scrap metal"
 
 [[evidence]]
 name = "Teamwork across disciplines"
@@ -373,69 +438,84 @@ level = "met"
 aliases = ["team environment", "team setting", "teamwork", "team player", "team-oriented", "cross-functional",
            "cross functional", "multidisciplinary", "multi-disciplinary", "interdisciplinary", "collaborat*",
            "work in a team", "work on a team", "work well in a team", "work within a team"]
-proof = "Knights Racing (Formula SAE) aero team, working with the build crew on the KR26 car"
+proof = "Team design competitions (scrap-metal vehicle, boat); 3+ years on a Publix store team"
 
 [[evidence]]
 name = "Shop and test work"
 level = "met"
 aliases = ["shop floor", "shop-floor", "shop environment*", "laboratory", "lab environment*", "test environment*",
-           "hands-on environment*", "production floor", "hardware lab*"]
-proof = "Composite layup and vacuum bagging for the FSAE car; built, launched and recovered a high-power rocket"
+           "hands-on environment*", "production floor", "hardware lab*", "warehouse"]
+proof = "Hands-on vehicle fabrication and load-test labs; daily backroom and sales-floor work at Publix"
 
 [[evidence]]
-name = "Simulation & modeling"
+name = "Data analysis"
+level = "partial"
+aliases = ["data analysis", "analyze data", "analyzing data", "analyse data", "data-driven", "data driven",
+           "data collection", "data tracking", "track data"]
+proof = "audited Publix inventory data and compared load-test data with theory (Excel, not Python/MATLAB)"
+
+[[evidence]]
+name = "Process improvement"
 level = "met"
-aliases = ["flight simulation*", "modeling and simulation", "modeling & simulation", "simulation tool*",
-           "simulation software", "numerical simulation*", "physics-based model*", "engineering simulation*",
-           "computational model*", "6-dof", "6dof", "six degree*"]
-proof = "6-DOF RocketPy flight sim within 3.2% of OpenRocket; STAR-CCM+ wing CFD"
+aliases = ["process improvement*", "continuous improvement", "improve processes", "process optimization",
+           "improve efficiency", "efficiency improvement*", "lean manufacturing", "lean principles"]
+proof = "New backroom staging at Publix cut truck-to-shelf time by 20 minutes per pallet"
 
 [[evidence]]
-name = "Flight test / launch"
-level = "partial"
-aliases = ["flight test*", "launch operation*", "launch site", "field test*", "test campaign*"]
-proof = "Launched and recovered an L1 rocket (NAR Level 1)"
+name = "Inventory & materials management"
+level = "met"
+aliases = ["inventory", "supply chain", "material planning", "materials management", "materials planning",
+           "logistics", "material flow", "material handling"]
+proof = "Publix replenishment since 2023: Oasis and SI inventory systems, RF scanners, holiday demand forecasts"
 
 [[evidence]]
-name = "Propulsion"
-level = "partial"
-aliases = ["propulsion", "rocket motor*", "rocket engine*", "solid rocket*", "solid motor*", "thrust curve*"]
-proof = "picked the H135W motor and modeled its thrust curve in RocketPy; rover propulsion design"
+name = "Technical drawings"
+level = "met"
+aliases = ["engineering drawing*", "technical drawing*", "drafting", "2d drawing*", "drawing package*",
+           "blueprint*", "read drawings", "reading drawings"]
+proof = "AutoCAD certification"
 
 [[evidence]]
-name = "Compressible / high-speed flow"
-level = "partial"
-aliases = ["compressible", "high-speed flow", "high speed flow", "high-speed aero*", "transonic", "gas dynamics",
-           "mach number*"]
-proof = "rocket sim to Mach 0.75 with Mach-dependent drag curves (no compressible-flow class yet)"
+name = "Mechanical troubleshooting"
+level = "met"
+aliases = ["mechanical troubleshoot*", "troubleshoot* mechanical", "troubleshooting of mechanical",
+           "hardware troubleshoot*", "troubleshoot* hardware"]
+proof = "Troubleshot the scrap-metal vehicle's mechanical issues with the team and improved the design"
 
 [[evidence]]
-name = "Materials"
+name = "Troubleshooting"
 level = "partial"
-aliases = ["material science", "materials science", "materials engineering", "material selection",
-           "material properties", "materials", "material"]
-proof = "carbon-fiber composite layup and vacuum bagging (FSAE)"
+aliases = ["troubleshoot*", "root cause", "root-cause"]
+proof = "mechanical troubleshooting on the competition vehicle; inventory discrepancies at Publix"
 
 [[evidence]]
-name = "Instrumentation & sensors"
+name = "Programming"
 level = "partial"
-aliases = ["sensor*", "instrumentation", "electromechanical", "electro-mechanical", "mechatronic*"]
-proof = "line-following and bump sensors on Arduino (autonomous launcher robot)"
+aliases = ["programming", "programming language*", "object-oriented", "object oriented", "software development"]
+proof = "Java, C++ and C"
 
 [[evidence]]
-name = "Technical documentation"
+name = "Safety"
 level = "partial"
-aliases = ["technical writing", "technical report*", "test report*", "engineering documentation",
-           "document results", "document findings", "documenting results"]
-proof = "documented CFD trade results in Excel; project write-ups on your portfolio site"
+aliases = ["factor of safety", "safety factor*", "safety margin*", "safety requirement*", "safety standard*",
+           "design safety"]
+proof = "applied safety and design limits to the crane's stability analysis"
 
 # ---------------------------------------------------------------------
 #  Skills employers often ask for that aren't on your resume yet.
 #  The page counts how often these show up so you know what to learn.
 # ---------------------------------------------------------------------
 [[gap]]
+name = "SolidWorks / 3D CAD"
+aliases = ["solidworks", "solid works", "3d cad", "3d model*", "3-d model*", "inventor", "fusion 360", "onshape"]
+
+[[gap]]
 name = "MATLAB"
 aliases = ["matlab"]
+
+[[gap]]
+name = "Python"
+aliases = ["python"]
 
 [[gap]]
 name = "Simulink"
@@ -443,7 +523,7 @@ aliases = ["simulink"]
 
 [[gap]]
 name = "FEA / stress analysis"
-aliases = ["fea", "finite element*", "stress analysis", "structural analysis", "ansys mechanical", "abaqus", "nastran", "femap", "hypermesh"]
+aliases = ["fea", "finite element*", "stress analysis", "ansys mechanical", "abaqus", "nastran", "femap", "hypermesh"]
 
 [[gap]]
 name = "GD&T"
@@ -466,6 +546,10 @@ name = "ANSYS"
 aliases = ["ansys"]
 
 [[gap]]
+name = "CFD"
+aliases = ["cfd", "computational fluid dynamics", "star-ccm*", "fluent", "openfoam"]
+
+[[gap]]
 name = "LabVIEW"
 aliases = ["labview"]
 
@@ -475,7 +559,11 @@ aliases = ["machining", "cnc", "lathe", "mill", "machine shop"]
 
 [[gap]]
 name = "Heat transfer / thermal"
-aliases = ["heat transfer", "thermal analysis", "thermodynamics", "thermal desktop"]
+aliases = ["heat transfer", "thermal analysis", "thermal desktop"]
+
+[[gap]]
+name = "Dynamics / vibrations"
+aliases = ["vibration*", "modal analysis", "structural dynamics", "rigid body dynamics", "kinematics"]
 
 [[gap]]
 name = "Controls / GNC"
@@ -498,9 +586,21 @@ name = "Additive manufacturing"
 aliases = ["additive manufacturing", "3d print*", "3-d print*"]
 
 [[gap]]
+name = "Composites"
+aliases = ["composite*", "carbon fiber", "carbon-fiber", "layup", "lay-up", "prepreg"]
+
+[[gap]]
+name = "Aerodynamics"
+aliases = ["aerodynamic*", "airfoil*", "wind tunnel"]
+
+[[gap]]
+name = "Propulsion"
+aliases = ["propulsion", "rocket motor*", "rocket engine*", "turbine engine*", "thrust"]
+
+[[gap]]
 name = "Combustion"
 aliases = ["combustion"]
 
 [[gap]]
-name = "Drawings / drafting"
-aliases = ["engineering drawing*", "drafting", "technical drawing*", "drawing package*"]
+name = "Welding"
+aliases = ["welding", "weld*"]

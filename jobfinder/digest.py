@@ -30,6 +30,8 @@ import urllib.request
 from email.message import EmailMessage
 from pathlib import Path
 
+from .util import page_url
+
 LOG_KEEP_DAYS = 90
 TOP = 15
 
@@ -239,7 +241,7 @@ def main() -> int:
     except (FileNotFoundError, ValueError):
         status = []
     d = build(jobs, status, [], load_log(root / "data" / "notify_log.json"), dt.datetime.now(dt.timezone.utc),
-              "https://jonasagront.github.io/aero-job-finder/", {})
+              page_url(), {})
     sys.stdout.reconfigure(encoding="utf-8")
     print(d["text"])
     print(f"\n[preview only: channels configured here: {', '.join(channels()) or 'none'}]")

@@ -17,7 +17,7 @@ TEMPLATE = r"""<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Aero Job Finder</title>
+<title>__TITLE__</title>
 <meta name="description" content="Engineering internships scored against a resume, refreshed every few hours.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23121212'/%3E%3Cpath d='M8 24 16 7l8 17-8-4z' fill='%23FF5A1F'/%3E%3C/svg%3E">
 <meta name="theme-color" content="#121212">
@@ -425,7 +425,7 @@ dialog::backdrop{background:rgba(10,10,10,.5)}
 <a class="skip" href="#results">Skip to results</a>
 <header class="hdr">
   <div class="wrap hbar">
-    <a class="brand" href="#for-you" id="brand"><svg width="18" height="18" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 27 16 4l11 23-11-5.5z" fill="var(--accent)"/></svg><span>Aero Job Finder</span></a>
+    <a class="brand" href="#for-you" id="brand"><svg width="18" height="18" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 27 16 4l11 23-11-5.5z" fill="var(--accent)"/></svg><span>__TITLE__</span></a>
     <nav class="nav" aria-label="Main" id="nav">
       <a href="#for-you" data-sec="browse" id="navBrowse">Browse</a>
       <a href="#saved" data-sec="saved">Saved<span class="n" id="nSaved"></span></a>
@@ -1754,7 +1754,7 @@ function showSection(){
   $('browseView').hidden = ui.section !== 'browse';
   $('mineView').hidden = ui.section !== 'saved' && ui.section !== 'applied';
   $('outView').hidden = ui.section !== 'outlook';
-  document.title = `${TITLES[ui.section]} · Aero Job Finder`;
+  document.title = `${TITLES[ui.section]} · __TITLE__`;
   renderCounts();
   if(ui.section === 'browse') renderBrowse();
   else if(ui.section === 'outlook') renderOut();
@@ -1950,7 +1950,14 @@ def build_page(jobs: list[dict], sources: list[dict], profile: dict, now: dt.dat
         },
         **(extras or {}),
     }
-    return TEMPLATE.replace("__DATA__", _blob(data))
+    data["title"] = page_title(profile)
+    return TEMPLATE.replace("__TITLE__", data["title"]).replace("__DATA__", _blob(data))
+
+
+def page_title(profile: dict | None) -> str:
+    """[page] title in profile.toml, kept to characters that are safe in HTML and a JS string."""
+    title = re.sub(r"[<>&`$\\]", "", str(((profile or {}).get("page") or {}).get("title") or "")).strip()
+    return title or "Job Finder"
 
 
 DATA_RX = re.compile(r'<script id="data" type="application/json">(.*?)</script>', re.S)
@@ -1965,8 +1972,10 @@ def rebuild(page_in: Path, page_out: Path, profile: dict | None = None) -> None:
     data = json.loads(m.group(1))
     if profile:
         data["tracks"] = track_info(profile)
+        data["title"] = page_title(profile)
+    title = data.get("title") or "Job Finder"
     page_out.parent.mkdir(parents=True, exist_ok=True)
-    page_out.write_text(TEMPLATE.replace("__DATA__", _blob(data)), encoding="utf-8")
+    page_out.write_text(TEMPLATE.replace("__TITLE__", title).replace("__DATA__", _blob(data)), encoding="utf-8")
 
 
 def _readme_predicted(preds: list[dict], page_url: str, now: dt.datetime, top: int = 15) -> list[str]:
