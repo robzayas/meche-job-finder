@@ -24,6 +24,7 @@ def profile_summary(profile: dict) -> str:
         f"{st['major']} student at {st.get('school', 'a university')}, graduating "
         f"{st.get('graduation_month', 'May')} {st['graduation_year']} ({when} during {season} {year}). "
         + (f"{background} " if background else "")
+        + (f"Interests: {st['interests']}. " if st.get("interests") else "")
         + f"Skills: {skills}."
     )
 

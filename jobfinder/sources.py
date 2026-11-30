@@ -2333,6 +2333,7 @@ def fetch_jobboard(src: dict, keep=_keep_all) -> list[dict]:
             "season_hint": "",
             "emp_type": _ld_type(posting),
             **({"motorsport": True} if src.get("motorsport") else {}),
+            **({"robotics": True} if src.get("robotics") else {}),
         }
 
     return _open_each(wanted, detail)

@@ -121,6 +121,17 @@ class MajorMatching(unittest.TestCase):
         self.assertEqual(qc._one("Pursuing a degree in Electronics Engineering Technology", False)[0], "missing")
 
 
+class RoboticsSection(unittest.TestCase):
+    def test_robotics_companies_and_titles(self):
+        m = matcher()
+        self.assertIn("robo", m.tracks)
+        self.assertTrue(m.is_robotics("Agility Robotics", "Mechanical Engineering Intern"))
+        self.assertTrue(m.is_robotics("Caterpillar Inc.", "Engineering Intern"))
+        self.assertTrue(m.is_robotics("NASA", "Robotics Intern"))
+        self.assertFalse(m.is_robotics("Lockheed Martin", "Structures Intern"))
+        self.assertEqual(m.discipline("Robotics Engineering Intern")[0], "Robotics & machinery")
+
+
 class Matching(unittest.TestCase):
     def test_student_program_titles(self):
         m = matcher()

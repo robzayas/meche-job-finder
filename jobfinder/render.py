@@ -486,7 +486,7 @@ dialog::backdrop{background:rgba(10,10,10,.5)}
         <button type="button" data-st="soon" aria-pressed="true">Coming up</button><button type="button" data-st="late" aria-pressed="false">Not seen yet</button><button type="button" data-st="posted" aria-pressed="false">Already posted</button><button type="button" data-st="all" aria-pressed="false">All</button>
       </div>
     </div>
-    <div class="ctlrow"><label class="chk"><input type="checkbox" id="paero"> Aerospace and motorsport companies only</label><label class="chk" id="pnearTog"><input type="checkbox" id="pnear"> <span id="pnearLabel"></span></label></div>
+    <div class="ctlrow"><label class="chk"><input type="checkbox" id="paero"> Aerospace, robotics and motorsport companies only</label><label class="chk" id="pnearTog"><input type="checkbox" id="pnear"> <span id="pnearLabel"></span></label></div>
     <div class="months" id="pmonths" role="group" aria-label="Expected postings by month"></div>
     <div class="rhead" id="pshown" aria-live="polite"></div>
     <ul class="list" id="plist"></ul>
@@ -692,10 +692,10 @@ const best = j => j._best || (j._best = (() => { const e = Object.entries(j.trac
 for(const j of D.jobs) j._big = BIG.some(p => coMatch(j.company, p.match || []));
 const TIERL = {strong:'Strong match', good:'Good match', look:'Possible match'};
 const gone = j => status[j.key] === 'applied' || status[j.key] === 'dismissed';
-const forYou = j => !!(j.tracks.summer || j.tracks.motor || j.tracks.fall || (j.tracks.broad && j.tracks.broad.tier !== 'look'));
+const forYou = j => !!(j.tracks.summer || j.tracks.robo || j.tracks.motor || j.tracks.fall || (j.tracks.broad && j.tracks.broad.tier !== 'look'));
 const VIEWS = {
   foryou: {name:'For you', test: j => !j.lead && forYou(j), sort:'score', what:'matched to your profile',
-    title:'Summer 2027 aerospace, motorsport and Fall near-home listings, plus strong and good engineering matches'},
+    title:'Summer 2027 aerospace, robotics and machinery, motorsport and Fall near-home listings, plus strong and good engineering matches'},
   new: {name:'New this week', test: j => !j.lead && postedThisWeek(j), sort:'new', what:'posted in the last 7 days',
     title:'Posting date (from the employer or an internship list) in the last 7 days'},
   all: {name:'All opportunities', short:'All', test: j => !j.lead && !!j.tracks.all, sort:'score', what:'',
@@ -705,6 +705,7 @@ const POOL = {}; for(const v in VIEWS) POOL[v] = D.jobs.filter(VIEWS[v].test);
 const LEADS = D.jobs.filter(j => j.lead);
 const PRESETS = [
   T.summer && {id:'summer', name:T.summer.tab, track:'summer', desc:T.summer.note},
+  T.robo && {id:'robo', name:T.robo.tab, track:'robo', desc:T.robo.note},
   T.motor && {id:'motor', name:T.motor.tab, track:'motor', desc:T.motor.note},
   T.fall && {id:'fall', name:T.fall.tab, track:'fall', term:T.fall.season_label, desc:T.fall.note},
   T.broad && {id:'broad', name:'Engineering', track:'broad', desc:T.broad.note},
@@ -733,7 +734,7 @@ const VIEW_HASH = {foryou:'for-you', new:'new', all:'all-opportunities'};
 const OUT_HASH = {programs:'programs', predicted:'predicted', leads:'leads', big:'big-names'};
 // Links from the old page (README, digest, bookmarks) still land somewhere sensible
 const LEGACY = {
-  'summer': {view:'foryou', preset:'summer'}, 'motorsports': {view:'foryou', preset:'motor'}, 'fall': {view:'foryou', preset:'fall'},
+  'summer': {view:'foryou', preset:'summer'}, 'motorsports': {view:'foryou', preset:'motor'}, 'robotics': {view:'foryou', preset:'robo'}, 'fall': {view:'foryou', preset:'fall'},
   'all': {view:'all', preset:'broad'}, 'new-internships': {view:'all', added:'3', sort:'found'},
   'unread': {view:'all', unreadOnly:true, sort:'found'}, 'date-unknown': {view:'all', posted:'unknown'}, 'my-list': {section:'saved'},
 };
@@ -771,7 +772,7 @@ function route(h){
     ui.unreadOnly = !!s.unreadOnly;
   } else {
     // First visit after the redesign: open the old page's last tab as the matching view or preset
-    const OLD = {summer:'summer', motor:'motorsports', fall:'fall', broad:'all', all:'all-opportunities', new:'new', latest:'new-internships',
+    const OLD = {summer:'summer', motor:'motorsports', robo:'robotics', fall:'fall', broad:'all', all:'all-opportunities', new:'new', latest:'new-internships',
       unread:'unread', undated:'date-unknown', leads:'leads', prog:'programs', pred:'predicted', big:'big-names', mine:'my-list'};
     const old = sget('ajf-tab');
     if(old && OLD[old]) route(OLD[old]);
@@ -1125,6 +1126,7 @@ function emptyBrowse(pool){
   let title = 'No opportunities match these filters', msg = 'Remove a filter or clear the search to see more.';
   if(ui.view === 'new' && !pool.length) [title, msg] = ['Nothing posted in the last 7 days', 'Listings with a posting date this week will show up here.'];
   else if(P0 && P0.id === 'motor' && T.motor && !pool.some(j => j.tracks.motor)) [title, msg] = ['No motorsport listings right now', T.motor.empty];
+  else if(P0 && P0.id === 'robo' && T.robo && !pool.some(j => j.tracks.robo)) [title, msg] = ['No robotics or machinery listings right now', T.robo.empty];
   else if(P0 && P0.id === 'fall' && T.fall && ui.f.term === T.fall.season_label) [title, msg] = [`No ${T.fall.tab} listings yet`, T.fall.empty];
   return `<li class="empty"><b>${esc(title)}</b><p>${esc(msg)}</p><button type="button" class="btn" data-clear="all">Clear all filters</button></li>`;
 }
@@ -1881,6 +1883,21 @@ def track_info(profile: dict) -> dict:
             "empty": "No motorsport internships posted lately. Race teams post a few at a time, often for the "
                      "spring or fall; new ones show up here as soon as a scan finds them.",
         }
+    ro = profile.get("robotics", {})
+    if ro.get("enabled", True):
+        terms = [t.split() for t in ro.get("terms", ["summer 2027"])]
+        seasons = [s.title() for s, _ in terms]
+        years = {y for _, y in terms}
+        label = (", ".join(seasons[:-1]) + " or " + seasons[-1] if len(seasons) > 1 else seasons[0]) + (
+            f" {years.pop()}" if len(years) == 1 else "")
+        info["robo"] = {
+            "tab": "Robotics & machinery", "season_label": label,
+            "note": "Engineering internships at robotics, automation and machinery companies (humanoid, warehouse "
+                    "and surgical robots, industrial automation, heavy and agricultural equipment, engines), plus "
+                    f"robotics and machinery roles at any company, for {label}.",
+            "empty": "No robotics or machinery internships posted lately. New ones show up here as soon as a "
+                     "scan finds them.",
+        }
     if fa.get("enabled", True) and "home_lat" in fa:
         fall = f"{fa.get('season', 'fall').title()} {fa.get('year', 2027)}"
         home, radius = fa.get("home_name", "home"), fa.get("radius_miles", 50)
@@ -2018,7 +2035,8 @@ def update_readme(path: Path, jobs: list[dict], page_url: str, now: dt.datetime,
     jobs = [j for j in jobs if not j.get("lead")]
     summer = [j for j in jobs if "summer" in j["tracks"]]
     others = ", ".join(f"{sum(1 for j in jobs if t in j['tracks'])} {name}"
-                       for t, name in (("motor", "in Motorsports"), ("fall", "Fall 2027 near home"),
+                       for t, name in (("robo", "in Robotics & machinery"), ("motor", "in Motorsports"),
+                                       ("fall", "Fall 2027 near home"),
                                        ("broad", "in All engineering")))
     if leads:
         others += f", {leads} leads without a direct link"
