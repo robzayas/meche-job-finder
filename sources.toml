@@ -855,6 +855,32 @@ names = [
   "pratt & miller", "dallara", "multimatic", "cosworth", "riley technologies", "penske racing shocks",
 ]
 
+# --- Robotics and machinery companies -----------------------------------------
+# Engineering internships from these companies go in the Robotics & machinery tab (and
+# All engineering). Names match whole words like [motorsport_companies]; a trailing *
+# means "starts with". Any posting whose title has one of the words in profile.toml's
+# [robotics] title_words counts too, wherever it's posted ("Robotics Intern" at NASA).
+[robotics_companies]
+names = [
+  # Words that mean a robotics or automation company ("Agility Robotics", "Bright Machines")
+  "robotic*", "robot*", "automation", "mechatronic*",
+  # Robots: humanoid, mobile, warehouse, surgical and field
+  "boston dynamics", "agility", "figure ai", "apptronik", "1x technologies", "persona ai", "sarcos",
+  "dexterity", "berkshire grey", "locus", "symbotic", "vecna", "formic", "mytra", "path robotics",
+  "machina labs", "dusty", "built robotics", "carbon robotics", "monarch tractor", "ghost robotics",
+  "gecko robotics", "diligent", "intuitive surgical", "stryker", "medtronic", "amazon robotics",
+  "irobot", "bright machines", "re:build", "universal robots", "teradyne",
+  # Industrial automation and robot makers
+  "abb", "fanuc", "kuka", "yaskawa", "rockwell automation", "siemens", "bosch", "emerson",
+  "festo", "smc", "parker hannifin", "parker aerospace", "eaton", "regal rexnord", "timken", "gorbel",
+  "graco", "ingersoll rand", "dematic", "intelligrated", "daifuku", "jbt", "krones", "nordson",
+  # Heavy equipment, agricultural and industrial machinery
+  "caterpillar", "john deere", "deere", "cnh", "case new holland", "agco", "kubota", "komatsu",
+  "doosan", "bobcat", "volvo construction", "oshkosh", "jlg", "terex", "vermeer", "toro", "manitowoc",
+  "cummins", "mitsubishi power", "mitsubishi heavy", "siemens energy", "ge vernova", "baker hughes",
+  "trane", "carrier", "lennox", "harley-davidson", "polaris", "brunswick", "mercury marine",
+]
+
 # --- Big names: when well-known employers usually recruit ------------------
 # Shown in the "Big names" tab with what this cycle's scans have found from each.
 #   group  = the heading it's listed under (entries stay in this file's order)

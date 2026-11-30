@@ -59,7 +59,9 @@ BUDGET_MINUTES = 22     # the workflow stops at 40; optional steps (audit) are s
 # for quick local test runs)
 COLLECT_MINUTES = float(os.environ.get("SCAN_COLLECT_MINUTES") or 24)
 # Motorsport names too generic to look up as a company
-GENERIC_NAMES = {"racing", "race team", "nascar", "indycar", "imsa", "trd", "rcr", "rfk", "hrc us"}
+GENERIC_NAMES = {"racing", "race team", "nascar", "indycar", "imsa", "trd", "rcr", "rfk", "hrc us",
+                 "automation", "agility", "locus", "dusty", "diligent", "smc", "jbt", "cnh", "toro", "carrier",
+                 "deere", "bobcat", "siemens", "bosch", "emerson", "honeywell", "eaton", "trane"}
 
 
 def load_json(path: Path, default):
@@ -124,7 +126,7 @@ def main() -> int:
     def wanted_co(company: str) -> bool:
         """Aerospace and motorsport companies get their whole career site scanned once a list
         links to it, and their leads kept (see below)."""
-        return matcher.is_aero_company(company) or matcher.is_motor_company(company)
+        return matcher.is_aero_company(company) or matcher.is_motor_company(company) or matcher.is_robo_company(company)
 
     # Every engineering internship seen so far, for the Predicted tab (see history.py);
     # old copies of the lists are read into it once
@@ -140,7 +142,7 @@ def main() -> int:
     n_new = discover.learn(found, ((r["c"], r["u"], r["d"]) for r in past), wanted_co, today)
     eng_min = int(sources_cfg.get("discover", {}).get("engineering_min", 3))
     # Engineering titles only ("Mechanical Design Engineer Intern", not "Product Development Intern")
-    mech = lambda t: (matcher.discipline(t)[0] in ("Aerospace", "Mechanical")  # noqa: E731
+    mech = lambda t: (matcher.discipline(t)[0] in ("Aerospace", "Robotics & machinery", "Mechanical")  # noqa: E731
                       and re.search(r"(?i)engineer|mechanical|aerospace|aeronautic", t))
     n_new += discover.learn_engineering(found, ((r["c"], r["u"], r["t"], r["d"]) for r in past), mech, today, eng_min)
     # Independent discovery: look up companies by name on hiring systems with public APIs
@@ -148,6 +150,8 @@ def main() -> int:
     probe_names = ([(n, "aerospace_companies") for n in sources_cfg.get("aerospace_companies", {}).get("names", [])]
                    + [(n, "motorsport_companies") for n in sources_cfg.get("motorsport_companies", {}).get("names", [])
                       if n.lower() not in GENERIC_NAMES]
+                   + [(n, "robotics_companies") for n in sources_cfg.get("robotics_companies", {}).get("names", [])
+                      if not n.endswith("*") and n.lower() not in GENERIC_NAMES]
                    + [(n, "discover seeds") for n in dcfg.get("seeds", [])])
     probe_added = discover.probe_names(found, disc_state, probe_names, sources_cfg, today,
                                        budget=int(dcfg.get("probes_per_run", discover.PROBES_PER_RUN)))
@@ -294,7 +298,7 @@ def main() -> int:
               and (now.date() - dt.date.fromisoformat(misses.get(j["key"], "2000-01-01"))).days >= RETRY_MISS_DAYS]
     # Look up the most promising ones first: aerospace and motorsport companies, then
     # mechanical/aerospace titles
-    first = ("Aerospace", "Mechanical")
+    first = ("Aerospace", "Robotics & machinery", "Mechanical")
     lookup.sort(key=lambda j: (not wanted_co(j.get("company", "")),
                                matcher.discipline(j.get("title", ""))[0] not in first))
     lookup = lookup[:MAX_NEW_LOOKUPS if minutes() < COLLECT_MINUTES + 2 else 100]

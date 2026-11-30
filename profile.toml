@@ -22,6 +22,8 @@ gpa = 0.0
 # ("Coursework only"). Add Statics, Dynamics, Heat Transfer... as you take them.
 coursework = ["Thermodynamics", "Fluid Mechanics", "Fluid Dynamics", "Mechanics of Materials",
               "Strength of Materials", "Solid Mechanics"]
+# What the site should lean toward, for the optional Claude fit reviews
+interests = "mechanical design, structures and testing; robotics, automation and machinery; aerospace and motorsport"
 # What the "project / club / competition" line of a posting gets matched to
 projects = "Your truss, crane, boat and scrap-metal vehicle projects"
 # A short background for the optional Claude fit reviews ([ai] below). No contact info.
@@ -38,6 +40,7 @@ Languages: Java, C++, C. Certifications: AutoCAD, Excel, Word, PowerPoint."""
 # The job page's main tabs:
 #   New this week    everything below that was posted in the last 7 days
 #   Summer 2027      aerospace and mechanical internships at aerospace companies -> [search]
+#   Robotics & machinery  robotics, automation and machinery companies -> [robotics]
 #   Motorsports      racing teams and motorsport companies      -> [motorsport]
 #   Fall 2027        any engineering, near home                  -> [fall]
 #   All engineering  any engineering major, mechanical first     -> [broad]
@@ -104,6 +107,21 @@ include_unstated_season = true
 min_score = 30
 title_words = ["motorsport*", "racing", "race", "nascar", "indycar", "formula 1", "formula one", "imsa", "trackside"]
 
+[robotics]
+# The Robotics & machinery tab: engineering internships at robotics, automation and
+# machinery companies (humanoid and warehouse robots, industrial automation, heavy and
+# agricultural equipment, engines and power machinery). Which companies count is set under
+# [robotics_companies] in sources.toml; a title with one of title_words counts too,
+# wherever it's posted. These companies hire co-ops for spring and fall as well as summer.
+enabled = true
+terms = ["spring 2027", "summer 2027", "fall 2027"]
+include_unstated_season = true
+min_score = 30
+title_words = ["robot*", "mechatronic*", "manufacturing automation", "industrial automation", "factory automation", "automation engineer*", "automation engineering", "controls and automation", "automation and controls", "automation & controls", "controls & automation",
+               "machinery", "machine design", "heavy equipment",
+               "equipment design", "hydraulic*", "pneumatic*", "actuator*", "autonomous systems",
+               "manipulator*", "end effector*", "agricultural", "off-highway", "drivetrain*"]
+
 [page]
 # The name at the top of the job page and in the browser tab
 title = "Roberto's Job Finder"
@@ -151,7 +169,9 @@ title_medium = [
   "test", "testing", "integration", "payload*", "vehicle*", "hardware",
   "design", "propellant*", "avionics", "mechanism*", "dynamics", "controls",
   "additive", "metallurg*", "fabrication", "ground support", "ground systems",
-  "tooling", "production", "assembly",
+  "tooling", "production", "assembly", "robotic*", "robot*", "mechatronic*", "industrial automation",
+  "manufacturing automation",
+  "machinery", "hydraulic*", "actuator*",
 ]
 title_weak = [
   "engineer", "engineering", "systems", "quality", "reliability",
@@ -214,6 +234,9 @@ text_keywords = [
   "3d print*", "additive manufacturing", "tolerance*", "dfm", "design for manufactur*",
   "creo", "catia", "ansys", "composite*", "test stand*", "fixture*", "mechanism*",
   "statics", "load test*", "structural analysis", "fabricat*", "mechanical assembly",
+  # Robotics and machinery work
+  "robot*", "mechatronic*", "actuator*", "kinematic*", "gearbox*", "gear train*", "linkage*",
+  "hydraulic*", "pneumatic*", "machine design", "machinery", "end effector*", "motion control",
 ]
 
 [engineering.majors]
@@ -235,14 +258,24 @@ title = [
 ]
 
 [[engineering.discipline]]
+name = "Robotics & machinery"
+points = 24
+title = [
+  "robot*", "mechatronic*", "manufacturing automation", "industrial automation", "factory automation", "automation engineer*", "automation engineering", "controls and automation", "automation and controls", "automation & controls", "controls & automation",
+  "machinery", "machine design", "machine builder*",
+  "heavy equipment", "equipment design", "equipment engineer*", "hydraulic*", "pneumatic*",
+  "actuator*", "manipulator*", "end effector*", "agricultural", "off-highway", "drivetrain*",
+]
+
+[[engineering.discipline]]
 name = "Mechanical"
 points = 24
 title = [
-  "mechanical", "mechatronic*", "mechanism*", "thermal", "fluid*", "hvac", "structures",
+  "mechanical", "mechanism*", "thermal", "fluid*", "hvac", "structures",
   "stress", "design engineer*", "design engineering", "product design", "product development",
   "tooling", "composite*", "additive", "prototyp*", "test engineer*", "test engineering", "testing",
   "hardware engineer*", "hardware engineering", "engines", "engine", "powertrain", "vehicle*",
-  "robotic*", "turbine*", "packaging engineer*", "cfd", "combustion",
+  "turbine*", "packaging engineer*", "cfd", "combustion",
   # Race car work
   "chassis", "suspension", "race", "racing", "motorsport*",
 ]
@@ -252,7 +285,7 @@ name = "Manufacturing & industrial"
 points = 20
 title = [
   "manufacturing", "industrial", "process engineer*", "process engineering", "production",
-  "quality", "reliability", "operations engineer*", "continuous improvement", "lean", "automation",
+  "quality", "reliability", "operations engineer*", "continuous improvement", "lean",
   "plant engineer*", "maintenance engineer*", "field engineer*", "field service", "assembly",
 ]
 
@@ -596,6 +629,26 @@ aliases = ["aerodynamic*", "airfoil*", "wind tunnel"]
 [[gap]]
 name = "Propulsion"
 aliases = ["propulsion", "rocket motor*", "rocket engine*", "turbine engine*", "thrust"]
+
+[[gap]]
+name = "Robotics / ROS"
+aliases = ["ros", "ros2", "robot operating system", "robot programming", "robot kinematics", "motion planning"]
+
+[[gap]]
+name = "PLC / industrial automation"
+aliases = ["plc*", "ladder logic", "allen-bradley", "allen bradley", "studio 5000", "hmi", "scada"]
+
+[[gap]]
+name = "Hydraulics / pneumatics"
+aliases = ["hydraulic*", "pneumatic*", "fluid power"]
+
+[[gap]]
+name = "Motors / actuators / sensors"
+aliases = ["actuator*", "servo*", "stepper motor*", "motor control*", "encoder*", "sensor integration"]
+
+[[gap]]
+name = "Arduino / microcontrollers"
+aliases = ["arduino", "raspberry pi", "microcontroller*", "embedded system*"]
 
 [[gap]]
 name = "Combustion"

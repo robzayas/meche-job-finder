@@ -7,8 +7,9 @@ What it knows about me (skills, projects, coursework, what I still need to learn
 `profile.toml`.
 
 Forked from [jonasagront/aero-job-finder](https://github.com/jonasagront/aero-job-finder) and
-re-pointed at my resume and interests: mechanical design, structures and testing, at aerospace,
-defense, motorsport and general engineering companies.
+re-pointed at my resume and interests: mechanical design, structures and testing, robotics,
+automation and machinery, at aerospace, defense, robotics, machinery, motorsport and general
+engineering companies.
 
 **Job page:** `https://<your-github-username>.github.io/<this-repo's-name>/` (the links in
 "Today's top matches" below point to the real address after the first scan)
@@ -21,6 +22,7 @@ defense, motorsport and general engineering companies.
 | **Unread** | Every opportunity found since you started using the queue that you haven't reviewed (opened with Apply, or marked read), saved, applied to or dismissed, however many days ago it was found, as long as it's still within the 15-day limit (see below) |
 | **New this week** | Everything from the other tabs posted in the last 7 days |
 | **Summer 2027** | Aerospace and mechanical internships at aerospace companies (the main list) |
+| **Robotics & machinery** | Engineering internships at robotics, automation and machinery companies (Boston Dynamics, Agility, ABB, FANUC, Rockwell Automation, Caterpillar, John Deere, Cummins, Oshkosh...), plus robotics and machinery roles at any company, for spring, summer or fall 2027. The companies are under `[robotics_companies]` in `sources.toml`, the title words under `[robotics]` in `profile.toml` |
 | **Motorsports** | Engineering internships at racing teams and motorsport companies (NASCAR, IndyCar, F1 and sports car teams, race engine builders), plus racing roles at any company, for spring, summer or fall 2027, since race teams hire for every part of the season |
 | **Fall 2027 near UCF** | Fall 2027 internships and co-ops within 55 miles of UCF (Orlando to the Space Coast, Melbourne included), plus remote ones, any engineering discipline |
 | **All engineering** | Every Summer 2027 engineering internship from any company or major, with mechanical and aerospace ranked first and a discipline filter |
