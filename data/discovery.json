@@ -617,7 +617,7 @@
     "kind": "greenhouse",
     "via": "list link",
     "link": "https://job-boards.greenhouse.io/dawnaerospace",
-    "fails": 14,
+    "fails": 15,
     "error": "HTTP 404",
     "next_try": "2026-12-14",
     "last_ok": "2026-11-25",
@@ -837,7 +837,7 @@
     "kind": "workday",
     "via": "1 mechanical/aerospace internship on the lists (e.g. AI/Automation Engineer Intern)",
     "link": "https://liveramp.wd5.myworkdayjobs.com/LiveRampCareers",
-    "fails": 1,
+    "fails": 2,
     "error": "Workday shows its maintenance page for this site: an outage, or the company moved to another hiring system",
     "next_try": "2026-11-30",
     "last_ok": "",
@@ -873,7 +873,7 @@
     "kind": "workday",
     "via": "1 mechanical/aerospace internship on the lists (e.g. Intern Conversion - 2026 Return Corporate Intern Manager - A)",
     "link": "https://walmart.wd5.myworkdayjobs.com/WalmartExternal",
-    "fails": 1,
+    "fails": 2,
     "error": "Workday shows its maintenance page for this site: an outage, or the company moved to another hiring system",
     "next_try": "2026-11-30",
     "last_ok": "",
@@ -927,14 +927,6 @@
     ]
    },
    {
-    "host": "eaton.eightfold.ai",
-    "count": 2,
-    "companies": [
-     "Eaton",
-     "Eaton Corporation"
-    ]
-   },
-   {
     "host": "jobs.eu.lever.co",
     "count": 2,
     "companies": [
@@ -948,6 +940,14 @@
     "companies": [
      "DataRobot",
      "MDA"
+    ]
+   },
+   {
+    "host": "careers.hpe.com",
+    "count": 2,
+    "companies": [
+     "Hpe Simplivity",
+     "Nimble Storage"
     ]
    },
    {
@@ -975,11 +975,11 @@
     ]
    },
    {
-    "host": "careers.hpe.com",
+    "host": "eaton.eightfold.ai",
     "count": 2,
     "companies": [
-     "Hpe Simplivity",
-     "Nimble Storage"
+     "Eaton",
+     "Eaton Corporation"
     ]
    },
    {
