@@ -922,14 +922,14 @@
   "board": "Verne%20Robotics",
   "name": "Verne Robotics",
   "first_seen": "2026-11-30",
-  "fails": 2,
+  "fails": 3,
   "state": "repair",
   "via": "list link (2026-07-04)",
   "last_seen": "2026-07-04",
   "label": "Verne Robotics",
   "error": "HTTP 404",
   "fail_since": "2026-11-30",
-  "next_try": "2026-11-30"
+  "next_try": "2026-12-01"
  },
  "ashby:windborne-systems": {
   "kind": "ashby",
@@ -1392,7 +1392,7 @@
   "board": "dawnaerospace",
   "name": "Dawn Aerospace",
   "first_seen": "2026-10-28",
-  "fails": 13,
+  "fails": 14,
   "last_seen": "2026-11-11",
   "state": "repair",
   "last_ok": "2026-11-25",
@@ -6706,11 +6706,16 @@
   "site": "LiveRampCareers",
   "name": "LiveRamp",
   "first_seen": "2026-11-30",
-  "fails": 0,
+  "fails": 1,
   "state": "candidate",
   "via": "1 mechanical/aerospace internship on the lists (e.g. AI/Automation Engineer Intern)",
   "engineering": true,
-  "last_seen": "2026-06-01"
+  "last_seen": "2026-06-01",
+  "label": "LiveRamp",
+  "tried": "2026-11-30",
+  "error": "Workday shows its maintenance page for this site: an outage, or the company moved to another hiring system",
+  "fail_since": "2026-11-30",
+  "next_try": "2026-11-30"
  },
  "workday:lumentum.wd5.myworkdayjobs.com/lite": {
   "kind": "workday",
@@ -6977,10 +6982,14 @@
   "name": "Mosaic",
   "first_seen": "2026-11-30",
   "fails": 0,
-  "state": "candidate",
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Operations & Automation Engineering Co-op/Intern)",
   "engineering": true,
-  "last_seen": "2026-07-22"
+  "last_seen": "2026-07-22",
+  "label": "Mosaic",
+  "tried": "2026-11-30",
+  "last_ok": "2026-11-30",
+  "validated": "2026-11-30"
  },
  "workday:motorolasolutions.wd5.myworkdayjobs.com/careers": {
   "kind": "workday",
@@ -7065,10 +7074,14 @@
   "name": "FirstDay Foundation",
   "first_seen": "2026-11-30",
   "fails": 0,
-  "state": "candidate",
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. AI Automation Engineer Intern)",
   "engineering": true,
-  "last_seen": "2026-04-23"
+  "last_seen": "2026-04-23",
+  "label": "FirstDay Foundation",
+  "tried": "2026-11-30",
+  "last_ok": "2026-11-30",
+  "validated": "2026-11-30"
  },
  "workday:nvent.wd5.myworkdayjobs.com/nvent": {
   "kind": "workday",
@@ -7237,10 +7250,14 @@
   "name": "Polar Semiconductor",
   "first_seen": "2026-11-30",
   "fails": 0,
-  "state": "candidate",
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. OT Automation Engineer Intern)",
   "engineering": true,
-  "last_seen": "2026-09-10"
+  "last_seen": "2026-09-10",
+  "label": "Polar Semiconductor",
+  "tried": "2026-11-30",
+  "last_ok": "2026-11-30",
+  "validated": "2026-11-30"
  },
  "workday:radiancetech.wd12.myworkdayjobs.com/radiance_external": {
   "kind": "workday",
@@ -7346,10 +7363,14 @@
   "name": "Sanofi",
   "first_seen": "2026-11-30",
   "fails": 0,
-  "state": "candidate",
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Laboratory Automation Engineer Co-op)",
   "engineering": true,
-  "last_seen": "2026-10-22"
+  "last_seen": "2026-10-22",
+  "label": "Sanofi",
+  "tried": "2026-11-30",
+  "last_ok": "2026-11-30",
+  "validated": "2026-11-30"
  },
  "workday:saputo.wd5.myworkdayjobs.com/saputo_external_careers": {
   "kind": "workday",
@@ -7832,11 +7853,16 @@
   "site": "WalmartExternal",
   "name": "Walmart",
   "first_seen": "2026-11-30",
-  "fails": 0,
+  "fails": 1,
   "state": "candidate",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Intern Conversion - 2026 Return Corporate Intern Manager - A)",
   "engineering": true,
-  "last_seen": "2025-10-01"
+  "last_seen": "2025-10-01",
+  "label": "Walmart",
+  "tried": "2026-11-30",
+  "error": "Workday shows its maintenance page for this site: an outage, or the company moved to another hiring system",
+  "fail_since": "2026-11-30",
+  "next_try": "2026-11-30"
  },
  "workday:wonder.wd1.myworkdayjobs.com/wg": {
   "kind": "workday",
@@ -7871,10 +7897,14 @@
   "name": "Workday",
   "first_seen": "2026-11-30",
   "fails": 0,
-  "state": "candidate",
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Automation Engineer Intern)",
   "engineering": true,
-  "last_seen": "2025-10-09"
+  "last_seen": "2025-10-09",
+  "label": "Workday",
+  "tried": "2026-11-30",
+  "last_ok": "2026-11-30",
+  "validated": "2026-11-30"
  },
  "workday:xcelenergy.wd1.myworkdayjobs.com/external": {
   "kind": "workday",

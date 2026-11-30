@@ -603,17 +603,10 @@
  },
  "report": {
   "date": "2026-11-30",
-  "added": [
-   {
-    "name": "Kuka",
-    "kind": "workable",
-    "via": "name probe (robotics_companies)",
-    "openings": 0
-   }
-  ],
+  "added": [],
   "states": {
-   "active": 593,
-   "candidate": 15,
+   "active": 598,
+   "candidate": 10,
    "covered": 7,
    "repair": 4,
    "moved": 1
@@ -624,7 +617,7 @@
     "kind": "greenhouse",
     "via": "list link",
     "link": "https://job-boards.greenhouse.io/dawnaerospace",
-    "fails": 13,
+    "fails": 14,
     "error": "HTTP 404",
     "next_try": "2026-12-14",
     "last_ok": "2026-11-25",
@@ -660,9 +653,9 @@
     "kind": "ashby",
     "via": "list link (2026-07-04)",
     "link": "https://jobs.ashbyhq.com/Verne%20Robotics",
-    "fails": 2,
+    "fails": 3,
     "error": "HTTP 404",
-    "next_try": "2026-11-30",
+    "next_try": "2026-12-01",
     "last_ok": "",
     "since": "2026-11-30",
     "moved_to": ""
@@ -844,11 +837,11 @@
     "kind": "workday",
     "via": "1 mechanical/aerospace internship on the lists (e.g. AI/Automation Engineer Intern)",
     "link": "https://liveramp.wd5.myworkdayjobs.com/LiveRampCareers",
-    "fails": 0,
-    "error": "",
-    "next_try": "",
+    "fails": 1,
+    "error": "Workday shows its maintenance page for this site: an outage, or the company moved to another hiring system",
+    "next_try": "2026-11-30",
     "last_ok": "",
-    "since": "",
+    "since": "2026-11-30",
     "moved_to": ""
    },
    {
@@ -864,30 +857,6 @@
     "moved_to": ""
    },
    {
-    "name": "Mosaic",
-    "kind": "workday",
-    "via": "1 mechanical/aerospace internship on the lists (e.g. Operations & Automation Engineering Co-op/Intern)",
-    "link": "https://mosaic.wd5.myworkdayjobs.com/mosaic",
-    "fails": 0,
-    "error": "",
-    "next_try": "",
-    "last_ok": "",
-    "since": "",
-    "moved_to": ""
-   },
-   {
-    "name": "FirstDay Foundation",
-    "kind": "workday",
-    "via": "1 mechanical/aerospace internship on the lists (e.g. AI Automation Engineer Intern)",
-    "link": "https://nphosting.wd5.myworkdayjobs.com/FDFCareers",
-    "fails": 0,
-    "error": "",
-    "next_try": "",
-    "last_ok": "",
-    "since": "",
-    "moved_to": ""
-   },
-   {
     "name": "Plexus",
     "kind": "workday",
     "via": "2 mechanical/aerospace internships on the lists (e.g. Intern Hardware Engineer)",
@@ -900,51 +869,15 @@
     "moved_to": ""
    },
    {
-    "name": "Polar Semiconductor",
-    "kind": "workday",
-    "via": "1 mechanical/aerospace internship on the lists (e.g. OT Automation Engineer Intern)",
-    "link": "https://polarsemi.wd501.myworkdayjobs.com/Polar",
-    "fails": 0,
-    "error": "",
-    "next_try": "",
-    "last_ok": "",
-    "since": "",
-    "moved_to": ""
-   },
-   {
-    "name": "Sanofi",
-    "kind": "workday",
-    "via": "1 mechanical/aerospace internship on the lists (e.g. Laboratory Automation Engineer Co-op)",
-    "link": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers",
-    "fails": 0,
-    "error": "",
-    "next_try": "",
-    "last_ok": "",
-    "since": "",
-    "moved_to": ""
-   },
-   {
     "name": "Walmart",
     "kind": "workday",
     "via": "1 mechanical/aerospace internship on the lists (e.g. Intern Conversion - 2026 Return Corporate Intern Manager - A)",
     "link": "https://walmart.wd5.myworkdayjobs.com/WalmartExternal",
-    "fails": 0,
-    "error": "",
-    "next_try": "",
+    "fails": 1,
+    "error": "Workday shows its maintenance page for this site: an outage, or the company moved to another hiring system",
+    "next_try": "2026-11-30",
     "last_ok": "",
-    "since": "",
-    "moved_to": ""
-   },
-   {
-    "name": "Workday",
-    "kind": "workday",
-    "via": "1 mechanical/aerospace internship on the lists (e.g. Automation Engineer Intern)",
-    "link": "https://workday.wd5.myworkdayjobs.com/Workday_Early_Career",
-    "fails": 0,
-    "error": "",
-    "next_try": "",
-    "last_ok": "",
-    "since": "",
+    "since": "2026-11-30",
     "moved_to": ""
    }
   ],
@@ -1050,6 +983,14 @@
     ]
    },
    {
+    "host": "apply.workable.com",
+    "count": 2,
+    "companies": [
+     "HyperLight",
+     "Rise Robotics"
+    ]
+   },
+   {
     "host": "careers.jhuapl.edu",
     "count": 2,
     "companies": [
@@ -1104,13 +1045,6 @@
     "count": 1,
     "companies": [
      "Zipline"
-    ]
-   },
-   {
-    "host": "textron.taleo.net",
-    "count": 1,
-    "companies": [
-     "Textron"
     ]
    }
   ],
