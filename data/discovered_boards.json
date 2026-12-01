@@ -532,6 +532,16 @@
   "label": "Ixian Robotics",
   "last_ok": "2026-12-01"
  },
+ "ashby:landfall": {
+  "kind": "ashby",
+  "board": "landfall",
+  "name": "First Order Effects",
+  "first_seen": "2026-12-01",
+  "fails": 0,
+  "state": "active",
+  "via": "list link (2026-12-01)",
+  "last_seen": "2026-12-01"
+ },
  "ashby:mach": {
   "kind": "ashby",
   "board": "mach",
@@ -1404,7 +1414,7 @@
   "board": "dawnaerospace",
   "name": "Dawn Aerospace",
   "first_seen": "2026-10-28",
-  "fails": 18,
+  "fails": 19,
   "last_seen": "2026-11-11",
   "state": "repair",
   "last_ok": "2026-11-25",

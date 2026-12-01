@@ -605,7 +605,7 @@
   "date": "2026-12-01",
   "added": [],
   "states": {
-   "active": 600,
+   "active": 601,
    "candidate": 9,
    "covered": 7,
    "repair": 4,
@@ -617,7 +617,7 @@
     "kind": "greenhouse",
     "via": "list link",
     "link": "https://job-boards.greenhouse.io/dawnaerospace",
-    "fails": 18,
+    "fails": 19,
     "error": "HTTP 404",
     "next_try": "2026-12-15",
     "last_ok": "2026-11-25",
@@ -942,14 +942,6 @@
     ]
    },
    {
-    "host": "careers.viasat.com",
-    "count": 2,
-    "companies": [
-     "Inmarsat Plc",
-     "Viasat"
-    ]
-   },
-   {
     "host": "careers.eutelsat.com",
     "count": 2,
     "companies": [
@@ -1044,6 +1036,13 @@
     "count": 1,
     "companies": [
      "Zipline"
+    ]
+   },
+   {
+    "host": "textron.taleo.net",
+    "count": 1,
+    "companies": [
+     "Textron"
     ]
    }
   ],

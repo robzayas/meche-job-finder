@@ -26,7 +26,7 @@
  "Lockheed Martin": {
   "cycle": "2027",
   "first_seen": "2026-09-21",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-01",
   "most_open": 125
  },
  "Northrop Grumman": {
@@ -38,7 +38,7 @@
  "Boeing": {
   "cycle": "2027",
   "first_seen": "2026-09-08",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-12-01",
   "most_open": 3
  },
  "RTX (Raytheon, Pratt & Whitney, Collins)": {
@@ -56,7 +56,7 @@
  "General Dynamics": {
   "cycle": "2027",
   "first_seen": "2026-09-07",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-01",
   "most_open": 96
  },
  "BAE Systems": {
@@ -86,7 +86,7 @@
  "GE Aerospace": {
   "cycle": "2027",
   "first_seen": "2026-08-16",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-01",
   "most_open": 20
  },
  "Honeywell": {
@@ -104,7 +104,7 @@
  "Johns Hopkins APL": {
   "cycle": "2027",
   "first_seen": "2026-08-13",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-01",
   "most_open": 35
  },
  "MIT Lincoln Laboratory": {
@@ -248,7 +248,7 @@
  "Sandia National Laboratories": {
   "cycle": "2027",
   "first_seen": "2026-08-17",
-  "last_seen": "2026-11-26",
+  "last_seen": "2026-12-01",
   "most_open": 57
  },
  "Lawrence Livermore National Laboratory": {

@@ -100,7 +100,7 @@ history fills more of that in.
 ## Today's top matches
 
 <!-- JOBS:START -->
-**283 Summer 2027 aerospace matches** (119 in Robotics & machinery, 2 in Motorsports, 10 Fall 2027 near home, 1028 in All engineering, 182 leads without a direct link) as of Dec 1, 2026. Full list with filters: **[open the job page](https://robzayas.github.io/meche-job-finder/)**
+**294 Summer 2027 aerospace matches** (124 in Robotics & machinery, 2 in Motorsports, 10 Fall 2027 near home, 1050 in All engineering, 252 leads without a direct link) as of Dec 1, 2026. Full list with filters: **[open the job page](https://robzayas.github.io/meche-job-finder/)**
 
 | Fit | Company | Role | Preferred quals | Required quals | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
@@ -114,6 +114,7 @@ history fills more of that in.
 | 82 | Scout Space | Mechanical Engineering Intern (Summer 2027) | 1 of 1 | 3 of 3 | Reston, VA | 2026-11-19 | [Apply](https://job-boards.greenhouse.io/scoutspace/jobs/5489237008) |
 | 80 | Astrolab | Production Engineering Intern | 2.5 of 4 | 2 of 2 | Hawthorne, California | 2026-11-24 | [Apply](https://astrolab.pinpointhq.com/en/postings/83e7e8c4-dddf-4884-8b8e-39b03587f5de) |
 | 80 | Lockheed Martin | Materials & Processes (M&P) Engineer - Intern | 2 of 3 | 1 of 1 | Marietta, GA | 2026-11-16 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477177954) |
+| 78 | Lockheed Martin | College Student - Technical - N3 🆕 | 2 of 3 | 2 of 2 | Fort Worth, TX | 2026-12-01 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478013927) |
 | 78 | Intuitive Machines | Mechanisms Engineering Intern | – | 2 of 2 | Glen Burnie, MD | 2026-11-20 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&lang=en_US&locale=en_US&ccId=19000101_000001&jobId=9207519357554_251) |
 | 78 | RTX (Raytheon, Pratt & Whitney, Collins) | Mechanical Engineer Intern (Summer 2027) | – | 4 of 4 | US-TX-MCKINNEY-513WZ ~ 2501 W University | 2026-11-30 | [Apply](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-TX-MCKINNEY-513WZ--2501-W-University-Dr--WING-Z-BLDG/Mechanical-Engineer-Intern--Summer-2027-_01891583) |
 | 77 | L3Harris | Intern, Manufacturing Engineering | 2.5 of 4 | 2.5 of 3 | Tempe, AZ, US, 85281 | 2026-11-27 | [Apply](https://jobs.l3harris.com/job/Tempe-Intern%2C-Manufacturing-Engineering-AZ-85281/1435261400/) |
@@ -128,7 +129,6 @@ history fills more of that in.
 | 76 | Sandia National Laboratories | Intern, R&D Undergraduate Year-Round - Mechanical Design, Model & Analysis, Remote | – | 4 of 4 | Albuquerque, NM, USA | 2026-11-18 | [Apply](https://sandia.jobs/4DD9F75B9EE1417FBCDD1F7B7A2593E225) |
 | 75 | Lockheed Martin | Test Engineering Summer Intern | 2.5 of 4 | 2.5 of 3 | Archbald, PA | 2026-11-30 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477705552) |
 | 75 | L3Harris | Manufacturing Engineering Intern | 1 of 1 | 1 of 1 | Londonderry, NH, US, 03053 | 2026-11-28 | [Apply](https://jobs.l3harris.com/job/Londonderry-Manufacturing-Engineering-Intern-NH-03053/1423614800/) |
-| 75 | L3Harris | Manufacturing Engineering Intern | 1 of 1 | 1 of 1 | Londonderry, NH, US, 03053 | 2026-11-20 | [Apply](https://jobs.l3harris.com/job/Londonderry-Manufacturing-Engineering-Intern-NH-03053/1420184400/) |
 <!-- JOBS:END -->
 
 ## Expected soon

@@ -47,7 +47,7 @@
   "Saputo": "2026-11-25",
   "Amcor": "2026-11-26",
   "Andrenam": "2026-11-26",
-  "Mii": "2026-11-29",
+  "Mii": "2026-12-01",
   "Amentum": "2026-11-26",
   "Anduril": "2026-11-26",
   "Plexus": "2026-11-29",
@@ -84,7 +84,9 @@
   "Auterion": "2026-12-01",
   "Avery Dennison": "2026-12-01",
   "Axiom Space": "2026-12-01",
-  "Axis Automation": "2026-12-01"
+  "Axis Automation": "2026-12-01",
+  "BAE Systems": "2026-12-01",
+  "BETA Technologies": "2026-12-01"
  },
  "runs": [
   {
@@ -1208,6 +1210,37 @@
     },
     {
      "source": "Hitachi",
+     "kind": "workday",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "HTTP 403"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "boards": [
+    {
+     "source": "BAE Systems",
+     "kind": "phenom",
+     "in_scope": 6,
+     "found": 6,
+     "misses": [],
+     "read": "same searches with higher page caps, no title filter",
+     "openings": 79
+    },
+    {
+     "source": "BETA Technologies",
+     "kind": "greenhouse",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "read": "full list, no title filter",
+     "openings": 129
+    },
+    {
+     "source": "Mii",
      "kind": "workday",
      "in_scope": 0,
      "found": 0,
