@@ -100,19 +100,18 @@ history fills more of that in.
 ## Today's top matches
 
 <!-- JOBS:START -->
-**294 Summer 2027 aerospace matches** (124 in Robotics & machinery, 2 in Motorsports, 10 Fall 2027 near home, 1050 in All engineering, 252 leads without a direct link) as of Dec 1, 2026. Full list with filters: **[open the job page](https://robzayas.github.io/meche-job-finder/)**
+**297 Summer 2027 aerospace matches** (133 in Robotics & machinery, 2 in Motorsports, 10 Fall 2027 near home, 1090 in All engineering, 248 leads without a direct link) as of Dec 1, 2026. Full list with filters: **[open the job page](https://robzayas.github.io/meche-job-finder/)**
 
 | Fit | Company | Role | Preferred quals | Required quals | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
+| 90 | Los Alamos National Laboratory | Mechanical Engineering Post-Bachelor Intern 🆕 | 4 of 5 | 2 of 2 | Los Alamos, NM | 2026-12-01 | [Apply](https://lanl.jobs/search/jobdetails/mechanical-engineering-post-bachelor-intern/3535e9e4-c560-44f8-bd8b-a90df3dd2d20) |
 | 87 | RTX (Raytheon, Pratt & Whitney, Collins) | Manufacturing Engineering Ops Co-Op (Spring/Summer 2027) | – | 4 of 4 | US-FL-MELBOURNE-308 ~ 1100 W Hibiscus Bl | 2026-11-30 | [Apply](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-FL-MELBOURNE-308--1100-W-Hibiscus-Blvd--BLDG-308/Manufacturing-Engineering-Ops-Co-Op--Spring-Summer-2027-_01886463) |
-| 87 | RTX (Raytheon, Pratt & Whitney, Collins) | Manufacturing Engineering Ops Co-Op (Spring/Summer 2027) | – | 4 of 4 | US-FL-MELBOURNE-311 ~ 1100 W Hibiscus Bl | 2026-11-30 | [Apply](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-FL-MELBOURNE-311--1100-W-Hibiscus-Blvd--BLDG-311/Manufacturing-Engineering-Ops-Co-Op--Spring-Summer-2027-_01886455) |
 | 87 | Lockheed Martin | Mechanical Engineer Intern 🆕 | 4 of 6 | 3 of 3 | Archbald, PA | 2026-11-30 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477812765) |
 | 85 | Sandia National Laboratories | Intern, R&D Graduate Year Round - Concentrating Solar Thermal Technologies, Onsite | – | 1 of 1 | Albuquerque, NM, USA | 2026-11-19 | [Apply](https://sandia.jobs/535112F90DDF471BB17D1255B71A36D925) |
 | 85 | StandardAero | Engineering Intern – Summer | 1 of 1 | 2 of 2 | Stockton, CA, United States | 2026-11-20 | [Apply](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10823) |
 | 84 | Astronics | Manufacturing Engineering Intern - Summer 2027 | – | 1 of 1 | Redmond, Washington, United States | 2026-11-16 | [Apply](https://job-boards.greenhouse.io/astronicscorporation/jobs/4508864009) |
 | 83 | Busek | Northeastern University Coop - Engineering | 1 of 1 | 2 of 2 | Natick, MA | 2026-11-25 | [Apply](https://busek.applytojob.com/apply/9aQfqVda4Q/Northeastern-University-Coop--Engineering) |
 | 82 | Scout Space | Mechanical Engineering Intern (Summer 2027) | 1 of 1 | 3 of 3 | Reston, VA | 2026-11-19 | [Apply](https://job-boards.greenhouse.io/scoutspace/jobs/5489237008) |
-| 80 | Astrolab | Production Engineering Intern | 2.5 of 4 | 2 of 2 | Hawthorne, California | 2026-11-24 | [Apply](https://astrolab.pinpointhq.com/en/postings/83e7e8c4-dddf-4884-8b8e-39b03587f5de) |
 | 80 | Lockheed Martin | Materials & Processes (M&P) Engineer - Intern | 2 of 3 | 1 of 1 | Marietta, GA | 2026-11-16 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477177954) |
 | 78 | Lockheed Martin | College Student - Technical - N3 🆕 | 2 of 3 | 2 of 2 | Fort Worth, TX | 2026-12-01 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478013927) |
 | 78 | Intuitive Machines | Mechanisms Engineering Intern | – | 2 of 2 | Glen Burnie, MD | 2026-11-20 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&lang=en_US&locale=en_US&ccId=19000101_000001&jobId=9207519357554_251) |
@@ -129,16 +128,16 @@ history fills more of that in.
 | 76 | Sandia National Laboratories | Intern, R&D Undergraduate Year-Round - Mechanical Design, Model & Analysis, Remote | – | 4 of 4 | Albuquerque, NM, USA | 2026-11-18 | [Apply](https://sandia.jobs/4DD9F75B9EE1417FBCDD1F7B7A2593E225) |
 | 75 | Lockheed Martin | Test Engineering Summer Intern | 2.5 of 4 | 2.5 of 3 | Archbald, PA | 2026-11-30 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477705552) |
 | 75 | L3Harris | Manufacturing Engineering Intern | 1 of 1 | 1 of 1 | Londonderry, NH, US, 03053 | 2026-11-28 | [Apply](https://jobs.l3harris.com/job/Londonderry-Manufacturing-Engineering-Intern-NH-03053/1423614800/) |
+| 75 | L3Harris | Manufacturing Engineering Intern | 1 of 1 | 1 of 1 | Londonderry, NH, US, 03053 | 2026-11-20 | [Apply](https://jobs.l3harris.com/job/Londonderry-Manufacturing-Engineering-Intern-NH-03053/1420184400/) |
 <!-- JOBS:END -->
 
 ## Expected soon
 
 <!-- PREDICTED:START -->
-**23 aerospace internships expected in the next 60 days**, from past cycles' posting dates. All of them, with filters: **[Predicted tab](https://robzayas.github.io/meche-job-finder/#predicted)**
+**22 aerospace internships expected in the next 60 days**, from past cycles' posting dates. All of them, with filters: **[Predicted tab](https://robzayas.github.io/meche-job-finder/#predicted)**
 
 | Expected | Company | Role | For | Last cycle's posting date | Career site |
 |---|---|---|---|---|---|
-| ~2026-11-13 (due now) | Northrop Grumman | Engineering Intern - Radford VA | Summer 2027 | 2025-11-13 | [Open](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site) |
 | ~2026-11-21 (due now) | Leidos | Aerospace AI/ML Intern | Summer 2027 | 2025-11-11 | [Open](https://leidos.wd5.myworkdayjobs.com/External) |
 | ~2026-11-21 (due now) | Northrop Grumman | Engineering Intern | Summer 2027 | 2025-11-21 | [Open](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site) |
 | ~2026-11-25 (due now) | LeoLabs | Hardware Engineering Intern | Summer 2027 | 2025-11-25 | [Open](https://job-boards.greenhouse.io/leolabsinc) |
@@ -153,6 +152,7 @@ history fills more of that in.
 | ~2026-12-13 | Zipline | Strategic Operations Intern - Data & Tooling | Summer 2027 | 2025-12-13 | [Open](https://job-boards.greenhouse.io/flyzipline) |
 | ~2026-12-16 | Draper | Electronics Integration & Test Intern | Summer 2027 | 2025-12-16 | [Open](https://draper.wd5.myworkdayjobs.com/Draper_Careers) |
 | ~2026-12-17 | Parsons | Exploitation – And Analysis Engineer Intern - Test | Summer 2027 | 2024-12-17 | [Open](https://parsons.wd5.myworkdayjobs.com/search) |
+| ~2027-01-01 | Parsons | Computer Engineer Intern | Summer 2027 | 2025-11-25 | [Open](https://parsons.wd5.myworkdayjobs.com/search) |
 <!-- PREDICTED:END -->
 
 ---

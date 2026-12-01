@@ -540,7 +540,9 @@
   "fails": 0,
   "state": "active",
   "via": "list link (2026-12-01)",
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-01",
+  "label": "First Order Effects (landfall)",
+  "last_ok": "2026-12-01"
  },
  "ashby:mach": {
   "kind": "ashby",
@@ -1414,7 +1416,7 @@
   "board": "dawnaerospace",
   "name": "Dawn Aerospace",
   "first_seen": "2026-10-28",
-  "fails": 19,
+  "fails": 20,
   "last_seen": "2026-11-11",
   "state": "repair",
   "last_ok": "2026-11-25",
@@ -4093,11 +4095,14 @@
   "site": "CX_1",
   "name": "Honeywell",
   "first_seen": "2026-11-06",
-  "fails": 0,
+  "fails": 1,
   "last_seen": "2026-12-01",
-  "state": "active",
+  "state": "repair",
   "label": "Honeywell (CX_1)",
-  "last_ok": "2026-12-01"
+  "last_ok": "2026-12-01",
+  "error": "The read operation timed out",
+  "fail_since": "2026-12-01",
+  "next_try": "2026-12-01"
  },
  "oracle:ibqbjb.fa.ocs.oraclecloud.com/honeywell": {
   "kind": "oracle",
@@ -4105,10 +4110,13 @@
   "site": "Honeywell",
   "name": "Honeywell",
   "first_seen": "2026-10-27",
-  "fails": 0,
+  "fails": 1,
   "last_seen": "2026-12-01",
-  "state": "active",
-  "last_ok": "2026-12-01"
+  "state": "repair",
+  "last_ok": "2026-12-01",
+  "error": "HTTP 502",
+  "fail_since": "2026-12-01",
+  "next_try": "2026-12-01"
  },
  "oracle:ibwujb.fa.ocs.oraclecloud.com/cx_1001": {
   "kind": "oracle",
@@ -5404,7 +5412,7 @@
   "first_seen": "2026-11-06",
   "fails": 0,
   "engineering": true,
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-01",
   "state": "active",
   "label": "ASML",
   "last_ok": "2026-12-01"
@@ -5873,7 +5881,7 @@
   "name": "Curtiss-Wright",
   "first_seen": "2026-10-27",
   "fails": 0,
-  "last_seen": "2026-11-16",
+  "last_seen": "2026-12-01",
   "state": "active",
   "last_ok": "2026-12-01"
  },
@@ -6149,7 +6157,7 @@
   "name": "General Dynamics Information Technology",
   "first_seen": "2026-10-28",
   "fails": 0,
-  "last_seen": "2026-11-17",
+  "last_seen": "2026-12-01",
   "state": "active"
  },
  "workday:gdit.wd5.myworkdayjobs.com/gdit_earlytalent": {
@@ -6171,7 +6179,7 @@
   "name": "GE Aerospace",
   "first_seen": "2026-10-27",
   "fails": 0,
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-01",
   "state": "active",
   "last_ok": "2026-12-01"
  },
@@ -7193,7 +7201,7 @@
   "name": "Amentum",
   "first_seen": "2026-10-28",
   "fails": 0,
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-12-01",
   "state": "active",
   "last_ok": "2026-12-01"
  },
