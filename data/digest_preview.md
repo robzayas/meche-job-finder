@@ -1,4 +1,4 @@
-# 218 new internships, 1 deadline soon, 6 sources failing (Dec 1)
+# 228 new internships, 1 deadline soon, 4 sources failing (Dec 1)
 
 ## New since the last digest (best fits first)
 
@@ -16,10 +16,10 @@
 - **75** KION Group: [Mechanical Engineering Intern/Co-Op](https://kiongroup.wd3.myworkdayjobs.com/KION_SCS/job/Grand-Rapids-MI-United-States/Mechanical-Engineering-Co-Op_JR-0094004) · Grand Rapids, MI, United States; Wauwatosa, WI, United State · posted 2026-11-30 · All engineering
 - **75** KION Group (kiongroup): [Mechanical Engineering Intern/Co-Op](https://kiongroup.wd3.myworkdayjobs.com/KIONGroup/job/Grand-Rapids-MI-United-States/Mechanical-Engineering-Co-Op_JR-0094004-1) · Grand Rapids, MI, United States; Wauwatosa, WI, United State · posted 2026-11-30 · All engineering
 - **75** Sierra Nevada Corporation: [Electrical Engineering Intern (Summer 2027)](https://snc.wd1.myworkdayjobs.com/SNC_External_Career_Site/job/Sparks-NV/Electrical-Engineering-Intern--Summer-2027-_R0030741) · Sparks, NV · posted 2026-11-30 · Summer 2027
-- **73** AGCO: [Engineering Internship Program - Summer 2027](https://careers.agcocorp.com/job/Jackson-Engineering-Internship-Program-Summer-2027-MN/1425058000/) · Jackson, MN, US · posted 2026-11-26 · Robotics & machinery
-- ...and 203 more
+- **73** AGCO: [Engineering Internship Program - Summer 2027](https://careers.agcocorp.com/job/Hesston-Engineering-Internship-Program-Summer-2027-KS-67062/1425054400/) · Hesston, KS, US · posted 2026-11-26 · Robotics & machinery
+- ...and 213 more
 
-All 253 newly found (35 only in All opportunities): https://robzayas.github.io/meche-job-finder/#unread
+All 266 newly found (38 only in All opportunities): https://robzayas.github.io/meche-job-finder/#unread
 
 ## Program deadlines in the next 3 weeks (verified on the official pages)
 
@@ -27,10 +27,8 @@ All 253 newly found (35 only in All opportunities): https://robzayas.github.io/m
 
 ## Collection problems
 
-- LiveRamp: failed — Workday shows its maintenance page for this site: an outage, or the company moved to another hiring system (never worked) — check by hand: https://liveramp.wd5.myworkdayjobs.com/LiveRampCareers
-- Walmart: failed — Workday shows its maintenance page for this site: an outage, or the company moved to another hiring system (never worked) — check by hand: https://walmart.wd5.myworkdayjobs.com/WalmartExternal
 - Dawn Aerospace: stale — HTTP 404 (last worked 2026-11-25) — check by hand: https://job-boards.greenhouse.io/dawnaerospace
-- Verne Robotics: failed — HTTP 404 (never worked) — check by hand: https://jobs.ashbyhq.com/Verne%20Robotics
+- Verne Robotics: failed — skipped: retry scheduled for 2026-12-03 after 4 failed runs (HTTP 404) (never worked) — check by hand: https://jobs.ashbyhq.com/Verne%20Robotics
 - Dell Technologies (External): stale — skipped: retry scheduled for 2026-12-06 after 6 failed runs (Workday shows its maintenance page for this site: an outage, or the company moved to another hiring system) (never worked) — check by hand: https://dell.wd1.myworkdayjobs.com/External
 - NXP Semiconductors: stale — skipped: retry scheduled for 2026-12-04 after 8 failed runs (Workday shows its maintenance page for this site: an outage, or the company moved to another hiring system) (never worked) — check by hand: https://nxp.wd3.myworkdayjobs.com/careers
 - 3 sources read only partly this run (postings they didn't return are kept, not treated as closed)

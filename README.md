@@ -100,7 +100,7 @@ history fills more of that in.
 ## Today's top matches
 
 <!-- JOBS:START -->
-**289 Summer 2027 aerospace matches** (117 in Robotics & machinery, 2 in Motorsports, 10 Fall 2027 near home, 1039 in All engineering, 236 leads without a direct link) as of Dec 1, 2026. Full list with filters: **[open the job page](https://robzayas.github.io/meche-job-finder/)**
+**284 Summer 2027 aerospace matches** (115 in Robotics & machinery, 2 in Motorsports, 10 Fall 2027 near home, 1023 in All engineering, 240 leads without a direct link) as of Dec 1, 2026. Full list with filters: **[open the job page](https://robzayas.github.io/meche-job-finder/)**
 
 | Fit | Company | Role | Preferred quals | Required quals | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
@@ -127,8 +127,8 @@ history fills more of that in.
 | 76 | L3Harris | Structural Engineer Internship | 1 of 1 | 1 of 1 | Canoga Park, CA, US, 91311 | 2026-11-20 | [Apply](https://jobs.l3harris.com/job/Canoga-Park-Structural-Engineer-Internship-CA-91311/1452619300/) |
 | 76 | Sandia National Laboratories | Intern, R&D Undergraduate Year-Round - Mechanical Design, Model & Analysis, Remote | – | 4 of 4 | Albuquerque, NM, USA | 2026-11-18 | [Apply](https://sandia.jobs/4DD9F75B9EE1417FBCDD1F7B7A2593E225) |
 | 75 | Lockheed Martin | Test Engineering Summer Intern | 2.5 of 4 | 2.5 of 3 | Archbald, PA | 2026-11-30 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477705552) |
-| 75 | Lockheed Martin | Aeronautical Engineering Intern | 2 of 4 | 2 of 2 | King of Prussia, PA | 2026-11-23 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478125490) |
 | 75 | L3Harris | Manufacturing Engineering Intern | 1 of 1 | 1 of 1 | Londonderry, NH, US, 03053 | 2026-11-28 | [Apply](https://jobs.l3harris.com/job/Londonderry-Manufacturing-Engineering-Intern-NH-03053/1423614800/) |
+| 75 | L3Harris | Manufacturing Engineering Intern | 1 of 1 | 1 of 1 | Londonderry, NH, US, 03053 | 2026-11-20 | [Apply](https://jobs.l3harris.com/job/Londonderry-Manufacturing-Engineering-Intern-NH-03053/1420184400/) |
 <!-- JOBS:END -->
 
 ## Expected soon

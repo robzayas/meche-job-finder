@@ -1,24 +1,24 @@
 {
  "date": "2026-12-01",
- "read": 57992,
- "kept": 1621,
+ "read": 57936,
+ "kept": 1604,
  "counts": {
   "title and link checks": {
-   "not an internship": 17449,
-   "not an engineering role": 12512,
-   "not engineering (title or majors listed)": 2721,
-   "not engineering (title)": 1774,
-   "graduate-student role": 782,
-   "full-time, new-grad or trade role (not a student program)": 143,
+   "not an internship": 17499,
+   "not an engineering role": 12524,
+   "not engineering (title or majors listed)": 2710,
+   "not engineering (title)": 1770,
+   "graduate-student role": 779,
+   "full-time, new-grad or trade role (not a student program)": 144,
    "full-time role (student-sounding title)": 4
   },
   "basic checks": {
-   "posting too old": 5435,
-   "outside the U.S.": 665,
-   "not engineering": 179
+   "posting too old": 5397,
+   "outside the U.S.": 681,
+   "not engineering": 180
   },
   "other": {
-   "lead (no company link) at a company outside aerospace and motorsport": 10017,
+   "lead (no company link) at a company outside aerospace and motorsport": 9984,
    "closed on the company's own site (still on a list)": 7
   }
  },
@@ -119,12 +119,6 @@
    {
     "company": "General Motors",
     "title": "Customs Intern",
-    "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Taguig-City-National-Capital-Region-Manila-Philippines/Customs-Intern_JR-202622963",
-    "source": "General Motors"
-   },
-   {
-    "company": "General Motors",
-    "title": "Customs Intern",
     "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Taguig-City-National-Capital-Region-Manila-Philippines/Customs-Intern_JR-202624087",
     "source": "General Motors"
    },
@@ -132,12 +126,6 @@
     "company": "General Motors",
     "title": "Planning Co-Op – Portfolio Planning & Dealer Development",
     "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Port-Melbourne-Victoria-Australia/Planning-Co-Op---Portfolio-Planning---Dealer-Development_JR-202618135",
-    "source": "General Motors"
-   },
-   {
-    "company": "General Motors",
-    "title": "2027 Summer Intern - Automotive Technician",
-    "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Milford-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Automotive-Technician_JR-202624129",
     "source": "General Motors"
    },
    {
@@ -195,16 +183,28 @@
     "source": "Dow"
    },
    {
-    "company": "Dow",
-    "title": "Local College Co-op - Consumer Solutions (Administration)",
-    "url": "https://dow.wd1.myworkdayjobs.com/ExternalCareers/job/Auburn-MI-USA/Local-College-Co-op---Consumer-Solutions--Administration-_R2068017-1",
-    "source": "Dow"
+    "company": "Carpenter Technology",
+    "title": "Maintenance Intern - Bricklayer/Masonry",
+    "url": "https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Maintenance-Intern---Bricklayer-Masonry_26982",
+    "source": "Carpenter Technology"
    },
    {
-    "company": "Dow",
-    "title": "Local College Co-op - Packaging & Specialty Plastics Corporate Affairs",
-    "url": "https://dow.wd1.myworkdayjobs.com/ExternalCareers/job/Midland-MI-USA/Local-College-Co-op---Packaging---Specialty-Plastics-Corporate-Affairs_R2068948",
-    "source": "Dow"
+    "company": "BorgWarner",
+    "title": "EPM Support Intern (Year-Round)",
+    "url": "https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Auburn-Hills---Michigan---USA/EPM-Support-Intern--Year-Round-_R2026-4129",
+    "source": "BorgWarner"
+   },
+   {
+    "company": "GE Appliances",
+    "title": "Co-op/Intern",
+    "url": "https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/IND-Bangalore-KA/Co-op-Intern_REQ-26671",
+    "source": "GE Appliances"
+   },
+   {
+    "company": "Intel",
+    "title": "Linux Graphics Virtualization (SR-IOV) Intern",
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/Linux-Graphics-Virtualization--SR-IOV--Intern_JR0289479",
+    "source": "Intel"
    }
   ],
   "full-time role (student-sounding title)": [
@@ -239,12 +239,6 @@
     "title": "Supervisor Trainee",
     "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Wuxi-Jiangsu-China/Supervisor-Trainee_WD30285505",
     "source": "Johnson Controls"
-   },
-   {
-    "company": "NASSCO",
-    "title": "Student Intern - Naval Architect (Summer 2027)",
-    "url": "https://jobs.nassco.com/job/San-Diego-Student-Intern-Naval-Architect-%28Summer-2027%29-CA-92108/1450550000/",
-    "source": "NASSCO"
    },
    {
     "company": "Seagate Technology",
@@ -322,6 +316,12 @@
     "company": "Seagate Technology",
     "title": "Drive PPE Intern",
     "url": "https://seagatecareers.com/job/Drive-PPE-Intern/14634-en_US",
+    "source": "Seagate Technology"
+   },
+   {
+    "company": "Seagate Technology",
+    "title": "Intern - Wafer Thin Film Development (Vacuum Deposition)",
+    "url": "https://seagatecareers.com/job/Intern-Wafer-Thin-Film-Development-%28Vacuum-Deposition%29/15683-en_US",
     "source": "Seagate Technology"
    }
   ],
@@ -543,13 +543,13 @@
    {
     "company": "SpaceX",
     "title": "Account Executive, Geo Enterprise",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8934419002?gh_jid=8934419002",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8934409002?gh_jid=8934409002",
     "source": "SpaceX"
    },
    {
     "company": "SpaceX",
     "title": "Account Executive, Geo Enterprise",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8934409002?gh_jid=8934409002",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8934419002?gh_jid=8934419002",
     "source": "SpaceX"
    },
    {
@@ -603,21 +603,39 @@
   ],
   "lead (no company link) at a company outside aerospace and motorsport": [
    {
-    "company": "Yazaki North America",
-    "title": "Intern, General Engineer, TPNO Honda",
-    "url": "https://www.google.com/search?q=Yazaki+North+America+%22Intern%2C+General+Engineer%2C+TPNO+Honda%22",
+    "company": "Thomas & Hutton",
+    "title": "Civil Design Intern",
+    "url": "https://www.google.com/search?q=Thomas+%26+Hutton+%22Civil+Design+Intern%22",
     "source": "intern-list.com"
    },
    {
-    "company": "STERIS",
-    "title": "Manufacturing Engineering Intern - Summer 2027",
-    "url": "https://www.google.com/search?q=STERIS+%22Manufacturing+Engineering+Intern+-+Summer+2027%22",
+    "company": "Snorkel AI",
+    "title": "Research Internship — Open Benchmarks Red Team",
+    "url": "https://www.google.com/search?q=Snorkel+AI+%22Research+Internship+%E2%80%94+Open+Benchmarks+Red+Team%22",
     "source": "intern-list.com"
    },
    {
-    "company": "Kimley-Horn",
-    "title": "Environmental Science Intern",
-    "url": "https://www.google.com/search?q=Kimley-Horn+%22Environmental+Science+Intern%22",
+    "company": "EOG Resources",
+    "title": "Engineering Intern",
+    "url": "https://www.google.com/search?q=EOG+Resources+%22Engineering+Intern%22",
+    "source": "intern-list.com"
+   },
+   {
+    "company": "CLYMER FARNER BARLEY - CFB, Inc. | CFB Surveying, LLC",
+    "title": "Civil Engineering Internship Program - Summer 2027",
+    "url": "https://www.google.com/search?q=CLYMER+FARNER+BARLEY+-+CFB%2C+Inc.+%7C+CFB+Surveying%2C+LLC+%22Civil+Engineering+Internship+Program+-+Summer+2027%22",
+    "source": "intern-list.com"
+   },
+   {
+    "company": "Denali Therapeutics",
+    "title": "Intern, Late Phase Analytical Development",
+    "url": "https://www.google.com/search?q=Denali+Therapeutics+%22Intern%2C+Late+Phase+Analytical+Development%22",
+    "source": "intern-list.com"
+   },
+   {
+    "company": "Denali Therapeutics",
+    "title": "Intern, Quality Control (Microbiology)",
+    "url": "https://www.google.com/search?q=Denali+Therapeutics+%22Intern%2C+Quality+Control+%28Microbiology%29%22",
     "source": "intern-list.com"
    },
    {
@@ -628,68 +646,50 @@
    },
    {
     "company": "Kimley-Horn",
+    "title": "Environmental Science Intern",
+    "url": "https://www.google.com/search?q=Kimley-Horn+%22Environmental+Science+Intern%22",
+    "source": "intern-list.com"
+   },
+   {
+    "company": "Kimley-Horn",
+    "title": "Environmental Science Intern",
+    "url": "https://www.google.com/search?q=Kimley-Horn+%22Environmental+Science+Intern%22",
+    "source": "intern-list.com"
+   },
+   {
+    "company": "Kimley-Horn",
+    "title": "Environmental Science Intern",
+    "url": "https://www.google.com/search?q=Kimley-Horn+%22Environmental+Science+Intern%22",
+    "source": "intern-list.com"
+   },
+   {
+    "company": "Kimley-Horn",
+    "title": "Environmental Science Intern",
+    "url": "https://www.google.com/search?q=Kimley-Horn+%22Environmental+Science+Intern%22",
+    "source": "intern-list.com"
+   },
+   {
+    "company": "Kimley-Horn",
     "title": "Civil Engineering Intern",
     "url": "https://www.google.com/search?q=Kimley-Horn+%22Civil+Engineering+Intern%22",
     "source": "intern-list.com"
    },
    {
-    "company": "Dewberry",
-    "title": "Site/Civil Engineering Intern",
-    "url": "https://www.google.com/search?q=Dewberry+%22Site%2FCivil+Engineering+Intern%22",
+    "company": "Kimley-Horn",
+    "title": "Civil Engineering Intern",
+    "url": "https://www.google.com/search?q=Kimley-Horn+%22Civil+Engineering+Intern%22",
     "source": "intern-list.com"
    },
    {
-    "company": "ARCO a Family of Construction Companies",
-    "title": "Controls Project Management Intern (Summer 2027)",
-    "url": "https://www.google.com/search?q=ARCO+a+Family+of+Construction+Companies+%22Controls+Project+Management+Intern+%28Summer+2027%29%22",
+    "company": "Kimley-Horn",
+    "title": "Civil Engineering Intern",
+    "url": "https://www.google.com/search?q=Kimley-Horn+%22Civil+Engineering+Intern%22",
     "source": "intern-list.com"
    },
    {
-    "company": "Kiewit",
-    "title": "Field/Office Engineer Intern - Eastern District (Summer 2027)",
-    "url": "https://www.google.com/search?q=Kiewit+%22Field%2FOffice+Engineer+Intern+-+Eastern+District+%28Summer+2027%29%22",
-    "source": "intern-list.com"
-   },
-   {
-    "company": "Kiewit",
-    "title": "Engineering Intern - Kiewit Mining Group 2027",
-    "url": "https://www.google.com/search?q=Kiewit+%22Engineering+Intern+-+Kiewit+Mining+Group+2027%22",
-    "source": "intern-list.com"
-   },
-   {
-    "company": "Visa",
-    "title": "Systems Engineer Intern - Summer 2027, Austin, TX",
-    "url": "https://www.google.com/search?q=Visa+%22Systems+Engineer+Intern+-+Summer+2027%2C+Austin%2C+TX%22",
-    "source": "intern-list.com"
-   },
-   {
-    "company": "Burns & McDonnell",
-    "title": "Environmental Scientist Intern - Environmental Services, Natural Resources (Kansas City)*",
-    "url": "https://www.google.com/search?q=Burns+%26+McDonnell+%22Environmental+Scientist+Intern+-+Environmental+Services%2C+Natural+Resources+%28Kansas+City%29%2A%22",
-    "source": "intern-list.com"
-   },
-   {
-    "company": "Burns & McDonnell",
-    "title": "Environmental Scientist Intern - Environmental Services, Environmental Studies (Austin)",
-    "url": "https://www.google.com/search?q=Burns+%26+McDonnell+%22Environmental+Scientist+Intern+-+Environmental+Services%2C+Environmental+Studies+%28Austin%29%22",
-    "source": "intern-list.com"
-   },
-   {
-    "company": "Burns & McDonnell",
-    "title": "Environmental Scientist Intern - Environmental Services, Natural Resources (Fort Worth)*",
-    "url": "https://www.google.com/search?q=Burns+%26+McDonnell+%22Environmental+Scientist+Intern+-+Environmental+Services%2C+Natural+Resources+%28Fort+Worth%29%2A%22",
-    "source": "intern-list.com"
-   },
-   {
-    "company": "Fluor Corporation",
-    "title": "Infrastructure Construction Engineering Intern",
-    "url": "https://www.google.com/search?q=Fluor+Corporation+%22Infrastructure+Construction+Engineering+Intern%22",
-    "source": "intern-list.com"
-   },
-   {
-    "company": "Redwood Materials",
-    "title": "Energy Optimization Engineering (Internship)",
-    "url": "https://www.google.com/search?q=Redwood+Materials+%22Energy+Optimization+Engineering+%28Internship%29%22",
+    "company": "Kimley-Horn",
+    "title": "Civil Engineering Intern",
+    "url": "https://www.google.com/search?q=Kimley-Horn+%22Civil+Engineering+Intern%22",
     "source": "intern-list.com"
    }
   ],
@@ -719,22 +719,28 @@
     "source": "Sierra Nevada Corporation"
    },
    {
-    "company": "CACI",
-    "title": "Junior Operations and Technology Intern - Spring 2027",
-    "url": "https://caci.wd1.myworkdayjobs.com/External/job/Ashburn-VA-US/Junior-Operations-and-Technology-Intern---Spring-2027_334935",
-    "source": "CACI"
-   },
-   {
     "company": "Northrop Grumman",
     "title": "2027 Critical Skills Development Intern - Remote",
     "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Remote/XMLNAME-2027-Critical-Skills-Development-Intern---Remote_R10261601",
     "source": "Northrop Grumman"
    },
    {
+    "company": "CACI",
+    "title": "Junior Operations and Technology Intern - Spring 2027",
+    "url": "https://caci.wd1.myworkdayjobs.com/External/job/Ashburn-VA-US/Junior-Operations-and-Technology-Intern---Spring-2027_334935",
+    "source": "CACI"
+   },
+   {
     "company": "RTX (Raytheon, Pratt & Whitney, Collins)",
     "title": "Skillbridge: Lab Lead Intern",
     "url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-AZ-TUCSON-9020--9020-S-Rita-Rd--BLDG-9020/Skillbridge--Lab-Lead-Intern_01889400",
     "source": "RTX (Raytheon, Pratt & Whitney, Collins)"
+   },
+   {
+    "company": "Nightwing",
+    "title": "Vulnerability Researcher Intern – 2027",
+    "url": "https://nwis.wd12.myworkdayjobs.com/NW/job/Palm-Bay-FL/Vulnerability-Researcher-Intern---2027_JR102271",
+    "source": "Nightwing"
    },
    {
     "company": "Rolls-Royce",
@@ -773,12 +779,6 @@
     "source": "Rolls-Royce"
    },
    {
-    "company": "Nightwing",
-    "title": "Vulnerability Researcher Intern – 2027",
-    "url": "https://nwis.wd12.myworkdayjobs.com/NW/job/Palm-Bay-FL/Vulnerability-Researcher-Intern---2027_JR102271",
-    "source": "Nightwing"
-   },
-   {
     "company": "Booz Allen Hamilton",
     "title": "Student Outreach Coordinator",
     "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Alexandria-VA/Student-Outreach-Coordinator_R0253936",
@@ -805,12 +805,6 @@
     "source": "GE Aerospace"
    },
    {
-    "company": "Curtiss-Wright",
-    "title": "Assembly & Test, Trainee",
-    "url": "https://curtisswright.wd1.myworkdayjobs.com/CW_External_Career_Site/job/US-NY-East-Farmingdale-TR/Assembly---Test--Trainee_JR12977",
-    "source": "Curtiss-Wright"
-   },
-   {
     "company": "Northrop Grumman",
     "title": "SkillBridge Internship Opportunity - Seeking Enlisted-Active Military Applicants - Engineering Technician – 4",
     "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Arizona-Chandler/Engineering-Technician---4---Electrical-Ground-Support-Equipment_R10260399",
@@ -821,6 +815,12 @@
     "title": "2027 Systems Engineering Intern - Graduate Level - Plymouth MN",
     "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Minnesota-Plymouth/XMLNAME-2027-Systems-Engineering-Intern---Graduate-Level---Plymouth-MN_R10260431",
     "source": "Northrop Grumman"
+   },
+   {
+    "company": "Curtiss-Wright",
+    "title": "Assembly & Test, Trainee",
+    "url": "https://curtisswright.wd1.myworkdayjobs.com/CW_External_Career_Site/job/US-NY-East-Farmingdale-TR/Assembly---Test--Trainee_JR12977",
+    "source": "Curtiss-Wright"
    },
    {
     "company": "RTX (Raytheon, Pratt & Whitney, Collins)",
@@ -865,16 +865,16 @@
     "source": "GE Vernova"
    },
    {
-    "company": "Parsons",
-    "title": "Fire Protection Engineer Intern - Summer 2027",
-    "url": "https://parsons.wd5.myworkdayjobs.com/Search/job/US---CA-Pasadena/Fire-Protection-Engineer-Intern---Summer-2027_R188315",
-    "source": "Parsons"
+    "company": "Rockwell Automation",
+    "title": "Commercial Engineering Intern",
+    "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Jundia-So-Paulo-Brazil/Commercial-Engineering-Intern_R26-7895",
+    "source": "Rockwell Automation"
    },
    {
-    "company": "Parsons",
-    "title": "Transportation Engineering Co-op - Summer 2027",
-    "url": "https://parsons.wd5.myworkdayjobs.com/Search/job/US---OH-Akron/Transportation-Engineering-Co-op---Summer-2027_R188171",
-    "source": "Parsons"
+    "company": "Rockwell Automation",
+    "title": "Development Process Quality Control Intern",
+    "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Singapore-Singapore/Development-Process-Quality-Control-Intern_R26-6839",
+    "source": "Rockwell Automation"
    }
   ],
   "outside the U.S.": [
@@ -921,24 +921,6 @@
     "source": "RTX (Raytheon, Pratt & Whitney, Collins)"
    },
    {
-    "company": "Rolls-Royce",
-    "title": "Intern- Purchase Operations- 2027",
-    "url": "https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Bangalore/Intern--Purchase-Operations--2027_JR6162846-1",
-    "source": "Rolls-Royce"
-   },
-   {
-    "company": "Rolls-Royce",
-    "title": "Intern- Digital & Automation",
-    "url": "https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Pune/Intern--Digital---Automation_JR6163198",
-    "source": "Rolls-Royce"
-   },
-   {
-    "company": "Rolls-Royce",
-    "title": "Intern- Engineering Sates & Project Management",
-    "url": "https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Pune/Intern--Engineering-Sates---Project-Management_JR6163336",
-    "source": "Rolls-Royce"
-   },
-   {
     "company": "CAE",
     "title": "C-IT-175 IT Technologist Intern",
     "url": "https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/C-IT-175-IT-Technologist-Intern_124556",
@@ -957,15 +939,33 @@
     "source": "CAE"
    },
    {
+    "company": "Rolls-Royce",
+    "title": "Intern- Purchase Operations- 2027",
+    "url": "https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Bangalore/Intern--Purchase-Operations--2027_JR6162846-1",
+    "source": "Rolls-Royce"
+   },
+   {
+    "company": "Rolls-Royce",
+    "title": "Intern- Digital & Automation",
+    "url": "https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Pune/Intern--Digital---Automation_JR6163198",
+    "source": "Rolls-Royce"
+   },
+   {
+    "company": "Rolls-Royce",
+    "title": "Intern- Engineering Sates & Project Management",
+    "url": "https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Pune/Intern--Engineering-Sates---Project-Management_JR6163336",
+    "source": "Rolls-Royce"
+   },
+   {
     "company": "Caterpillar",
-    "title": "Application Engineering Apprentice, Level 6",
-    "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Peterborough-United-Kingdom/Application-Engineering-Apprentice--Level-6_R0000404713",
+    "title": "Transportation Intern",
+    "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Shanghai-Shanghai/Transportation-Intern_R0000405220-1",
     "source": "Caterpillar"
    },
    {
     "company": "Caterpillar",
-    "title": "Electro-Mechanical Engineering Apprentice, Level 6",
-    "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Peterborough-United-Kingdom/Electro-Mechanical-Engineering-Apprentice--Level-6_R0000402794",
+    "title": "Application Engineering Apprentice, Level 6",
+    "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Peterborough-United-Kingdom/Application-Engineering-Apprentice--Level-6_R0000404713",
     "source": "Caterpillar"
    }
   ],
