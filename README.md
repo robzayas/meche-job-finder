@@ -100,7 +100,7 @@ history fills more of that in.
 ## Today's top matches
 
 <!-- JOBS:START -->
-**284 Summer 2027 aerospace matches** (115 in Robotics & machinery, 2 in Motorsports, 10 Fall 2027 near home, 1023 in All engineering, 240 leads without a direct link) as of Dec 1, 2026. Full list with filters: **[open the job page](https://robzayas.github.io/meche-job-finder/)**
+**283 Summer 2027 aerospace matches** (119 in Robotics & machinery, 2 in Motorsports, 10 Fall 2027 near home, 1028 in All engineering, 182 leads without a direct link) as of Dec 1, 2026. Full list with filters: **[open the job page](https://robzayas.github.io/meche-job-finder/)**
 
 | Fit | Company | Role | Preferred quals | Required quals | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
@@ -116,12 +116,12 @@ history fills more of that in.
 | 80 | Lockheed Martin | Materials & Processes (M&P) Engineer - Intern | 2 of 3 | 1 of 1 | Marietta, GA | 2026-11-16 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477177954) |
 | 78 | Intuitive Machines | Mechanisms Engineering Intern | – | 2 of 2 | Glen Burnie, MD | 2026-11-20 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&lang=en_US&locale=en_US&ccId=19000101_000001&jobId=9207519357554_251) |
 | 78 | RTX (Raytheon, Pratt & Whitney, Collins) | Mechanical Engineer Intern (Summer 2027) | – | 4 of 4 | US-TX-MCKINNEY-513WZ ~ 2501 W University | 2026-11-30 | [Apply](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-TX-MCKINNEY-513WZ--2501-W-University-Dr--WING-Z-BLDG/Mechanical-Engineer-Intern--Summer-2027-_01891583) |
-| 77 | L3Harris | Intern, Manufacturing Engineering (Tempe, AZ) | 2.5 of 4 | 2.5 of 3 | Tempe, AZ, US, 85281 | 2026-11-27 | [Apply](https://jobs.l3harris.com/job/Tempe-Intern%2C-Manufacturing-Engineering-%28Tempe%2C-AZ%29-AZ-85281/1435261100/) |
 | 77 | L3Harris | Intern, Manufacturing Engineering | 2.5 of 4 | 2.5 of 3 | Tempe, AZ, US, 85281 | 2026-11-27 | [Apply](https://jobs.l3harris.com/job/Tempe-Intern%2C-Manufacturing-Engineering-AZ-85281/1435261400/) |
+| 77 | L3Harris | Intern, Manufacturing Engineering (Tempe, AZ) | 2.5 of 4 | 2.5 of 3 | Tempe, AZ, US, 85281 | 2026-11-27 | [Apply](https://jobs.l3harris.com/job/Tempe-Intern%2C-Manufacturing-Engineering-%28Tempe%2C-AZ%29-AZ-85281/1435261100/) |
 | 77 | Apex Space | Mechanical Ground Systems Engineering Internship (Summer 2027) | 3.5 of 7 | 4.5 of 5 | Los Angeles | 2026-11-24 | [Apply](https://jobs.ashbyhq.com/apex-technology-inc/e34724bd-0db2-4433-9352-7ad49d37e627) |
 | 76 | V2X | Electrical Engineer Production Support Intern - Junior | – | – | Indianapolis, Indiana | 2026-11-19 | [Apply](https://careers.gov2x.com/jobs/63954) |
-| 76 | Lockheed Martin | Test Engineer Intern | 2 of 3 | 2 of 2 | Littleton, CO | 2026-11-19 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477892880) |
 | 76 | Lockheed Martin | Test Engineer Intern | 2 of 3 | 2 of 2 | Littleton, CO | 2026-11-19 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478038620) |
+| 76 | Lockheed Martin | Test Engineer Intern | 2 of 3 | 2 of 2 | Littleton, CO | 2026-11-19 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477892880) |
 | 76 | MIT Lincoln Laboratory | Summer Research Program Intern 2027, Space Systems Analysis and Test (Group 09-95) | 2 of 2 | – | Lexington, MA, US | 2026-11-17 | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Space-Systems-Analysis-and-Test-%28Group-09-95%29-MA-02420/1441316600/) |
 | 76 | First Order Effects | Engineering Intern (Summer 2027) | 2 of 3 | 2 of 2 | Austin | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/landfall/6c674ecd-766d-4ae2-b3b6-cb68dfe1554f) |
 | 76 | L3Harris | Structural Engineer Internship | 1 of 1 | 1 of 1 | Canoga Park, CA, US, 91311 | 2026-11-20 | [Apply](https://jobs.l3harris.com/job/Canoga-Park-Structural-Engineer-Internship-CA-91311/1452619300/) |
